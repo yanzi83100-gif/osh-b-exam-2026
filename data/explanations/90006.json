@@ -1,0 +1,2335 @@
+[
+  {
+    "questionId": "OFF-90006-3b5932ca40",
+    "correctReason": "基本工資只核計正常工作時間所得報酬；加班費是延長工時的法定加給，不得併入基本工資，所以B為錯誤敘述。",
+    "optionReasons": {
+      "A": "A正確；正常工時內因工作取得的報酬才進入基本工資核計。",
+      "B": "B錯誤；延長工時工資須另依加給標準支付，不能拿來補足基本工資。",
+      "C": "C正確；休假日出勤的加給不是正常工時基本工資的組成。",
+      "D": "D正確；非經常性的競賽獎金不屬正常工作時間報酬的核計範圍。"
+    },
+    "keyPoint": "基本工資與加班、休假出勤加給要分開核算。",
+    "examTip": "看到最低工資題先圈出「正常工作時間」六字。",
+    "sourceRefs": [
+      {
+        "sourceId": "labor-standards-act",
+        "locator": "第21條、第24條、第39條"
+      },
+      {
+        "sourceId": "labor-standards-enforcement-rules",
+        "locator": "第10條、第11條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第1題（官方答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-7ce33df9e9",
+    "correctReason": "平均工資以計算事由發生日前六個月內的工資總額除以該期間總日數；C正是法定計算期間。",
+    "optionReasons": {
+      "A": "A所列事假期間的日數及工資依法扣除，不直接列入分母。",
+      "B": "B所列職業災害醫療期間的日數及工資依法排除。",
+      "C": "C正確；法定基準是計算事由發生之當日前六個月。",
+      "D": "D無薪休假期間不是正常提供勞務取得工資的計算日數。"
+    },
+    "keyPoint": "平均工資先定六個月窗口，再扣除法定例外期間。",
+    "examTip": "不要把「六個月」誤看成六個工作月或任選六個月。",
+    "sourceRefs": [
+      {
+        "sourceId": "labor-standards-act",
+        "locator": "第2條第4款"
+      },
+      {
+        "sourceId": "labor-standards-enforcement-rules",
+        "locator": "第2條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第2題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-b4897a355e",
+    "correctReason": "例假依法工資照給；D說給假而不給工資，直接違反勞動基準法第39條，故為錯誤選項。",
+    "optionReasons": {
+      "A": "A正確；每七日中應有二日休息，其中一日為例假。",
+      "B": "B正確；例假屬工資照給的法定休息日。",
+      "C": "C正確；天災等法定事由停止假期而出勤，工資加倍並應補假。",
+      "D": "D錯誤；例假不是無薪假，依法必須給付工資。"
+    },
+    "keyPoint": "例假是每七日一日且工資照給，例外出勤另有補償。",
+    "examTip": "題目問例假時，把第36、39、40條分別對照。",
+    "sourceRefs": [
+      {
+        "sourceId": "labor-standards-act",
+        "locator": "第36條、第39條、第40條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第3題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-c1e6f20bb4",
+    "correctReason": "第84條之1允許指定工作者以書面由勞雇另行約定工作時間、例假、休假及女性夜間工作，因此D正確。",
+    "optionReasons": {
+      "A": "A錯誤；另行約定仍須報請當地主管機關核備，且不得損及健康福祉。",
+      "B": "B錯誤；條文是允許另約例假與休假，不是完全取消。",
+      "C": "C錯誤；第84條之1並未概括免除延長工時工資。",
+      "D": "D正確；指定工作者得依工作性質由勞雇雙方另行書面約定。"
+    },
+    "keyPoint": "84條之1是核備後另約，不是全面排除勞基法。",
+    "examTip": "看到「完全、不受限制、一律免給」通常先排除。",
+    "sourceRefs": [
+      {
+        "sourceId": "labor-standards-act",
+        "locator": "第84條之1"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第4題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-e0b12499c4",
+    "correctReason": "勞動基準法第23條明定雇主應置備工資清冊並保存五年，故C正確。",
+    "optionReasons": {
+      "A": "A的一年短於法定保存期間。",
+      "B": "B的二年仍未達法定五年。",
+      "C": "C正確；工資清冊法定保存期間為五年。",
+      "D": "D的十年不是第23條規定的最低保存年限。"
+    },
+    "keyPoint": "工資清冊保存五年，出勤紀錄同樣要注意法定期間。",
+    "examTip": "數字題直接連結「工資清冊＝5年」。",
+    "sourceRefs": [
+      {
+        "sourceId": "labor-standards-act",
+        "locator": "第23條第2項"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第5題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-fca42a49b9",
+    "correctReason": "僱用勞工達三十人以上者須訂立工作規則並報主管機關核備，因此A正確。",
+    "optionReasons": {
+      "A": "A正確；三十人以上即達第70條門檻。",
+      "B": "B的五十人高於法定起算點，會漏掉三十至四十九人的事業單位。",
+      "C": "C的一百人不是工作規則法定門檻。",
+      "D": "D的二百人更不是第70條所定人數。"
+    },
+    "keyPoint": "工作規則門檻是30人以上，並有報核程序。",
+    "examTip": "人數題留意「以上」包含30人本身。",
+    "sourceRefs": [
+      {
+        "sourceId": "labor-standards-act",
+        "locator": "第70條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第6題（官方答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-2180273fb5",
+    "correctReason": "延長工作時間連同正常工作時間一日不得超過十二小時，故C正確。",
+    "optionReasons": {
+      "A": "A的十小時不是第32條規定的每日總上限。",
+      "B": "B的十一小時亦非法定上限。",
+      "C": "C正確；正常加延長工時合計每日最高十二小時。",
+      "D": "D的十五小時超過法律明定上限。"
+    },
+    "keyPoint": "每日總工時上限12小時與每月延長工時上限分開記。",
+    "examTip": "題幹寫「連同正常工時」就是考12小時。",
+    "sourceRefs": [
+      {
+        "sourceId": "labor-standards-act",
+        "locator": "第32條第2項"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第7題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-0dd2e03ab8",
+    "correctReason": "有繼續性工作應訂不定期契約；臨時、短期、季節及特定性工作才得為定期契約，所以D正確。",
+    "optionReasons": {
+      "A": "A屬法律明列可採定期契約的臨時或短期工作。",
+      "B": "B季節性工作屬可約定定期契約的類型。",
+      "C": "C特定性工作亦列在定期契約範圍。",
+      "D": "D正確；有繼續性的工作應為不定期契約。"
+    },
+    "keyPoint": "定期四類：臨時、短期、季節、特定；繼續性反之。",
+    "examTip": "看到「有繼續性」立即選不定期。",
+    "sourceRefs": [
+      {
+        "sourceId": "labor-standards-act",
+        "locator": "第9條第1項"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第8題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-7ba7eb6a26",
+    "correctReason": "勞動場所發生死亡職業災害，雇主須於知悉後八小時內通報勞動檢查機構，故A正確。",
+    "optionReasons": {
+      "A": "A正確；死亡災害通報期限是八小時。",
+      "B": "B的十二小時不是職安法第37條期限。",
+      "C": "C的二十四小時已超過法定期限。",
+      "D": "D的四十八小時更不符合即時通報要求。"
+    },
+    "keyPoint": "重大職災通報抓8小時與勞動檢查機構。",
+    "examTip": "死亡、三人以上、住院一人以上都連結8小時。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第37條第2項"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第9題（官方答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-a52ef01e46",
+    "correctReason": "勞資會議主席由勞資雙方代表各推選一人，輪流擔任；因此D符合實施辦法。",
+    "optionReasons": {
+      "A": "A錯誤；企業工會不能單方指定整場勞資會議主席。",
+      "B": "B錯誤；產業工會也不是主席的法定單方推派者。",
+      "C": "C錯誤；規則不是僅由雙方協議推派一人，而是雙方各推選一人輪流擔任。",
+      "D": "D正確；勞方與資方推選的主席按規定輪流擔任。"
+    },
+    "keyPoint": "主席是勞、資各推一人輪流，不是任一工會單方指定。",
+    "examTip": "主席題辨識「各推一人＋輪流擔任」。",
+    "sourceRefs": [
+      {
+        "sourceId": "labor-management-meeting-rules",
+        "locator": "第16條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第10題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-c0a18b717e",
+    "correctReason": "法規列舉長時間站立、重物人力處理、輪班及工作負荷等母性健康危害型態；一般駕駛運輸車輛未被此題列入，故D。",
+    "optionReasons": {
+      "A": "A屬可能增加母體負荷的長時間站立作業。",
+      "B": "B人力提舉、搬運及推拉重物是明列的肌肉骨骼負荷。",
+      "C": "C輪班及工作負荷屬工作型態風險。",
+      "D": "D正確；單以駕駛運輸車輛描述，並非本題所列母性健康危害工作型態。"
+    },
+    "keyPoint": "母性風險須依暴露、姿勢、重物及工作型態具體辨識。",
+    "examTip": "不要把所有職務名稱一律當成母性危害。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第31條"
+      },
+      {
+        "sourceId": "maternity-health-protection-rules",
+        "locator": "第3條、附表一"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第11題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-31b90c0dfd",
+    "correctReason": "特別危害健康作業包括噪音、游離輻射與粉塵等；一般會計作業不在法定列舉內，故C。",
+    "optionReasons": {
+      "A": "A噪音作業是施行細則明列項目。",
+      "B": "B游離輻射作業同屬特別危害健康作業。",
+      "C": "C正確；會計作業不是該法定分類。",
+      "D": "D粉塵作業依法屬特別危害健康作業。"
+    },
+    "keyPoint": "特別危害健康作業採法規列舉，不能用一般職稱臆測。",
+    "examTip": "噪音、輻射、粉塵都是高頻列舉項。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-enforcement-rules",
+        "locator": "第28條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第12題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-2248d475e1",
+    "correctReason": "易踏穿材料構築屋頂的作業主管類別就是屋頂作業主管，故C正確。",
+    "optionReasons": {
+      "A": "A施工架組配主管處理施工架組配或拆除，不取代屋頂作業主管。",
+      "B": "B擋土支撐主管適用開挖擋土支撐組配作業。",
+      "C": "C正確；題示易踏穿屋頂修繕屬屋頂作業主管範圍。",
+      "D": "D模板支撐主管適用模板支撐組配或拆除。"
+    },
+    "keyPoint": "作業主管依實際高風險作業名稱配對。",
+    "examTip": "題幹出現屋頂、易踏穿，直接找屋頂作業主管。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-training-rules",
+        "locator": "第10條第1項第8款"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第13題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-50c836a14f",
+    "correctReason": "工讀生同樣受勞基法保障；國定休假日經同意出勤，工資應加倍發給，故D正確。",
+    "optionReasons": {
+      "A": "A錯誤；工讀生工資也不得低於法定最低工資，沒有八折例外。",
+      "B": "B錯誤；加班補休須依勞工意願並經雇主同意，不能一律只補休。",
+      "C": "C錯誤；每日正常工作時間原則仍不得超過八小時。",
+      "D": "D正確；休假日出勤依法加倍發給工資。"
+    },
+    "keyPoint": "工讀生不是勞基法保障的折扣版本。",
+    "examTip": "先排除工資八折、超過8小時與只能補休。",
+    "sourceRefs": [
+      {
+        "sourceId": "labor-standards-act",
+        "locator": "第21條、第30條第1項、第32條之1、第37條、第39條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第14題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-a317d88c05",
+    "correctReason": "職災醫療中不能工作時，雇主應按勞工原領工資數額補償，因此C正確。",
+    "optionReasons": {
+      "A": "A前六個月平均工資不是醫療期間不能工作的補償基準。",
+      "B": "B前一年平均工資亦非第59條的原領工資標準。",
+      "C": "C正確；醫療中不能工作按原領工資數額補償。",
+      "D": "D基本工資不能取代個別勞工的原領工資補償。"
+    },
+    "keyPoint": "職災醫療不能工作＝原領工資補償。",
+    "examTip": "別把平均工資、基本工資與原領工資混用。",
+    "sourceRefs": [
+      {
+        "sourceId": "labor-standards-act",
+        "locator": "第59條第2款"
+      },
+      {
+        "sourceId": "labor-standards-enforcement-rules",
+        "locator": "第31條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第15題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-34219b04df",
+    "correctReason": "勞工對雇主、其家屬或代理人實施暴行或重大侮辱，雇主得不經預告終止契約；B符合。",
+    "optionReasons": {
+      "A": "A受六個月以下徒刑且獲緩刑，不符合未獲緩刑或不得易科罰金的法定條件。",
+      "B": "B正確；對雇主暴力相向屬第12條明列事由。",
+      "C": "C僅稱經常遲到早退，尚未具體達到違反契約或工作規則且情節重大。",
+      "D": "D法定曠工是連續三日或一個月達六日，非連續累計三日不足。"
+    },
+    "keyPoint": "不經預告終止必須精確命中第12條列舉事由。",
+    "examTip": "曠工門檻背「連3或月6」，暴行另為獨立事由。",
+    "sourceRefs": [
+      {
+        "sourceId": "labor-standards-act",
+        "locator": "第12條第1項第2款至第4款、第6款"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第16題（官方答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-0819fa480f",
+    "correctReason": "勞動檢查機構受理申訴必須保密，不得把申訴人身分告知事業單位；C因此錯誤。",
+    "optionReasons": {
+      "A": "A正確；事業單位不得因申訴而終止勞動契約。",
+      "B": "B正確；主管機關或檢查機構對申訴人身分有保密義務。",
+      "C": "C錯誤；即使為檢查需要，也不得據此揭露申訴人身分。",
+      "D": "D正確；法律禁止解僱、調職及其他不利處分。"
+    },
+    "keyPoint": "吹哨者保護包含身分保密與禁止不利處分。",
+    "examTip": "看到「必要時可告知身分」應立即判錯。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第39條第1項至第3項"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第17題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-50b48b10ad",
+    "correctReason": "母性健康危害定義涵蓋胚胎、妊娠母體及哺乳嬰兒健康；經期紊亂不在該法定三層結果中，故D。",
+    "optionReasons": {
+      "A": "A胚胎發育是母性健康保護明文關注的結果。",
+      "B": "B妊娠期間母體健康直接在法定保護範圍。",
+      "C": "C哺乳期間嬰兒健康亦屬明文保護對象。",
+      "D": "D正確；經期紊亂不是本題所問條文列出的結果。"
+    },
+    "keyPoint": "母性健康結果記胚胎、母體、哺乳嬰兒三層。",
+    "examTip": "題目問除外時，找不在三層保護鏈的項目。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第31條第1項"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第18題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-9356fecf3c",
+    "correctReason": "自動檢查是雇主依管理制度應辦事項，不是勞工的法定義務；因此C正確。",
+    "optionReasons": {
+      "A": "A勞工有接受依法安排健康檢查的義務。",
+      "B": "B勞工應接受必要的安全衛生教育訓練。",
+      "C": "C正確；規劃及實施自動檢查的主體是雇主。",
+      "D": "D勞工依法應切實遵行安全衛生工作守則。"
+    },
+    "keyPoint": "分清雇主制度義務與勞工配合義務。",
+    "examTip": "健康檢查、教育訓練、工作守則是勞工三個常考義務。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第20條第6項、第32條第3項、第34條第2項"
+      },
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第13條至第16條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第19題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-b26ed8968d",
+    "correctReason": "體格檢查是在僱用或變更作業前辦理；在職勞工的檢查分一般、特殊及特定對象項目，因此B為非屬。",
+    "optionReasons": {
+      "A": "A一般健康檢查是對在職勞工定期施行。",
+      "B": "B正確；體格檢查的時點在僱用或變更作業，不是一般在職定期檢查名稱。",
+      "C": "C特殊健康檢查適用在職從事特別危害健康作業者。",
+      "D": "D中央主管機關指定特定對象及項目之健康檢查亦屬在職檢查。"
+    },
+    "keyPoint": "體格檢查看任用前，健康檢查看在職期間。",
+    "examTip": "題幹強調「在職」時先排除體格檢查。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第20條第1項、第2項"
+      },
+      {
+        "sourceId": "labor-health-protection-rules",
+        "locator": "第14條至第16條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第20題（官方答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-38242180be",
+    "correctReason": "工作服主要隔離皮膚與衣著污染，不是防止有害物經口食入的直接措施，故D。",
+    "optionReasons": {
+      "A": "A將有害物與食物隔離可阻斷污染食物後攝入。",
+      "B": "B禁止在污染作業場所飲食可直接減少食入。",
+      "C": "C洗手與漱口可清除手口殘留，降低誤食。",
+      "D": "D正確；穿工作服著重體表污染控制，不能取代飲食衛生。"
+    },
+    "keyPoint": "食入途徑控制重點是食物隔離、禁食及手口清潔。",
+    "examTip": "防護衣與防食入措施不要混為同一層。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第318條、第320條、第322條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第21題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-f878f62364",
+    "correctReason": "原事業單位違反職安規定致承攬勞工職災時，依法與承攬人負連帶賠償責任，所以A正確。",
+    "optionReasons": {
+      "A": "A正確；法定連帶賠償責任不因交付承攬而消失。",
+      "B": "B錯誤；原事業單位在具備法定違規與因果關係時不能免責。",
+      "C": "C錯誤；承攬人不是唯一賠償義務人。",
+      "D": "D錯誤；投保單位身分不取代原事業單位與承攬人的民事責任。"
+    },
+    "keyPoint": "交付承攬不等於把職災責任全部外包。",
+    "examTip": "題幹有「原事業違規致災」就連結連帶賠償。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第25條第1項"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第22題（官方答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-1fe0354fb1",
+    "correctReason": "主管機關或檢查機構接獲申訴後，應於六十日內將處理情形以書面通知勞工，故D。",
+    "optionReasons": {
+      "A": "A十四日不是第74條的書面通知期限。",
+      "B": "B二十日亦非法定處理通知期限。",
+      "C": "C三十日不足以對應條文明定的六十日。",
+      "D": "D正確；法定期限為六十日內。"
+    },
+    "keyPoint": "勞基法申訴處理書面通知期限是60日。",
+    "examTip": "數字題把8小時職災通報與60日申訴通知分開。",
+    "sourceRefs": [
+      {
+        "sourceId": "labor-standards-act",
+        "locator": "第74條第3項"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第23題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-d4a852149a",
+    "correctReason": "勞動部是勞動基準法及職業安全衛生法所稱中央主管機關，故C正確。",
+    "optionReasons": {
+      "A": "A內政部不是現行中央勞動業務主管機關。",
+      "B": "B勞工保險局是辦理保險業務的機關，不是中央主管機關。",
+      "C": "C正確；中央層級的勞動主管機關為勞動部。",
+      "D": "D經濟部主管經濟產業政策，非勞動法中央主管機關。"
+    },
+    "keyPoint": "中央勞動主管機關＝勞動部。",
+    "examTip": "不要把所屬局署或其他部會當成中央主管機關。",
+    "sourceRefs": [
+      {
+        "sourceId": "labor-standards-act",
+        "locator": "第4條"
+      },
+      {
+        "sourceId": "osha-act",
+        "locator": "第2條第4款"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第24題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-cefeadff00",
+    "correctReason": "職業安全衛生法第8條第2項明列五類免驗情形，未列單純收藏用途；D因此是不得免驗證的情形。",
+    "optionReasons": {
+      "A": "A依第16條或其他法律已實施檢查、檢驗、驗證或認可，是第1款明列免驗情形。",
+      "B": "B供國防軍事用途且有國防部或其直屬機關證明，是第2款明列免驗情形。",
+      "C": "C限量製造或輸入僅供科技研發、測試的專用機型，經主管機關核准後屬第3款。",
+      "D": "D正確；收藏用途不在第8條第2項第1款至第5款列舉的免驗事由內。"
+    },
+    "keyPoint": "型式驗證免驗直接查職安法第8條第2項五款，不能從其他制度類推。",
+    "examTip": "法律、國防與研發選項還要核對證明、限量及核准等附帶條件。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第8條第2項第1款至第5款"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第25題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-1ac8238efe",
+    "correctReason": "二公尺以上開口依法應設護欄、護蓋或安全網等防墜設備；D符合優先採工程防護的要求。",
+    "optionReasons": {
+      "A": "A繫腰式安全帶不能取代適當的全身背負式防墜系統。",
+      "B": "B掛點低於足下會增加自由墜落距離與衝擊，不是妥適作法。",
+      "C": "C警示帶不能取代二公尺以上開口的護欄等實體防護。",
+      "D": "D正確；護欄或安全網是開口防墜的法定工程措施。"
+    },
+    "keyPoint": "防墜優先設護欄、護蓋或安全網，個人系統是後續層次。",
+    "examTip": "看到2公尺開口，先找實體防墜設施。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第224條、第225條、第281條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第26題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-d7d6b03b62",
+    "correctReason": "官方答案選C，但官方技術資料只足以確認痛覺、肌肉痙攣與灼傷等危害，不能證明C所列整組反應絕不可能發生，故無法唯一判錯。",
+    "optionReasons": {
+      "A": "A電流刺激神經可產生疼痛，是常見感電反應。",
+      "B": "B電流通過肌肉可導致強烈痙攣，甚至無法自行脫離。",
+      "C": "C雖非引用資料列示的典型組合，但資料未提供足以排除這些反應的判準。",
+      "D": "D電弧或電流熱效應可造成深部或表面組織灼傷。"
+    },
+    "keyPoint": "感電症狀題若要求排除一組反應，必須有權威資料直接支持該排除。",
+    "examTip": "不要把官方資料未列舉，直接推論成生理上不可能。",
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-no-valid-option",
+    "conflictNote": "2026-08-21查核現行官方技術資料，可證明A、B、D所述危害，卻不能以未列舉為由證明C整組反應必然錯誤；欠缺可獨立支持官方單選C的排除證據，故不計分。",
+    "sourceRefs": [
+      {
+        "sourceId": "nasa-fuses-electric-shock-guide",
+        "locator": "Electric shock：電流對肌肉、心臟及灼傷之說明"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第27題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-1f83f925c5",
+    "correctReason": "施工架、屋頂及梯子都是典型高處墜落來源；一般廚房並非題示的高處設施，故B。",
+    "optionReasons": {
+      "A": "A施工架具有邊緣、踏板及上下設備等墜落風險。",
+      "B": "B正確；一般廚房本身不是此題列舉的典型高處作業場所。",
+      "C": "C屋頂尤其易踏穿或開口處是重大墜落場所。",
+      "D": "D梯子使用不穩、角度或防滑不當均可能墜落。"
+    },
+    "keyPoint": "墜落辨識抓高度差、開口與不穩定上下設備。",
+    "examTip": "場所名稱不是唯一依據，仍要看是否有高處暴露。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第224條、第227條、第230條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第28題（官方答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-fa3f2a34d4",
+    "correctReason": "一般工業用電風扇未必具防爆構造，可能成為點火源，不能作為危險物儲存場所的防火爆措施，故A。",
+    "optionReasons": {
+      "A": "A正確選項；未具防爆等級的電風扇馬達或開關可能引燃可燃氣體。",
+      "B": "B可燃性氣體偵測可及早發現濃度異常。",
+      "C": "C防爆電氣設備可控制電氣火花成為點火源的風險。",
+      "D": "D嚴禁煙火標示是控制明火與吸菸點火源的基本措施。"
+    },
+    "keyPoint": "危險物場所的設備必須適合危險區域，普通電器不可直接使用。",
+    "examTip": "看到「工業用」不等於「防爆用」。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第177條、第188條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第29題（官方答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-55b39ff3e0",
+    "correctReason": "漏電斷路器在漏電時迅速切斷電源，主要降低人體感電風險，因此C正確。",
+    "optionReasons": {
+      "A": "A漏電斷路器不具防止人員自高處墜落的功能。",
+      "B": "B它也不能支撐結構或防止物體倒塌崩塌。",
+      "C": "C正確；偵測漏電並切斷電路是感電預防措施。",
+      "D": "D被車輛或物體撞擊不由漏電斷路器控制。"
+    },
+    "keyPoint": "漏電斷路器對應漏電與感電，不是一般事故萬用設備。",
+    "examTip": "電氣保護裝置題先判斷它切斷的是何種故障電流。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第243條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第30題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-005a152a9d",
+    "correctReason": "禁止人員進入吊舉物下方，是為避免吊物或吊具掉落造成物體飛落災害，故C。",
+    "optionReasons": {
+      "A": "A吊物下方管制不是電氣絕緣或感電防護。",
+      "B": "B此措施主要不是防止人員自身由高處墜落。",
+      "C": "C正確；吊物脫落、鋼索斷裂會形成物體飛落。",
+      "D": "D吊舉物下方管制與缺氧環境控制無直接關係。"
+    },
+    "keyPoint": "吊掛警戒區的核心危害是吊物飛落、碰撞。",
+    "examTip": "看到「吊舉物下方」直接連結物體飛落。",
+    "sourceRefs": [
+      {
+        "sourceId": "lifting-equipment-safety-rules",
+        "locator": "第21條第1項"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第31題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-f63aa40e01",
+    "correctReason": "因職業上的危害因子所引起、與工作具有因果關聯的疾病稱為職業疾病，故A。",
+    "optionReasons": {
+      "A": "A正確；定義核心是職業原因造成的疾病。",
+      "B": "B法定傳染病依傳染病防治分類，並不等同所有工作引起疾病。",
+      "C": "C流行性疾病描述群體傳播現象，未必源自職業暴露。",
+      "D": "D遺傳性疾病主要源自遺傳因素，不能因發病於勞工就稱職業病。"
+    },
+    "keyPoint": "職業疾病必須建立工作危害因子與疾病的關聯。",
+    "examTip": "不要以罹病地點取代職業因果判斷。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第2條第5款"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第32題（官方答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-1614cea355",
+    "correctReason": "事業招人承攬時，承攬人負雇主責任；原事業單位對職災補償仍與承攬人負連帶責任，故D。",
+    "optionReasons": {
+      "A": "A連帶補償責任不是每案再依事故原因自由決定。",
+      "B": "B工程性質不會取代勞基法明定的連帶責任。",
+      "C": "C契約不能排除對受災勞工的法定補償責任。",
+      "D": "D正確；原事業單位與承攬人依法負連帶補償責任。"
+    },
+    "keyPoint": "承攬關係中，契約分工不能對抗職災補償連帶責任。",
+    "examTip": "題目問補償時直接查勞基法第62條。",
+    "sourceRefs": [
+      {
+        "sourceId": "labor-standards-act",
+        "locator": "第62條第1項"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第33題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-9e916196f7",
+    "correctReason": "預防職業病最根本是消除或降低作業環境中的危害暴露，B所稱環境改善優先於健康檢查。",
+    "optionReasons": {
+      "A": "A特殊健康檢查可早期發現異常，但不能消除危害源。",
+      "B": "B正確；工程或作業環境改善可從源頭降低暴露。",
+      "C": "C定期健康檢查屬健康監測，並非最根本預防。",
+      "D": "D僱用前體格檢查用於適性判斷，也不能取代危害控制。"
+    },
+    "keyPoint": "控制層級先消除、取代與工程控制，再談個人監測。",
+    "examTip": "問「最根本」通常選危害源或環境改善。",
+    "sourceRefs": [
+      {
+        "sourceId": "us-niosh-hierarchy-controls",
+        "locator": "Hierarchy of Controls五層級"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第34題（官方答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-ace9978fd2",
+    "correctReason": "充分通風是在既有地下室危害下採取的降低機率或暴露措施，屬風險控制方法，故A。",
+    "optionReasons": {
+      "A": "A正確；通風是用來控制缺氧、有害物與可燃氣體濃度的措施。",
+      "B": "B發生機率是風險估計的量，不是「充分通風」本身。",
+      "C": "C危害源是可造成傷害的來源，如一氧化碳或可燃蒸氣。",
+      "D": "D風險是危害發生可能性與後果的組合，不是一項通風措施。"
+    },
+    "keyPoint": "措施、危害源、機率與風險是不同概念。",
+    "examTip": "題幹描述「做了什麼降低危害」就找風險控制。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "三、名詞解釋：風險與風險控制"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第35題（官方答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-c958e9e781",
+    "correctReason": "機臺未斷電便伸手清理，可能遭旋轉或往復部件捲入夾傷，故A。",
+    "optionReasons": {
+      "A": "A正確；清理時意外啟動會造成捲夾。",
+      "B": "B未斷電清機與密閉空間氧氣不足無關。",
+      "C": "C題示行為沒有高度差，不是主要墜落情境。",
+      "D": "D也沒有開挖或堆置物失穩形成崩塌。"
+    },
+    "keyPoint": "清理、維修、調整前要停止運轉並防止意外啟動。",
+    "examTip": "題幹有未斷電接觸機臺，優先判捲夾。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules-2024-08-01",
+        "locator": "第57條第1項"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第36題（官方答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-6ec0620196",
+    "correctReason": "揮發性化學物會進入空氣形成蒸氣，工作者最常經呼吸道吸入，故B。",
+    "optionReasons": {
+      "A": "A口腔食入可發生，但不是揮發性物質工作暴露的最常見途徑。",
+      "B": "B正確；蒸氣隨呼吸進入呼吸道與肺部。",
+      "C": "C某些化學物可經皮吸收，但題幹強調揮發性，首要途徑是吸入。",
+      "D": "D眼睛可受刺激或吸收，仍不是本題最常見的全身進入途徑。"
+    },
+    "keyPoint": "揮發性物質先想到蒸氣與吸入暴露。",
+    "examTip": "依物質型態判斷途徑，不要只背器官名稱。",
+    "sourceRefs": [
+      {
+        "sourceId": "us-osha-respiratory-hazard-types",
+        "locator": "Respiratory hazards：gases and vapors"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第37題（官方答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-090c9133b3",
+    "correctReason": "活線作業須使用適合電壓等級的絕緣防護具，四種手套中只有絕緣手套符合，故C。",
+    "optionReasons": {
+      "A": "A棉紗手套會吸濕且沒有電氣絕緣額定。",
+      "B": "B耐熱手套防熱用途不代表具電氣絕緣性能。",
+      "C": "C正確；絕緣手套是活線接近或接觸作業的電氣防護。",
+      "D": "D防振手套控制振動暴露，不能作為活線絕緣。"
+    },
+    "keyPoint": "防護具必須對應危害並有適合的額定性能。",
+    "examTip": "名稱含手套不代表可跨危害替代。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第256條、第258條、第262條"
+      },
+      {
+        "sourceId": "us-osha-electrical-protective-equipment",
+        "locator": "§1910.137(a) Electrical protective equipment"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第38題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-518aec2c91",
+    "correctReason": "電弧灼傷、電氣火災與靜電點火均是電氣危害；「雷電閃爍」不是作業電氣災害分類，故D。",
+    "optionReasons": {
+      "A": "A電弧釋放高熱可造成嚴重灼傷。",
+      "B": "B短路、過載或接觸不良可引起電氣火災。",
+      "C": "C靜電放電可使人受驚或引燃可燃性氣體。",
+      "D": "D正確；雷電閃爍是自然現象描述，非題示的作業電氣災害類型。"
+    },
+    "keyPoint": "電氣危害涵蓋感電、電弧、火災爆炸與靜電。",
+    "examTip": "選項若只是自然光象而非危害機制，不能列入。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第175條、第239條至第254條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第39題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-e9a9fbf924",
+    "correctReason": "耳罩是噪音防護，未配戴不會造成高處墜落；因此C不是墜落潛在危害因子。",
+    "optionReasons": {
+      "A": "A開口無護欄會讓人直接墜越邊緣。",
+      "B": "B缺乏安全上下設備會造成攀爬失足。",
+      "C": "C正確；耳罩對應聽力危害，不是防墜設備。",
+      "D": "D屋頂開口下方沒有安全網會失去墜落攔截。"
+    },
+    "keyPoint": "危害因子要與事故型態對應，PPE不能混類。",
+    "examTip": "耳罩只連結噪音；看到它即可排除墜落。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第224條、第225條、第227條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第40題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-9c9ce33676",
+    "correctReason": "噪音控制依層級先從噪音源消除、替代或工程改善最有效，因此B正確。",
+    "optionReasons": {
+      "A": "A偵測儀器只能量測，不會自行降低噪音。",
+      "B": "B正確；從聲源減少產生的能量可保護所有暴露者。",
+      "C": "C控制傳播途徑有效，但通常在無法充分控制聲源後採用。",
+      "D": "D個人防護具依賴選用、密合與持續佩戴，是較後順位。"
+    },
+    "keyPoint": "噪音控制順序是聲源、傳播途徑、受音者。",
+    "examTip": "問「最有效」優先選源頭控制。",
+    "sourceRefs": [
+      {
+        "sourceId": "us-niosh-noise-engineering-controls",
+        "locator": "Engineering Controls for Noise：source and path controls"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第41題（官方答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-fda2e245bd",
+    "correctReason": "熱衰竭、中暑與熱痙攣都是熱相關疾病；痛風是代謝性關節疾病，故D不屬熱危害症狀。",
+    "optionReasons": {
+      "A": "A熱衰竭是高溫暴露可能造成的熱疾病。",
+      "B": "B中暑是核心體溫調節失常的重症。",
+      "C": "C大量出汗與鹽分流失可引起熱痙攣。",
+      "D": "D正確；痛風不是室外高氣溫暴露的熱危害類型。"
+    },
+    "keyPoint": "常見熱疾病：熱疹、熱痙攣、熱衰竭、熱中暑。",
+    "examTip": "痛風字面有「痛」但與熱暴露分類無關。",
+    "sourceRefs": [
+      {
+        "sourceId": "us-osha-heat-illness",
+        "locator": "Heat-related illnesses：heat stroke, heat exhaustion, heat cramps"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第42題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-83e95f30d5",
+    "correctReason": "消除職業病發生率的源頭策略是改善作業環境、降低危害暴露，故C。",
+    "optionReasons": {
+      "A": "A個人防護具是控制層級末端，不能稱源頭管理。",
+      "B": "B健康檢查用來監測健康結果，不會移除危害源。",
+      "C": "C正確；環境工程改善能直接減少污染物或物理因子暴露。",
+      "D": "D多運動有一般健康效益，但不能消除作業危害。"
+    },
+    "keyPoint": "職業病源頭管理著眼於危害與暴露，而非只看個人。",
+    "examTip": "「源頭」題選消除、取代或環境工程改善。",
+    "sourceRefs": [
+      {
+        "sourceId": "us-niosh-hierarchy-controls",
+        "locator": "Hierarchy of Controls：Elimination至PPE"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第43題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-e4d0a354d4",
+    "correctReason": "遺傳性疾病的成因不是職場暴露危害因子；物理、化學與人因工程才是職業危害分類，故A。",
+    "optionReasons": {
+      "A": "A正確；遺傳因素屬個人先天因素，不是職場危害分類。",
+      "B": "B噪音、振動、輻射與溫度等屬物理性危害。",
+      "C": "C重複動作、不良姿勢與人工搬運屬人因工程危害。",
+      "D": "D氣體、蒸氣、粉塵及化學品屬化學性危害。"
+    },
+    "keyPoint": "職業危害看工作環境中的物理、化學、生物與人因等來源。",
+    "examTip": "先天遺傳不是工作場所危害因子。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第6條第1項第1款、第10款至第13款"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第44題（官方答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-0645cbac08",
+    "correctReason": "合梯梯腳與地面角度應在七十五度以內；C稱八十度以上，違反規定，故為非屬。",
+    "optionReasons": {
+      "A": "A堅固構造是合梯的法定基本要求。",
+      "B": "B材質不得有顯著損傷、腐蝕等亦為明文要求。",
+      "C": "C正確選項；八十度以上超過七十五度以內的限制。",
+      "D": "D安全防滑梯面是防止滑落的法定條件。"
+    },
+    "keyPoint": "合梯四要件中角度記75度以內。",
+    "examTip": "數字方向很重要：是「不超過75度」，不是越陡越好。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第230條第1項"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第45題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-d78b316a77",
+    "correctReason": "棉質手套不具電氣絕緣額定，不能當作電氣工作絕緣防護，故D。",
+    "optionReasons": {
+      "A": "A電工安全帽可降低頭部接觸帶電體及衝擊風險。",
+      "B": "B合格絕緣防護具是電氣作業的必要措施。",
+      "C": "C停電作業的斷開、確認無電、接地與掛牌可防誤送電。",
+      "D": "D正確；棉質手套不能取代絕緣手套。"
+    },
+    "keyPoint": "電氣PPE須經額定與檢驗，普通材質不能替代。",
+    "examTip": "棉、皮、耐熱等名稱都不代表電氣絕緣。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第254條、第256條至第263條、第290條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第46題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-159e6cf198",
+    "correctReason": "金屬外殼可能因絕緣破壞而帶電，仍須依法接地或採等效保護；C說可免接地，故錯誤。",
+    "optionReasons": {
+      "A": "A防水插頭可降低潮濕環境導電與短路風險。",
+      "B": "B避免不當延長接線可防止絕緣受損、過載與接點危害。",
+      "C": "C錯誤；金屬外殼不是保護理由，反而須防止故障帶電。",
+      "D": "D架高或防護電線可避免車輛、物料與積水損傷線路。"
+    },
+    "keyPoint": "金屬外殼設備的故障保護核心是接地與自動斷電。",
+    "examTip": "看到「有外殼即可免接地」一定要反向判斷。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第239條之1、第243條、第253條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第47題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-7f4be85755",
+    "correctReason": "不當抬舉是勞工動作與姿勢不當所造成的肌肉骨骼傷害，事故分類為不當動作，故B。",
+    "optionReasons": {
+      "A": "A題示沒有帶電體或電流通過人體，不是感電事件。",
+      "B": "B正確；抬舉姿勢或施力方式不當屬不當動作。",
+      "C": "C不安全環境是場所或設備狀態，與題示個人抬舉動作不同。",
+      "D": "D被撞需有物體或車輛碰撞，題示並無此機制。"
+    },
+    "keyPoint": "事故類型依直接致傷機制分類，不當姿勢歸不當動作。",
+    "examTip": "扭腰、扭筋且題幹強調動作時選不當動作。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-occupational-accident-type-classification",
+        "locator": "災害類型19：不當動作"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第48題（官方答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-64e9d8197d",
+    "correctReason": "設施規則第56條直接要求鑽孔機等旋轉刃具作業在手指可能觸及時不得使用手套，故C。",
+    "optionReasons": {
+      "A": "A不是一概禁用；作業暴露於強烈噪音時，第283條反而要求戴用耳塞或耳罩。",
+      "B": "B不是一概禁用；有粉塵呼吸危害時，應先辨識與評估，再選用合適呼吸防護具。",
+      "C": "C正確；第56條針對鑽孔機等旋轉刃具明定不得使用手套並須使勞工遵守。",
+      "D": "D不是一概禁用；加工有飛散物時須設護罩，OSHA眼面防護規定也明列飛射粒子危害。"
+    },
+    "keyPoint": "鑽孔機題以第56條的專項禁令判斷：旋轉刃具手指可能觸及時禁戴手套。",
+    "examTip": "先找設備專項禁令；其他護具仍須依噪音、粉塵或飛散物危害選用。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第55條、第56條、第277條之1、第283條"
+      },
+      {
+        "sourceId": "us-osha-eye-face-standard",
+        "locator": "29 CFR 1910.133(a)(1)：flying particles之眼面防護"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第49題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-df4ac55aba",
+    "correctReason": "長時間鍵盤、滑鼠與手腕不良姿勢可能增加腕隧道症候群風險，故A。",
+    "optionReasons": {
+      "A": "A正確；重複手部動作與手腕姿勢是電腦工作站的人因危害。",
+      "B": "B潛水主要涉及異常氣壓等危害，不是腕隧道的典型題型。",
+      "C": "C堆高機作業主要是車輛、碰撞與全身振動等風險。",
+      "D": "D第一種壓力容器作業的核心危害是壓力、熱與設備安全。"
+    },
+    "keyPoint": "腕隧道常與重複手部動作、姿勢及接觸壓力相關。",
+    "examTip": "看到鍵盤滑鼠與腕部症狀，連結人因工程。",
+    "sourceRefs": [
+      {
+        "sourceId": "us-osha-computer-workstations",
+        "locator": "Components：Keyboards and pointing devices"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第50題（官方答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-13d7c9bc60",
+    "correctReason": "化學品接觸皮膚時應立即以大量清水持續沖洗並移除污染物，A符合一般急救原則。",
+    "optionReasons": {
+      "A": "A正確；迅速、大量沖水可稀釋並移除殘留化學物。",
+      "B": "B墊高頭胸不是化學燒傷的首要通用處置。",
+      "C": "C油膏、油脂或粉末會妨礙沖洗與醫療評估。",
+      "D": "D自行以酸鹼中和可能產生放熱或二次傷害，不應取代沖水。"
+    },
+    "keyPoint": "化學燒傷第一步是去污與大量清水沖洗。",
+    "examTip": "不要花時間找中和劑；先沖水並依SDS求醫。",
+    "sourceRefs": [
+      {
+        "sourceId": "us-niosh-first-aid-chemical-hazards",
+        "locator": "First Aid Procedures：Skin"
+      },
+      {
+        "sourceId": "wda-burn-first-aid-card",
+        "locator": "燒燙傷急救處理：沖"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第51題（官方答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-0343fd24b6",
+    "correctReason": "增加搬運距離會提高暴露時間與搬運負荷，不是事故預防原則，因此D。",
+    "optionReasons": {
+      "A": "A以機械代替人力可減少人工抬舉與肌肉骨骼負荷。",
+      "B": "B依風險選用適當機動搬運車輛可降低人力負擔。",
+      "C": "C採正確搬運方法、規劃路線與掌握物重是基本預防。",
+      "D": "D正確；應縮短而非刻意增加搬運距離。"
+    },
+    "keyPoint": "搬運改善方向是機械化、方法適當、距離與負荷最小化。",
+    "examTip": "選項寫「儘量增加」通常與風險降低方向相反。",
+    "sourceRefs": [
+      {
+        "sourceId": "uk-hse-manual-handling-technique",
+        "locator": "Good handling technique：plan the lift and use handling aids"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第52題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-212cbe7aa5",
+    "correctReason": "疑似脊柱或頸部受傷者不應在無合適器材時只由兩人徒手搬運，可能造成脊髓二次傷害，故C。",
+    "optionReasons": {
+      "A": "A正確；除非現場有立即危險，應避免不必要移動。",
+      "B": "B正確；需迅速取得專業醫療救護。",
+      "C": "C正確選項；兩人徒手不足以確保頭頸軀幹固定與同步搬運。",
+      "D": "D正確；聯絡急救中心可取得適當人員與器材。"
+    },
+    "keyPoint": "疑似脊椎傷要固定、少移動、等專業救援。",
+    "examTip": "不要把「沒有器材」當成冒險徒手搬運的理由。",
+    "sourceRefs": [
+      {
+        "sourceId": "hawaii-doh-spinal-cord-injury",
+        "locator": "When to Seek Immediate Medical Attention：疑似頸背傷不得移動並應求援"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第53題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-0ce26fb3be",
+    "correctReason": "第21條之2第3款禁止與作業無關車輛停入，必要待用車也須由駕駛常駐；D要求各包商車輛一律停在現場，正與此相反。",
+    "optionReasons": {
+      "A": "A正確；第21條之1要求道路作業場所設適當交通號誌、標示或柵欄，且警告須清晰。",
+      "B": "B正確；號誌等不足防止事故時，第21條之1第8款要求配置交通引導人員。",
+      "C": "C屬人員管制；第116條第3款禁止人員進入車輛系營建機械操作半徑或危險場所。",
+      "D": "D錯誤；第21條之2第3款禁止無關車輛停入，僅必要待用且駕駛常駐者例外。"
+    },
+    "keyPoint": "道路作業防撞須設警示與導引，並排除無關車輛；必要待用車也有駕駛常駐條件。",
+    "examTip": "看到「各包商車輛一律停放」要和第21條之2第3款的禁止及例外逐字比對。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第21-1條第1項第1款、第8款；第21-2條第1項第1款、第3款至第5款"
+      },
+      {
+        "sourceId": "osha-facilities-rules-2024-08-01",
+        "locator": "第116條第3款、第15款（2026-12-31前現行適用版本）"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第54題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-772357e439",
+    "correctReason": "MSA V-Gard H1原廠說明要求安全帽受衝擊或穿刺後一律更換；即使外觀良好也應退出使用，故A。",
+    "optionReasons": {
+      "A": "A正確；原廠檢查警語要求發生衝擊或穿刺後永遠更換安全帽。",
+      "B": "B錯誤；原廠要求的是立即退出使用與更換，不能因外觀未見損傷而續用。",
+      "C": "C錯誤；原廠指示為更換整頂安全帽，不是送修後再投入使用。",
+      "D": "D錯誤；油漆無法完成原廠所要求的衝擊後退出使用與更換。"
+    },
+    "keyPoint": "安全帽受衝擊後的處置依原廠明示：退出使用並更換，不以外觀判斷。",
+    "examTip": "題幹同時出現巨大衝擊與外觀良好，仍選廢棄更換。",
+    "sourceRefs": [
+      {
+        "sourceId": "msa-v-gard-h1-inspection",
+        "locator": "Inspection警語：Always replace your helmet after impact or penetration occurs"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第55題（官方答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-da5d04a143",
+    "correctReason": "舉重姿勢不自然、反彈造成扭腰，直接致災機制是人的不當動作，故B。",
+    "optionReasons": {
+      "A": "A不當狀態描述環境或物的狀況，與題示身體動作不符。",
+      "B": "B正確；不自然姿勢與施力反彈歸入不當動作。",
+      "C": "C不當方針不是官方災害類型中的直接事故機制。",
+      "D": "D題幹沒有設備失效或防護缺陷。"
+    },
+    "keyPoint": "同樣是腰傷，題幹若強調姿勢施力就歸不當動作。",
+    "examTip": "用直接致傷動作分類，不用管理口號分類。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-occupational-accident-type-classification",
+        "locator": "災害類型19：不當動作"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第56題（官方答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-a68a08a93e",
+    "correctReason": "零食自動販賣機不是職安法要求的安全衛生設備；C因此是錯誤敘述。",
+    "optionReasons": {
+      "A": "A污染性特殊作業應依需要設洗眼、洗澡、漱口、更衣與洗濯設備。",
+      "B": "B工作場所應依人數與危害備置足夠急救藥品及器材。",
+      "C": "C錯誤；零食販賣機屬福利選擇，非安全衛生法定必備設施。",
+      "D": "D勞工依法應接受在職健康檢查。"
+    },
+    "keyPoint": "法定衛生設施、急救與健康檢查不同於一般福利設備。",
+    "examTip": "題目混入零食機時，辨識它不具危害控制功能。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第318條"
+      },
+      {
+        "sourceId": "labor-health-protection-rules",
+        "locator": "第15條第1項、第3項"
+      },
+      {
+        "sourceId": "osha-act",
+        "locator": "第20條第6項"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第57題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-d949a750bb",
+    "correctReason": "油漆揮發性有機溶劑屬氣體或蒸氣危害，應依評估使用相應濾毒罐面具，故C。",
+    "optionReasons": {
+      "A": "A手帕沒有經驗證的過濾與密合性能。",
+      "B": "B防塵口罩控制粒狀物，不能吸附有機蒸氣。",
+      "C": "C正確；選對有機氣體用濾毒罐並確認使用條件才對應危害。",
+      "D": "D醫用口罩用於飛沫等用途，不能作有機蒸氣呼吸防護。"
+    },
+    "keyPoint": "呼吸防護先分粒狀物與氣體蒸氣，再選濾材。",
+    "examTip": "油漆溶劑關鍵字對應有機氣體濾毒罐。",
+    "sourceRefs": [
+      {
+        "sourceId": "taiwan-osha-respiratory-protection-manual-2020",
+        "locator": "第三章3.2：氣體與蒸氣用濾毒式呼吸防護具"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第58題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-b575641758",
+    "correctReason": "官方答案C適用於常時關閉式防火門；現行規則也明許常時開放、火災時自動關閉的防火門，題幹未指定門型，故B、C間不能唯一判定。",
+    "optionReasons": {
+      "A": "A只說可上鎖即會妨礙由內部迅速開啟，不符合逃生要求。",
+      "B": "B對一般常閉門不妥，但法規容許具火災自動關閉功能的常開式防火門。",
+      "C": "C符合常時關閉式防火門應免用鑰匙開啟的要求，但不是唯一法定門型。",
+      "D": "D安全門不能任由各樓層自行決定開關或鎖閉狀態。"
+    },
+    "keyPoint": "防火門須先區分常閉式與常開自動關閉式，兩者平時狀態不同。",
+    "examTip": "題幹未交代門型時，不把常閉要求擴張到所有防火門。",
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-no-valid-option",
+    "conflictNote": "2026-08-21查核建築技術規則第76條，常閉式防火門平時關閉且可免鑰匙開啟，常開式防火門則得平時開放並於火災時自動關閉；題幹未指定門型，官方單選C不具唯一性，故不計分。",
+    "sourceRefs": [
+      {
+        "sourceId": "building-design-construction-rules",
+        "locator": "第76條第3款第1目、第4款第2目、第5款"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第59題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-8c21364e4a",
+    "correctReason": "官方答案選耳罩，但耳塞與耳罩都可降低噪音；實際衰減取決於標示衰減值、頻譜、密合與佩戴，未給規格無法唯一判C。",
+    "optionReasons": {
+      "A": "A棉花球不是經認證且可量化衰減的聽力防護具。",
+      "B": "B耳塞是正式聽力防護具，合適選用與密合時能有效降低暴露。",
+      "C": "C耳罩也是正式防護具，但不能在欠缺額定與密合資訊時概括斷言一定優於耳塞。",
+      "D": "D碎布球同樣不是合格且可驗證衰減的聽力防護具。"
+    },
+    "keyPoint": "比較聽力防護性能必須看實際衰減與佩戴條件。",
+    "examTip": "題目未給NRR、頻譜或密合資料時，不替耳罩製造絕對優勢。",
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-no-valid-option",
+    "conflictNote": "2026-08-21查核現行官方技術資料，耳塞與耳罩皆為有效聽力防護，題幹欠缺額定衰減及密合條件，官方單選C不具可獨立證明的唯一性，故不計分。",
+    "sourceRefs": [
+      {
+        "sourceId": "us-osha-noise-technical-manual",
+        "locator": "Section III Chapter 5：Hearing protection attenuation and fit"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第60題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-f0475bf35e",
+    "correctReason": "職安法將異常工作負荷促發疾病列為預防事項；NIOSH Module 3第16頁直接指出輪班可能促成心血管疾病，故B。",
+    "optionReasons": {
+      "A": "A不是該NIOSH頁所列的異常工時相關心血管疾病結果，不能對應題幹所問。",
+      "B": "B正確；NIOSH明列心肌梗塞、胸痛與高血壓等心血管疾病風險。",
+      "C": "C不是該NIOSH心血管疾病段落所列的輪班相關疾病答案。",
+      "D": "D不是該NIOSH心血管疾病段落列舉的異常工時健康結果。"
+    },
+    "keyPoint": "異常工作負荷題須對應職安法第6條第2項第2款與心血管疾病官方資料。",
+    "examTip": "長期負荷、疲勞與睡眠不足的選項中，找腦心血管疾病。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第6條第2項第2款"
+      },
+      {
+        "sourceId": "us-niosh-shift-work-cardiovascular",
+        "locator": "Module 3第16頁 Cardiovascular Disease：輪班可能增加心肌梗塞、胸痛及高血壓等風險"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第61題（官方答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-436dc8ca68",
+    "correctReason": "年齡、吸菸、高膽固醇、家族史與不良生活型態等風險因子增加時，腦心血管疾病風險通常上升，呈正相關，故B。",
+    "optionReasons": {
+      "A": "A錯誤；這些是公認需要納入風險評估的因子，不是毫無關聯。",
+      "B": "B正確；多項風險因子累積通常使發病機率增加。",
+      "C": "C負相關表示因子增加反而降低風險，與官方風險資料不符。",
+      "D": "D在題示同一風險方向下，不是可任意正負變動的關係。"
+    },
+    "keyPoint": "風險因子增加與疾病風險上升是正向關係。",
+    "examTip": "「正相關」不等於單一因子必然致病，而是機率趨勢。",
+    "sourceRefs": [
+      {
+        "sourceId": "us-cdc-heart-disease-risk-factors",
+        "locator": "About Heart Disease：Risk factors"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第62題（官方答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-a37a13fd7f",
+    "correctReason": "職場不法侵害類型包含肢體、語言／心理與性騷擾等；家庭暴力不是依職場行為型態所作的分類，故C。",
+    "optionReasons": {
+      "A": "A肢體暴力是身體攻擊型的不法侵害。",
+      "B": "B言語侮辱、威脅等屬心理或語言暴力。",
+      "C": "C正確；家庭暴力依關係與場域另有法制，非此題職場侵害類型。",
+      "D": "D工作場域的性騷擾屬應預防處理的不法侵害。"
+    },
+    "keyPoint": "不法侵害分類看職場中的暴力、心理侵害及性騷擾。",
+    "examTip": "不要把家庭關係分類直接當作職場侵害型態。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第324條之3第1項"
+      },
+      {
+        "sourceId": "taiwan-osha-unlawful-infringement-guideline-2026",
+        "locator": "PDF pp.2–4：適用範圍、名詞定義及不法侵害態樣"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第63題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-8c700e8c8b",
+    "correctReason": "讓勞工執行與能力、經驗相符的合理工作，本身不構成常見身心不法侵害，故D。",
+    "optionReasons": {
+      "A": "A脅迫、毀謗、侮辱或嚴重辱罵屬心理侵害。",
+      "B": "B強求明顯不必要或不可能工作可能形成職場霸凌。",
+      "C": "C過度介入私人事宜會侵害人格與隱私。",
+      "D": "D正確；適才適任的合理工作指派不是不法侵害。"
+    },
+    "keyPoint": "分辨管理指揮權的合理行使與羞辱、刁難、侵私。",
+    "examTip": "工作要求若與能力經驗相符且有業務必要，不能逕稱霸凌。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第324條之3第1項、第2項"
+      },
+      {
+        "sourceId": "taiwan-osha-unlawful-infringement-guideline-2026",
+        "locator": "PDF pp.11–14：適性配工、工作設計與行為規範"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第64題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-ec284b93c1",
+    "correctReason": "NIOSH指出規律且可預測的排班有助勞工預先安排睡眠與非工作責任；相較其餘三項增加疲勞的安排，C是唯一改善措施。",
+    "optionReasons": {
+      "A": "A不是改善措施；NIOSH建議輪班時把連續夜班降到最低，以免疲勞累積。",
+      "B": "B不是改善措施；長工時會壓縮睡眠與恢復，並增加工作負荷。",
+      "C": "C正確；NIOSH直接指出規律、可預測的班表有助事先安排睡眠與生活責任。",
+      "D": "D不是改善措施；NIOSH把強制或未預期加班列為難以規劃、增加疲勞的安排。"
+    },
+    "keyPoint": "本題只能支持規律排班改善可預測性與恢復安排，不延伸宣稱其消除單調重複。",
+    "examTip": "比較方向即可：連續夜班、過長工時與經常加班增加負荷，規律排班改善可預測性。",
+    "sourceRefs": [
+      {
+        "sourceId": "us-niosh-regular-predictable-schedules",
+        "locator": "Module 5第3頁 Key Points：regular and predictable schedule helps plan sleep and non-work responsibilities"
+      },
+      {
+        "sourceId": "us-niosh-schedule-design-guidelines",
+        "locator": "Module 5第5頁：keep consecutive night shifts to a minimum；long stretches of work days build fatigue"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第65題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-0f8506b579",
+    "correctReason": "燒傷後儘速以清水沖洗可停止熱作用並降低組織損傷，是最重要的早期步驟，故A。",
+    "optionReasons": {
+      "A": "A正確；立即沖水有助降溫並減少持續熱傷害。",
+      "B": "B刺破水泡會破壞皮膚屏障並增加感染風險。",
+      "C": "C油脂會困住熱量且妨礙傷口評估。",
+      "D": "D麵粉不是醫療處置，會污染傷口。"
+    },
+    "keyPoint": "一般燒傷急救記「沖、脫、泡、蓋、送」。",
+    "examTip": "先沖水，不刺水泡、不塗偏方。",
+    "sourceRefs": [
+      {
+        "sourceId": "wda-burn-first-aid-card",
+        "locator": "燒燙傷急救處理：沖、脫、泡、蓋、送"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第66題（官方答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-2fe38c5513",
+    "correctReason": "眼睛遭化學物或異物污染時應立即以大量清水沖洗，C正確。",
+    "optionReasons": {
+      "A": "A牛奶不是標準洗眼液，可能造成額外污染。",
+      "B": "B蘇打水的成分與酸鹼度不適合作通用洗眼。",
+      "C": "C正確；立即以清水持續沖洗可稀釋並移除污染物。",
+      "D": "D稀醋可能與污染物反應並刺激眼組織。"
+    },
+    "keyPoint": "眼污染急救不做酸鹼中和，直接大量沖水。",
+    "examTip": "沖洗同時取下隱形眼鏡並儘速求醫。",
+    "sourceRefs": [
+      {
+        "sourceId": "us-niosh-first-aid-chemical-hazards",
+        "locator": "First Aid Procedures：Eye"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第67題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-f05caccc62",
+    "correctReason": "石綿暴露與惡性間皮瘤具有明確關聯，四項中C是最典型疾病。",
+    "optionReasons": {
+      "A": "A白指症主要與手臂振動暴露相關。",
+      "B": "B心臟病不是石綿最具特異性的職業疾病。",
+      "C": "C正確；石綿可造成間皮瘤、肺癌與石綿肺。",
+      "D": "D巴金森氏症不是石綿暴露的代表性疾病。"
+    },
+    "keyPoint": "石綿疾病連結石綿肺、肺癌與間皮瘤。",
+    "examTip": "看到「最可能」優先選具高度特異性的間皮瘤。",
+    "sourceRefs": [
+      {
+        "sourceId": "us-nci-asbestos-fact-sheet",
+        "locator": "Diseases associated with asbestos exposure"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第68題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-c4f8e0d41f",
+    "correctReason": "高頻率噪音的主要職業健康危害是永久性噪音性聽力損失，故B。",
+    "optionReasons": {
+      "A": "A噪音可能干擾睡眠，但題示作業高頻噪音最直接危害是聽覺。",
+      "B": "B正確；持續噪音暴露可損傷內耳毛細胞。",
+      "C": "C肺部疾病主要與粉塵、氣體等呼吸暴露相關。",
+      "D": "D腕隧道症候群屬手腕重複動作的人因問題。"
+    },
+    "keyPoint": "噪音危害核心是聽力損失，也可能影響溝通與警示辨識。",
+    "examTip": "頻率不是肺部或手腕危害的判斷線索。",
+    "sourceRefs": [
+      {
+        "sourceId": "us-osha-noise-technical-manual",
+        "locator": "Section III Chapter 5：Health effects of occupational noise"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第69題（官方答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-39ddbe4850",
+    "correctReason": "排油煙機在污染物產生處以罩體捕集並排出，屬局部排氣裝置，故B。",
+    "optionReasons": {
+      "A": "A整體換氣是稀釋整個空間空氣，不以污染源罩口捕集為特徵。",
+      "B": "B正確；排油煙罩在爐台源頭捕集油煙。",
+      "C": "C吹吸型需有吹氣流與吸氣罩配合，普通排油煙機不具此雙向配置。",
+      "D": "D排氣煙囪只是排放管道，不等於源頭捕集裝置分類。"
+    },
+    "keyPoint": "局部排氣的判斷點是靠近發生源捕集。",
+    "examTip": "看到罩體設在爐台上方，就選局部排氣。",
+    "sourceRefs": [
+      {
+        "sourceId": "us-osha-ventilation-technical-manual",
+        "locator": "Section III Chapter 3：Local exhaust ventilation and hoods"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第70題（官方答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-1c06afdb12",
+    "correctReason": "視野愈小會妨礙作業與安全，不是防塵口罩的優點，因此D是最不重要且方向錯誤的考量。",
+    "optionReasons": {
+      "A": "A捕集效率關係粒狀物能否被有效過濾，是重要性能。",
+      "B": "B吸氣阻抗影響呼吸負荷與可持續佩戴性。",
+      "C": "C較輕重量通常有助舒適與配戴依從性。",
+      "D": "D正確；應維持足夠視野，不是追求視野愈小。"
+    },
+    "keyPoint": "呼吸防護選用兼顧過濾、阻抗、密合、重量與視野。",
+    "examTip": "選項若把人體工學性能寫成越差越好，即可排除。",
+    "sourceRefs": [
+      {
+        "sourceId": "taiwan-osha-respiratory-protection-manual-2020",
+        "locator": "第四章：呼吸防護具選用與佩戴考量"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第71題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-7f72d75015",
+    "correctReason": "陌生人接觸、不可預期事件及治安較差，風險來源在組織外部的顧客或公眾，故B。",
+    "optionReasons": {
+      "A": "A組織內部不法侵害的行為人通常是同事、主管或部屬。",
+      "B": "B正確；陌生人、顧客或公眾造成的是外部不法侵害。",
+      "C": "C多發性神經病變屬疾病，不是不法侵害類別。",
+      "D": "D潛涵症不是職場暴力風險分類。"
+    },
+    "keyPoint": "內外部不法侵害依行為人與組織關係區分。",
+    "examTip": "陌生人、客戶、公眾是外部侵害線索。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第324條之3第1項、第2項"
+      },
+      {
+        "sourceId": "taiwan-osha-unlawful-infringement-guideline-2026",
+        "locator": "PDF pp.2–6：內部與外部第三方不法侵害"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第72題（官方答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-4a41a7a4e4",
+    "correctReason": "官方答案選C，但官方資料說明地面電纜可能遭碾壓、損壞，導體外露後可造成火災；題幹又未定義或提供「主要原因」比較資料，無法唯一排除C。",
+    "optionReasons": {
+      "A": "A短路會產生大電流與高熱，是電氣火災主要原因。",
+      "B": "B電氣火花可引燃周圍可燃物。",
+      "C": "C不是直接故障模式，但地面敷設會增加碾壓與絕緣損壞，進而帶來火災風險。",
+      "D": "D漏電可造成導體與接點發熱並引起火災。"
+    },
+    "keyPoint": "直接點火機制與造成線路受損的前置狀態都可能進入火災因果鏈。",
+    "examTip": "出現「主要原因」時要有比較基準，不能只憑名稱形式判斷。",
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-no-valid-option",
+    "conflictNote": "2026-08-21查核OSHA官方資料，地面電纜可遭人車碾壓而損壞，導體外露具有火災危害；題幹未提供主要原因的統計或範圍，不能獨立證明C必為唯一非主要原因，故不計分。",
+    "sourceRefs": [
+      {
+        "sourceId": "us-osha-electrical-incidents",
+        "locator": "Lack of ground-fault protection：insulation breaks, short-circuits and fire"
+      },
+      {
+        "sourceId": "us-osha-electrical-flexible-cords",
+        "locator": "Damage and Flexible Cords：地面線路受碾壓、絆倒與絕緣受損風險"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第73題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-05c3f16c07",
+    "correctReason": "受僱勞工的職災保險效力自到職當日起算，至離職當日停止，故B。",
+    "optionReasons": {
+      "A": "A不以雇主完成通知的日期延後保險效力。",
+      "B": "B正確；到職即開始，保障不因行政申報延誤而落空。",
+      "C": "C雇主內部訂定日期不是法定起算點。",
+      "D": "D勞雇合意也不能任意改變強制保險效力期間。"
+    },
+    "keyPoint": "職災保險採到職即生效、離職當日停止。",
+    "examTip": "把實際到離職日期與申報日期分開。",
+    "sourceRefs": [
+      {
+        "sourceId": "occupational-accident-insurance-act",
+        "locator": "第13條第1項"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第74題（官方答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-29c9da84c9",
+    "correctReason": "勞工職業災害保險以勞動部勞工保險局為保險人並辦理保險業務，故D。",
+    "optionReasons": {
+      "A": "A職災預防及重建中心執行預防重建服務，不是保險人。",
+      "B": "B職安署主管安全衛生政策與監督，不辦理保險人業務。",
+      "C": "C勞動基金運用局辦理基金投資運用，不是保險人。",
+      "D": "D正確；勞工保險局是法律明定的保險人。"
+    },
+    "keyPoint": "職災保險人＝勞動部勞工保險局。",
+    "examTip": "主管、基金運用與預防重建機構職掌不能互換。",
+    "sourceRefs": [
+      {
+        "sourceId": "occupational-accident-insurance-act",
+        "locator": "第3條第1項"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第75題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-21d8874b00",
+    "correctReason": "童工每日工作時間不得超過八小時，A符合勞動基準法。",
+    "optionReasons": {
+      "A": "A正確；童工每日工作上限為八小時。",
+      "B": "B錯誤；禁止時段是午後八時至翌晨六時，不是到翌晨八時。",
+      "C": "C錯誤；童工不得於例假日工作。",
+      "D": "D錯誤；童工沒有僅給最低工資七成的例外。"
+    },
+    "keyPoint": "童工工時記每日8小時、每週40小時、晚8至早6禁工。",
+    "examTip": "夜間禁工終點是早上6時，常被改寫成8時。",
+    "sourceRefs": [
+      {
+        "sourceId": "labor-standards-act",
+        "locator": "第44條、第47條、第48條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第76題（官方答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-53b72c67ba",
+    "correctReason": "事業單位不服勞動檢查結果，應在通知書送達次日起十日內以書面提出異議，故D。",
+    "optionReasons": {
+      "A": "A一般申訴不是本條針對檢查結果的法定程序名稱。",
+      "B": "B陳情不能取代施行細則明定的異議程序。",
+      "C": "C抗議不是勞動檢查法規定的救濟名稱。",
+      "D": "D正確；程序名稱為向勞動檢查機構提出異議。"
+    },
+    "keyPoint": "勞檢結果救濟關鍵詞是10日內書面異議。",
+    "examTip": "程序題精確背法定名稱，別用日常同義詞。",
+    "sourceRefs": [
+      {
+        "sourceId": "labor-inspection-enforcement-rules",
+        "locator": "第21條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第77題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-93200c2a21",
+    "correctReason": "官方答案B沿用舊制訴訟扶助文字，但2026-07-01施行的現行職安法第40條已是刑罰規定，現行法亦無題示扶助條文；欠缺原題日期及同期主法證據，不能歷史計分。",
+    "optionReasons": {
+      "A": "A災害理賠是保險或賠償請求，不是本條民間團體服務名稱。",
+      "B": "B是官方答案所依的舊制用語，但不能由現行第40條證成。",
+      "C": "C精神補償可能是個案請求內容，但不是題示制度名稱。",
+      "D": "D國家賠償須有公權力違法等要件，與本制度不同。"
+    },
+    "keyPoint": "2026年修法後第40條已改為刑罰規定，舊制題必須另有同期主法才能歷史計分。",
+    "examTip": "題庫答案涉及已刪除制度時，不能拿現行同條號倒推舊答案。",
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-no-valid-option",
+    "conflictNote": "2026-08-21查核現行職安法，第39條為申訴保護、第40條為刑罰，已無題示委託民間團體訴訟扶助文字；官方A18資料未提供原題生效日，且本批沒有可區隔同期與現行規則的兩筆主法證據，依歷史評分規則不計分。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第39條、第40條（2026-07-01現行）"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第78題（官方答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-5d41b81800",
+    "correctReason": "官方答案列D，但C與D都違反現行規定：加班費不得協商一律改成0.5倍，補休也須依勞工意願並經雇主同意；本題沒有唯一錯誤選項。",
+    "optionReasons": {
+      "A": "A正確；平日前兩小時至少按平日每小時工資額加給三分之一。",
+      "B": "B正確；再延長兩小時內至少加給三分之二。",
+      "C": "C也錯誤；勞資協商不能把法定分段最低加給一律降為0.5倍。",
+      "D": "D也錯誤；加班不會因未經雇主同意就一律補休，補休有勞工意願與雇主同意要件。"
+    },
+    "keyPoint": "法定加班費最低標準不能由協商降低，補休也不是單方自動轉換。",
+    "examTip": "單選問錯誤卻同時出現C、D兩個法定錯誤時不得硬判。",
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-no-valid-option",
+    "conflictNote": "2026-08-21查核勞動基準法第24條及第32條之1，C、D均為錯誤敘述；欠缺可證明原題僅D錯誤的同期獨立官方依據，故保留官方鍵但退出計分。",
+    "sourceRefs": [
+      {
+        "sourceId": "labor-standards-act",
+        "locator": "第24條第1項、第32條之1"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第79題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-625afdf5b4",
+    "correctReason": "農藥、火藥類製造與石油裂解石化場所均屬法定危險性工作場所類型；一般金屬表面處理未依題示條件列入，故B。",
+    "optionReasons": {
+      "A": "A農藥製造涉及特定危險有害製程，屬列管類型。",
+      "B": "B正確；僅稱金屬表面處理，未命中辦法列舉的危險性工作場所。",
+      "C": "C火藥類製造具有重大火災爆炸危害，依法列管。",
+      "D": "D石油裂解石化工業工作場所是明文列舉類型。"
+    },
+    "keyPoint": "危險性工作場所採法定製程與規模條件認定。",
+    "examTip": "不要因名稱聽起來危險就自行擴張列舉。",
+    "sourceRefs": [
+      {
+        "sourceId": "dangerous-workplace-review-rules",
+        "locator": "第2條第1項"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第80題（官方答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-adc4d8c365",
+    "correctReason": "一百一十伏特仍可能造成致命感電，A宣稱不致死亡是錯誤敘述。",
+    "optionReasons": {
+      "A": "A錯誤；傷害取決於通過人體電流、路徑、時間與環境，不可用110伏特保證安全。",
+      "B": "B電氣室應管制非工作人員進入，以免誤觸帶電設備。",
+      "C": "C濕手會降低皮膚電阻；切斷開關應動作迅速確實。",
+      "D": "D依設施規則定義，220伏特屬低壓範圍。"
+    },
+    "keyPoint": "低壓不等於無致命風險，110伏特也能造成死亡。",
+    "examTip": "電壓分類與人體安全是兩個不同判斷。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第3條、第253條、第276條"
+      },
+      {
+        "sourceId": "nasa-fuses-electric-shock-guide",
+        "locator": "Electric shock：危險電流、致命心律影響與住宅電路防護"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第81題（官方答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-4eacd91306",
+    "correctReason": "平土機、推土機與鏟土機均屬車輛系營建機械；堆高機是另一類車輛機械，故B。",
+    "optionReasons": {
+      "A": "A平土機屬整地用車輛系營建機械。",
+      "B": "B正確；堆高機在設施規則中另有專節規範。",
+      "C": "C推土機是典型車輛系營建機械。",
+      "D": "D鏟土機亦屬掘削、整地或裝載用途的營建機械。"
+    },
+    "keyPoint": "車輛系營建機械與堆高機分章分類。",
+    "examTip": "看到堆高機不要因有輪子就歸營建機械。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第2條第1款、第116條、第151條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第82題（官方答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-26485726be",
+    "correctReason": "僅受傷而無須住院，未達第37條所列重大職災通報門檻，故B為非屬。",
+    "optionReasons": {
+      "A": "A死亡災害須於八小時內通報。",
+      "B": "B正確；一人受傷且不需住院不在三款強制通報情形。",
+      "C": "C罹災人數三人以上，不論題示是否住院，屬通報情形。",
+      "D": "D一人以上且需住院治療亦須八小時內通報。"
+    },
+    "keyPoint": "8小時通報三類：死亡、三人以上、一人以上住院。",
+    "examTip": "普通門診受傷與住院一人以上要分清。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第37條第2項第1款至第3款"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第83題（官方答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-d142b585d7",
+    "correctReason": "自動檢查包含定期檢查、重點檢查與作業檢點；勞工健康檢查是健康管理制度，故D非屬。",
+    "optionReasons": {
+      "A": "A機械定期檢查是自動檢查的一類。",
+      "B": "B特定機械設備在特定時機實施重點檢查。",
+      "C": "C作業開始前或作業中依規定辦理作業檢點。",
+      "D": "D正確；健康檢查依職安法與健康保護規則辦理，不是設備自動檢查。"
+    },
+    "keyPoint": "自動檢查對設備作業；健康檢查對勞工健康。",
+    "examTip": "同樣叫檢查，先辨識受檢對象。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第13條、第16條、第40條至第80條"
+      },
+      {
+        "sourceId": "osha-act",
+        "locator": "第20條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第84題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-1511b83cc0",
+    "correctReason": "機械操作點的捲夾危害應優先以護圍、護罩隔離，A是直接工程防護。",
+    "optionReasons": {
+      "A": "A正確；護圍護罩可阻止身體進入危險運動範圍。",
+      "B": "B棉紗手套可能被旋轉部位捲入，反而增加風險。",
+      "C": "C一般防護衣不能阻止手部進入操作點。",
+      "D": "D教育訓練重要，但不能取代可行的機械防護。"
+    },
+    "keyPoint": "操作點防護優先用護罩、護圍或連鎖裝置隔離。",
+    "examTip": "問機械捲夾「防護裝置」時選工程設備，不選行政措施。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第43條、第57條"
+      },
+      {
+        "sourceId": "us-osha-machine-guarding-guards",
+        "locator": "Guards：point of operation"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第85題（官方答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-3e2f67e3ac",
+    "correctReason": "過捲揚警報裝置過度靈敏會提早警示或停止，不是吊物飛落原因；D為非屬。",
+    "optionReasons": {
+      "A": "A吊鉤無防滑舌片可能使吊索脫鉤而飛落。",
+      "B": "B鋼索斷裂會失去承載，直接造成吊物落下。",
+      "C": "C超過額定荷重可能使鋼索、吊具或機構失效。",
+      "D": "D正確；危險是裝置失效或不靈敏，不是過度靈敏。"
+    },
+    "keyPoint": "吊掛飛落原因看承載、吊索吊鉤與安全裝置失效。",
+    "examTip": "警報太早與警報失效的危險方向相反。",
+    "sourceRefs": [
+      {
+        "sourceId": "lifting-equipment-safety-rules",
+        "locator": "第22條、第23條、第63條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第86題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-c66e4f374e",
+    "correctReason": "官方答案選B；但現行官方資料雖列舉若干不安全行為，未建立『不遵守工作守則』必然且唯一歸入B、而非管理缺陷的分類規則。",
+    "optionReasons": {
+      "A": "A描述設備類別；題幹沒有指出機械或防護裝置缺陷，但引用資料也未提供完整排他分類表。",
+      "B": "B是官方答案；研究所資料列未戴防護具、不安全攀爬等為不安全行為，卻未直接把所有違反守則歸入此類。",
+      "C": "C描述環境或設施狀態；題幹沒有交代場所狀態，但引用資料不足以完成排他分類。",
+      "D": "D可能涉及教育、監督或制度落實；官方資料未提供規則，證明題示情形只能算B而不能涉及管理缺陷。"
+    },
+    "keyPoint": "事故原因分類題必須有直接且排他的官方分類依據，不能從單一案例敘述自行類推。",
+    "examTip": "官方鍵不等於實質證據；欠缺分類定義時應排除計分。",
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-no-valid-option",
+    "conflictNote": "2026-08-21查核現行官方資料，僅能確認未戴防護具、不安全攀爬等具體樣態曾列為不安全行為，未找到把『不遵守安全衛生工作守則』直接且唯一歸入不安全行為的第一級分類權威；亦無同期一級來源可獨立支持原答案，故不計分。",
+    "sourceRefs": [
+      {
+        "sourceId": "taiwan-ilosh-unsafe-behavior-alert",
+        "locator": "第三節『營造業主要不安全行為之樣態』及第六節勞工應注意事項：資料列舉具體樣態，但未提供違反守則之排他分類規則"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第87題（官方答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-3267db8758",
+    "correctReason": "在局限空間使用柴油內燃機會消耗氧氣並產生一氧化碳等廢氣，反而增加缺氧中毒，故C不是預防措施。",
+    "optionReasons": {
+      "A": "A強制通風可補充新鮮空氣並降低有害物濃度。",
+      "B": "B進入許可程序可確認隔離、監測、監視與救援條件。",
+      "C": "C正確；柴油機廢氣在局限空間累積會製造新危害。",
+      "D": "D進入前及作業中測定氧氣、危險物與有害物濃度是必要措施。"
+    },
+    "keyPoint": "局限空間控制：辨識、隔離、通風、監測、許可、監視救援。",
+    "examTip": "內燃機不能拿進密閉空間當照明電源。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第19條之1、第29條之1至第29條之6"
+      },
+      {
+        "sourceId": "us-niosh-npg-carbon-monoxide",
+        "locator": "Exposure Routes and Symptoms"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第88題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-3115bdc214",
+    "correctReason": "一般通風可稀釋有害物、補充新鮮空氣並控制可燃濃度，但不能屏蔽游離輻射，故A。",
+    "optionReasons": {
+      "A": "A正確；游離輻射須用時間、距離、屏蔽等原則控制。",
+      "B": "B通風降低可燃性蒸氣濃度可協助防火爆。",
+      "C": "C稀釋空氣中有害氣體蒸氣是通風主要目的。",
+      "D": "D補充新鮮空氣與維持可接受氧氣濃度亦是目的。"
+    },
+    "keyPoint": "通風控制空氣污染物與氧氣，不控制穿透性輻射。",
+    "examTip": "危害型態不在空氣中傳輸時，先質疑通風能否控制。",
+    "sourceRefs": [
+      {
+        "sourceId": "us-osha-ventilation-technical-manual",
+        "locator": "Section III Chapter 3：Purposes of ventilation"
+      },
+      {
+        "sourceId": "us-epa-radiation-protection",
+        "locator": "Time, distance and shielding"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第89題（官方答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-37900b6289",
+    "correctReason": "已在職勞工首次改從事特別危害健康作業，應實施特殊健康檢查，故D。",
+    "optionReasons": {
+      "A": "A一般體格檢查用於僱用前的一般適性評估。",
+      "B": "B特殊體格檢查適用僱用或變更作業前的體格檢查語境，不是題示在職首次從事的法定答案。",
+      "C": "C題目未要求重新做一般體格檢查，且混入錯誤類型。",
+      "D": "D正確；在職首次從事特別危害健康作業應辦特殊健康檢查。"
+    },
+    "keyPoint": "在職首次特危作業考「特殊健康檢查」。",
+    "examTip": "先抓「已在職」，再排除體格檢查選項。",
+    "sourceRefs": [
+      {
+        "sourceId": "labor-health-protection-rules-2021-12-22",
+        "locator": "第18條第1項"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第90題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-3b9b7c6de0",
+    "correctReason": "噪音超過九十分貝的工作場所，雇主應標示並公告噪音危害預防事項，故D。",
+    "optionReasons": {
+      "A": "A七十五分貝不是本條標示公告門檻。",
+      "B": "B八十分貝也不是設施規則該項數字。",
+      "C": "C八十五分貝常見於其他聽力保護判讀，但非本題條文門檻。",
+      "D": "D正確；法定文字為噪音超過九十分貝。"
+    },
+    "keyPoint": "設施規則噪音危害標示門檻是超過90分貝。",
+    "examTip": "別把85分貝的暴露管理概念套到本條標示題。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第300條第4款"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第91題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-732fb5c4c8",
+    "correctReason": "工作安全分析用來找出危害、確定安全工具設備並支援訓練，不以懲罰犯錯員工為目的，故C。",
+    "optionReasons": {
+      "A": "A系統拆解工作步驟可發現並消除或控制危害。",
+      "B": "B分析結果可確認所需工具、設備與防護措施。",
+      "C": "C正確；懲罰會抑制通報，並非工作安全分析的預防目的。",
+      "D": "D安全步驟與控制措施可作在職訓練教材。"
+    },
+    "keyPoint": "JHA聚焦工作、危害與控制，不聚焦責怪個人。",
+    "examTip": "凡是懲罰、究責導向的選項通常違反預防分析目的。",
+    "sourceRefs": [
+      {
+        "sourceId": "us-osha-job-hazard-analysis",
+        "locator": "PDF pp.1–3：Why is job hazard analysis important?"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第92題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-68220db8be",
+    "correctReason": "異常壓力、超時工作及言語脅迫會影響心理與精神健康，屬勞工健康危害管理，故C。",
+    "optionReasons": {
+      "A": "A職業安全通常著重事故性機械、墜落等危害，未完整涵蓋題示心理結果。",
+      "B": "B職業衛生可評估環境暴露，但題幹直接指向身心健康管理。",
+      "C": "C正確；過勞與不法侵害均是職安法勞工身心健康預防事項。",
+      "D": "D環保處理外部環境污染，與個別勞工心理健康管理不同。"
+    },
+    "keyPoint": "職安法健康保護同時涵蓋過負荷與身心不法侵害。",
+    "examTip": "題幹結果落在心理精神狀況時，選勞工健康管理。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第6條第2項第2款、第3款"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第93題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-ab9c63ca5f",
+    "correctReason": "法規對妊娠作業限制依危害與重量門檻判斷，並非一律禁止提舉一公斤；C是錯誤敘述。",
+    "optionReasons": {
+      "A": "A砷、鉛等生殖毒性物質暴露應避免或依規定禁止。",
+      "B": "B每班長時間站立達規定程度屬母性健康風險。",
+      "C": "C錯誤；一公斤遠低於法定重物門檻，不能概括禁止。",
+      "D": "D重體力勞動可能對妊娠母體造成過度負荷，應避免。"
+    },
+    "keyPoint": "母性保護不是零負重，須核對連續與斷續搬運重量門檻。",
+    "examTip": "看到「1公斤一律避免」要查門檻，不用直覺作答。",
+    "sourceRefs": [
+      {
+        "sourceId": "minor-maternity-prohibited-work-standard",
+        "locator": "第3條、附表二"
+      },
+      {
+        "sourceId": "maternity-health-protection-rules",
+        "locator": "第3條、附表一"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第94題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-3f79f5a9b5",
+    "correctReason": "熱中暑是體溫調節失敗造成核心體溫明顯升高的急症，故C。",
+    "optionReasons": {
+      "A": "A體溫下降較符合低溫傷害，不是熱中暑。",
+      "B": "B體溫正常不能代表典型熱中暑病理。",
+      "C": "C正確；核心體溫升高並伴隨中樞神經症狀是警訊。",
+      "D": "D忽高忽低不是熱中暑的定義性判斷。"
+    },
+    "keyPoint": "熱中暑關鍵是高核心體溫加意識或神經異常。",
+    "examTip": "發現疑似中暑要立即降溫並啟動緊急醫療。",
+    "sourceRefs": [
+      {
+        "sourceId": "us-osha-heat-illness",
+        "locator": "Heat stroke：high body temperature and emergency response"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第95題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-d97e18f215",
+    "correctReason": "斷路會使電流路徑中斷而非造成過電流，因此D是不會使電路過電流的情形。",
+    "optionReasons": {
+      "A": "A設備過載使負載電流超過導線或設備額定。",
+      "B": "B短路形成低阻抗路徑，會產生極大故障電流。",
+      "C": "C漏電在故障路徑形成異常電流，需保護裝置切斷。",
+      "D": "D正確；開路狀態理想上電流為零。"
+    },
+    "keyPoint": "過電流常見過載、短路與故障電流；斷路則無完整回路。",
+    "examTip": "先用回路是否閉合判斷斷路選項。",
+    "sourceRefs": [
+      {
+        "sourceId": "nasa-fuses-electric-shock-guide",
+        "locator": "Fuses and circuits：open and excessive-current conditions"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第96題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-9e618a0544",
+    "correctReason": "尊重勞工私人界線、不過度介入私事，符合安全與尊嚴的職場文化，故D。",
+    "optionReasons": {
+      "A": "A不斷責備會造成羞辱與心理壓力。",
+      "B": "B公開長時間責罵侵害人格尊嚴並可能構成不法侵害。",
+      "C": "C強求明顯不必要或不可能工作是典型不當對待。",
+      "D": "D正確；不介入私人事宜展現對隱私與尊嚴的尊重。"
+    },
+    "keyPoint": "尊嚴職場以尊重、合理指派與安全申訴文化為核心。",
+    "examTip": "把管理必要性與侵入私領域分開。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第324條之3第1項、第2項"
+      },
+      {
+        "sourceId": "taiwan-osha-unlawful-infringement-guideline-2026",
+        "locator": "PDF p.4：安全、尊嚴、互相尊重及包容之職場文化"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第97題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-0943d8103e",
+    "correctReason": "動力堆高機型式驗證屬機械產品安全制度，與女性工作者妊娠母性健康保護較不相關，故D。",
+    "optionReasons": {
+      "A": "A職業安全衛生法第30、31條直接規範妊娠與母性健康。",
+      "B": "B禁止從事危險有害工作認定標準直接列出女性及未成年限制。",
+      "C": "C性別平等工作法規範產假、育嬰及工作平等等保護。",
+      "D": "D正確；堆高機型式驗證關注機械產品符合性，不是母性健康制度。"
+    },
+    "keyPoint": "母性保護法源看職安、危險有害工作限制與性別工作平等。",
+    "examTip": "機械型式驗證與個人母性健康是不同規制目的。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第30條、第31條"
+      },
+      {
+        "sourceId": "minor-maternity-prohibited-work-standard",
+        "locator": "第1條至第3條"
+      },
+      {
+        "sourceId": "gender-equality-employment-act",
+        "locator": "第15條至第23條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第98題（官方答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-c1066c7f72",
+    "correctReason": "緊閉門窗會使油漆溶劑蒸氣累積並提高火災爆炸風險，因此C是錯誤措施。",
+    "optionReasons": {
+      "A": "A確實通風可降低可燃蒸氣濃度。",
+      "B": "B電氣火花是點火源，必須使用適當設備並加以控制。",
+      "C": "C錯誤；減少擴散不能犧牲作業空間通風，否則濃度上升。",
+      "D": "D嚴禁煙火可控制明火與吸菸等點火源。"
+    },
+    "keyPoint": "油漆防火爆同時控制可燃蒸氣濃度與點火源。",
+    "examTip": "關窗不是防止揮發，而是讓蒸氣在室內累積。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第177條、第184條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第99題（官方答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90006-3b2746b5aa",
+    "correctReason": "物料若會受氣候變化或自然發火，最佳作法是與外界隔離並控制溫度、濕度，故C。",
+    "optionReasons": {
+      "A": "A自然通風可能引入水氣或氧氣，無法精確控制敏感物料條件。",
+      "B": "B單純密閉可能蓄熱或積聚氣體，未同時處理溫濕度。",
+      "C": "C正確；隔離外界並控制溫濕度能直接管理氣候與自熱條件。",
+      "D": "D避免日照有幫助，但靜置不能控制濕度、氧化與內部蓄熱。"
+    },
+    "keyPoint": "易受氣候或自然發火物料要做環境隔離與溫濕控制。",
+    "examTip": "題目問最佳措施時選能同時控制外界與內部條件者。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-facilities-rules",
+        "locator": "第158條"
+      },
+      {
+        "sourceId": "official-bank-90006-A18",
+        "locator": "A18第100題（官方答案C）"
+      }
+    ]
+  }
+]

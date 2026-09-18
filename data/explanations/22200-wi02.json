@@ -1,0 +1,2436 @@
+[
+  {
+    "questionId": "OFF-22200-4bd2b8a0a3",
+    "correctReason": "TOSHMS驗證是由事業單位自行向認可驗證機構申請的第三者驗證，不是取得法定營業資格的強制程序，因此A正確。",
+    "optionReasons": {
+      "A": "自願性驗證符合驗證指導要點的申請架構，事業單位可自行決定是否申請。",
+      "B": "通過系統驗證不會排除勞動檢查權，驗證證書不是免受檢查的法律許可。",
+      "C": "高風險事業須優先建置管理系統，不等於法律強制其先取得驗證證書。",
+      "D": "申請是向認可驗證機構辦理，費用依契約處理，並非向勞動部繳納驗證費。"
+    },
+    "keyPoint": "建置TOSHMS與申請第三者驗證是兩件事；驗證採自願申請。",
+    "examTip": "看到『強制通過驗證、免勞檢、向勞動部繳費』都要先排除。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-verification-guidance-2024",
+        "locator": "第2點、第4點至第6點"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第1題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-9f3c097cd6",
+    "correctReason": "TOSHMS以預防職災、強化自主管理及持續改善職安衛績效為目的；維護一般環境生態屬環境管理範疇，所以C不是其目的。",
+    "optionReasons": {
+      "A": "持續改善職業安全衛生績效明列於指引目的，屬系統核心成果。",
+      "B": "強化組織自主管理是導入系統化制度的重要目的，並非外部環境目標。",
+      "C": "維護環境生態主要由環境管理系統處理，不是TOSHMS所界定的職安衛目的。",
+      "D": "降低工作相關傷病與職業災害，正是預防導向管理系統要達成的結果。"
+    },
+    "keyPoint": "職安衛系統關注工作者安全健康；環境生態是另一管理領域。",
+    "examTip": "把ISO 14001式環境目標與TOSHMS職災預防目標分開。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "壹、目的及貳、基本概念"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第2題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-fe2e43c4f5",
+    "correctReason": "TOSHMS、CNS 45001及ILO-OSH都屬職業安全衛生管理系統或其指引；ISO 14001是環境管理系統，因此D正確。",
+    "optionReasons": {
+      "A": "TOSHMS就是臺灣職業安全衛生管理系統，名稱與範疇均符合題意。",
+      "B": "CNS 45001規範職業安全衛生管理系統要求，屬本題列舉的職安衛系統。",
+      "C": "ILO-OSH是國際勞工組織的職業安全衛生管理系統指引，亦屬同一領域。",
+      "D": "ISO 14001規範環境管理，不以工作者職業安全衛生為其系統主題。"
+    },
+    "keyPoint": "辨識系統名稱時，以管理對象區分職安衛、品質及環境。",
+    "examTip": "ISO 14001看到14001就聯想到環境；CNS 45001則是職安衛。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "貳、基本概念及圖一"
+      },
+      {
+        "sourceId": "toshms-cns45001-transition-2020",
+        "locator": "第3段：CNS 45001納為TOSHMS驗證標準"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第3題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-277ae6cebf",
+    "correctReason": "臺灣職業安全衛生管理系統的英文名稱為Taiwan Occupational Safety and Health Management System，正式簡稱TOSHMS，故選C。",
+    "optionReasons": {
+      "A": "VPP通常指自願保護方案，並不是臺灣職安衛管理系統的正式簡稱。",
+      "B": "OHSAS 18001是舊有國際職安衛管理規範名稱，不是臺灣制度的簡稱。",
+      "C": "TOSHMS由Taiwan、Occupational、Safety、Health、Management、System組成，答案正確。",
+      "D": "TS字母過於籠統，官方指引並未用它代表臺灣職安衛管理系統。"
+    },
+    "keyPoint": "臺灣職安衛管理系統正式縮寫為TOSHMS。",
+    "examTip": "縮寫題直接拆字：T＋OSH＋MS。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "封面及貳、基本概念"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第4題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-ee8e93031d",
+    "correctReason": "事故發生時的通報、急救、醫療救援、消防與疏散，都屬事前規劃的緊急應變措施，所以B正確。",
+    "optionReasons": {
+      "A": "變更管理處理製程、設備、物料或作業條件改變前後的風險，不是事故現場救援程序。",
+      "B": "緊急應變措施須涵蓋資訊、急救、消防、醫療及疏散等程序，與題幹完全相符。",
+      "C": "事故調查與分析在事件後找出原因及矯正方向，不能取代當下救援與疏散。",
+      "D": "稽核是評估管理系統是否適切有效的查核活動，不是現場緊急處置步驟。"
+    },
+    "keyPoint": "緊急應變管事故當下；事故調查管事後原因；稽核管系統有效性。",
+    "examTip": "題幹出現急救、消防、醫療、疏散，就鎖定緊急應變。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "肆、3.10緊急應變措施"
+      },
+      {
+        "sourceId": "emergency-response-guideline",
+        "locator": "第4點（三）至（六）"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第5題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-238967644e",
+    "correctReason": "申請TOSHMS驗證可以用來提升水準、接受第三者稽核或回應客戶要求，但無須向勞動檢查機構報備申請，故D錯誤。",
+    "optionReasons": {
+      "A": "透過系統驗證檢視制度落實程度，有助提升職安衛管理水準，屬合理動機。",
+      "B": "第三者稽核可提供獨立評估，協助組織確認是否符合驗證規範。",
+      "C": "供應鏈或客戶可能把管理系統證明列為交易要求，確實可能促成申請。",
+      "D": "驗證向認可驗證機構申請，法規沒有要求先向勞動檢查機構報備。"
+    },
+    "keyPoint": "驗證是認可驗證機構的第三者活動，不是勞檢機構的報備事項。",
+    "examTip": "凡把系統驗證程序說成勞檢報備或核准，通常是錯項。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-verification-guidance-2024",
+        "locator": "第4點至第8點"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第6題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-9f7557f6cf",
+    "correctReason": "TOSHMS的直接效益在降低事故、善後支出與營運中斷；產品品質抱怨屬品質管理議題，不能當作職安衛系統的必然效益，所以B錯誤。",
+    "optionReasons": {
+      "A": "辨識與控制工作危害可降低意外事故，屬職安衛管理系統的直接預期效益。",
+      "B": "產品品質抱怨主要反映品質管理，TOSHMS並不保證客戶對產品品質的抱怨下降。",
+      "C": "事故減少會連帶降低救災、補償、修復及停工等善後支出。",
+      "D": "透過預防及緊急準備可降低事故導致停工或供應中斷的營運衝擊。"
+    },
+    "keyPoint": "系統效益須與工作者安全健康及營運風險有直接關聯。",
+    "examTip": "看到『產品品質』先判斷是否把ISO 9001效益混入TOSHMS。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "壹、目的及肆、4評估"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第7題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-9719122180",
+    "correctReason": "政策可要求高風險事業優先推動或依法建置系統，但政府並未一概強制其取得第三者驗證，因此C是錯誤特色。",
+    "optionReasons": {
+      "A": "指引說明推動初期以大型且高風險事業為優先對象，此項符合制度沿革。",
+      "B": "TOSHMS以ILO-OSH精神結合國家標準要求，反映本土化與國際接軌。",
+      "C": "建置義務不等於驗證義務；法規未要求所有高風險單位必須通過第三者驗證。",
+      "D": "管理系統採共同的PDCA架構，設計上可與品質及環境管理系統整合。"
+    },
+    "keyPoint": "法定建置與自願驗證不可混為一談。",
+    "examTip": "題目若用『強制通過驗證』，要回頭找明確法源；沒有就不選。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "貳、基本概念"
+      },
+      {
+        "sourceId": "toshms-cns45001-transition-2020",
+        "locator": "第3段：CNS 45001納入TOSHMS驗證制度"
+      },
+      {
+        "sourceId": "toshms-verification-guidance-2024",
+        "locator": "第2點、第4點"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第8題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-ae5341b7dc",
+    "correctReason": "TOSHMS要求把政策、組織、規劃、評估與改善連成完整循環，是系統化而非只挑重點管理，所以A錯誤。",
+    "optionReasons": {
+      "A": "重點式管理容易割裂各要素，與指引要求的整體系統化架構不符。",
+      "B": "建立相互連結的制度、程序與責任正是系統化管理的意義。",
+      "C": "指引採事前辨識、評估及控制危害的預防理念，敘述正確。",
+      "D": "強化自主管理並持續改善職安衛績效，符合指引明定目的。"
+    },
+    "keyPoint": "TOSHMS是整體、系統化、預防性且持續改善的管理。",
+    "examTip": "把『重點式』視為與『系統化』相反的干擾詞。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "壹、目的；參、政策至改善措施"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第9題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-e720a076bd",
+    "correctReason": "指引的組織要素包括責任、能力與訓練、文件化、溝通及員工參與；目標則屬規劃與實施，所以C不包括在組織設計內。",
+    "optionReasons": {
+      "A": "文件化用來保存政策、程序與紀錄，列在組織要素內。",
+      "B": "能力與訓練確保人員勝任被指派的職安衛責任，屬組織設計。",
+      "C": "目標是在先期審查及風險評估後設定，歸於規劃與實施而非組織。",
+      "D": "內外部溝通是使資訊到達相關人員的組織運作要素。"
+    },
+    "keyPoint": "五大架構中，目標屬規劃與實施，不屬組織。",
+    "examTip": "用架構定位作答，不要只看各詞都像管理工作。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "參、2組織及參、3規劃與實施"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第10題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-98c82d04aa",
+    "correctReason": "變更管理、預防與控制、採購都列在規劃與實施；管理階層審查屬評估要素，因此A不包括。",
+    "optionReasons": {
+      "A": "管理階層審查用來定期評估系統整體適切性與有效性，歸入評估階段。",
+      "B": "變更前辨識與控制新增風險，是規劃與實施的控制工作。",
+      "C": "依控制層級預防或降低危害，明列於規劃與實施。",
+      "D": "採購規格與驗收納入職安衛要求，亦是規劃與實施項目。"
+    },
+    "keyPoint": "管理階層審查屬Check；變更、控制與採購屬Plan/Do。",
+    "examTip": "先把選項放回五大要素，跨錯層級的就是答案。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "參、3規劃與實施及參、4評估"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第11題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-bab5b205bb",
+    "correctReason": "TOSHMS驗證由經認可的驗證機構受理與執行，事業單位應向該機構申請，所以D正確。",
+    "optionReasons": {
+      "A": "地方主管機關負責行政監督，並非TOSHMS證書的申請受理者。",
+      "B": "經濟部工業局不是本驗證制度所定的驗證申請窗口。",
+      "C": "勞動檢查機構依法檢查事業單位，不代替第三者驗證機構核發證書。",
+      "D": "認可驗證機構依驗證程序受理、稽核及作成驗證決定，符合題意。"
+    },
+    "keyPoint": "TOSHMS驗證申請對象是認可驗證機構。",
+    "examTip": "把主管、勞檢與驗證三種角色分開，避免看到政府名稱就選。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-verification-guidance-2024",
+        "locator": "第4點至第8點"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第12題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-759d9dd169",
+    "correctReason": "管理系統需要資源、權責及組織決策，必須先取得雇主或高階主管的支持與承諾，單靠幕僚或基層主管無法有效推動，因此C正確。",
+    "optionReasons": {
+      "A": "現場領班是執行關鍵，但無法代表組織提供全公司資源與政策承諾。",
+      "B": "業務主管只掌管部分功能，通常無權作出全組織職安衛承諾。",
+      "C": "雇主或高階主管可核定政策、配置資源並建立責任，正是首要支持者。",
+      "D": "職安衛人員負責專業規劃與推動，但不能取代雇主的最高責任與承諾。"
+    },
+    "keyPoint": "高階承諾是管理系統成立與持續運作的起點。",
+    "examTip": "問『先獲得誰支持』，優先找能決定政策與資源的雇主或最高管理階層。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "參、1.1政策及參、2.1責任與義務"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第13題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-08fe4d67b8",
+    "correctReason": "指引把改善措施分為預防與矯正措施，以及持續改善兩部分，所以A正確。",
+    "optionReasons": {
+      "A": "預防與矯正措施處理潛在及已發生的不符合，與持續改善共同構成改善要素。",
+      "B": "先期審查是建置初期了解現況的規劃工作，不屬改善措施的並列內容。",
+      "C": "風險評估用於辨識與排序危害，歸於規劃與實施。",
+      "D": "文件化是組織與制度維持要素，不是改善措施的兩個子項之一。"
+    },
+    "keyPoint": "改善措施＝預防與矯正措施＋持續改善。",
+    "examTip": "把『改善』與『矯正』配對；先期審查和風險評估都在前端規劃。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "參、5改善措施：5.1、5.2"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第14題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：官方答案A與現行TOSHMS指引改善措施架構一致。"
+  },
+  {
+    "questionId": "OFF-22200-3f6b3d124c",
+    "correctReason": "預防與控制應先在源頭消除危害及風險，不能消除時才依序採工程、行政及個人防護措施，因此D是第一優先。",
+    "optionReasons": {
+      "A": "護欄護蓋屬工程控制，只有在源頭消除不可行時才是後續層級。",
+      "B": "個人防護具依賴使用者且只隔離個人，位於控制層級後端。",
+      "C": "教育訓練屬行政管理措施，不能優先於消除危害本身。",
+      "D": "源頭消除直接移除危害或風險，符合指引明定的第一順位。"
+    },
+    "keyPoint": "控制層級由強到弱：消除→工程→行政→個人防護。",
+    "examTip": "題目問第一優先，一律先找能從源頭消除危害的選項。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "肆、3.6預防與控制措施之層級順序"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第15題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：控制層級仍以源頭消除為第一順位，答案D無衝突。"
+  },
+  {
+    "questionId": "OFF-22200-bad59481b6",
+    "correctReason": "被動指標呈現事故或傷病已發生後的結果，職業傷病統計正是典型落後資料，所以B正確。",
+    "optionReasons": {
+      "A": "教育訓練人數是投入或活動量，屬較偏主動的過程指標。",
+      "B": "職業傷病統計記錄已發生結果，符合被動或落後指標的定義。",
+      "C": "作業環境監測可在傷病發生前顯示暴露狀況，較偏主動監督。",
+      "D": "設備故障率可用於預防維護，但不是指引列舉的典型職業傷病被動指標。"
+    },
+    "keyPoint": "被動指標看事故傷病結果；主動指標看活動、控制與暴露狀況。",
+    "examTip": "看到傷病件數、頻率、損失日數，通常歸入被動指標。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "肆、4.1績效監督與量測"
+      },
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、二、（二）目標（領先指標與落後指標）"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第16題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：現行指導原則仍把災害件數、頻率及傷病損失日數列為落後指標，答案B一致。"
+  },
+  {
+    "questionId": "OFF-22200-9202aa113a",
+    "correctReason": "管理辦法第6條之1免除的是『一級管理單位應為專責』以及職業安全衛生業務主管應為專職的限制；管理單位仍須維持法定的一級地位，因此本題所問單位限制對應C『專責單位』。",
+    "optionReasons": {
+      "A": "條文沒有免除設置職業安全衛生管理單位本身，A不是被免除的限制。",
+      "B": "條文仍以一級管理單位為前提，只免除該一級管理單位『應為專責』的要求，並未免除一級地位。",
+      "C": "符合審查條件時，一級管理單位可不受應為專責之限制，C正確。",
+      "D": "第一線單位不是第6條及第6條之1所使用的法定層級概念。"
+    },
+    "keyPoint": "一級管理單位仍是一級；免除的是單位應為專責及業務主管應為專職的限制。",
+    "examTip": "留意『免專責』不等於『免設置』。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第6條、第6條之1"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第17題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-b252d1b109",
+    "correctReason": "系統稽核須依計畫定期執行，並評估所有管理系統要素是否適切有效，因此C正確。",
+    "optionReasons": {
+      "A": "組織應建立稽核方案與程序，不能以無需定期稽核為由省略。",
+      "B": "稽核不只查看部分文件，還須取得實施、績效及符合性的客觀證據。",
+      "C": "稽核範圍包含系統各要素，才能判斷整體是否有效運作。",
+      "D": "稽核屬系統運作後的評估階段，不是建置準備期的主要工作。"
+    },
+    "keyPoint": "稽核是有計畫、定期、涵蓋全系統要素的評估。",
+    "examTip": "凡說稽核只看文件、只看部分要素或不必定期，皆不正確。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "肆、4.3稽核"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第18題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-eded10cdf3",
+    "correctReason": "TOSHMS五大要素中的政策項目包含職業安全衛生政策與員工參與，因此A正確。",
+    "optionReasons": {
+      "A": "員工及其代表參與是政策要素的另一子項，與官方架構一致。",
+      "B": "目標是在政策基礎上於規劃與實施階段訂定，並非政策子項。",
+      "C": "管理階層審查歸在評估要素，用於檢討系統適切性。",
+      "D": "文件管理屬組織運作與文件化要求，不是政策項目的並列子項。"
+    },
+    "keyPoint": "政策要素包含政策本身與員工參與。",
+    "examTip": "五大架構定位：政策→組織→規劃實施→評估→改善。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "參、1政策：1.1政策、1.2員工參與"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第19題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-7605c3327f",
+    "correctReason": "管理系統先由最高管理階層確立職安衛政策，後續組織、規劃、查核與改善才有方向，所以D是首要項目。",
+    "optionReasons": {
+      "A": "稽核需在制度已建立並運作後才評估，不可能作為第一個系統要素。",
+      "B": "組織責任要依政策方向配置，排列在政策之後。",
+      "C": "控制措施源於危害辨識與規劃，並非管理系統起點。",
+      "D": "政策表明承諾與方向，是五大要素中的第一項。"
+    },
+    "keyPoint": "政策提供方向與承諾，是管理系統五大要素的起點。",
+    "examTip": "問『首先』就按官方五大架構順序選政策。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "參、系統五大主要要素及圖二"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第20題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-6ec09521e1",
+    "correctReason": "安全衛生政策須由雇主或最高管理階層承諾並簽署，因其負最終責任且能配置資源，所以B正確。",
+    "optionReasons": {
+      "A": "安全衛生人員可擬訂與推動政策，但不能取代雇主作最高承諾。",
+      "B": "雇主負有職安衛最終責任，應以政策展現承諾，答案正確。",
+      "C": "勞工應參與並遵循政策，但不是對整體政策作最終承諾的主體。",
+      "D": "第一線主管負責執行與監督，政策承諾仍須由雇主或最高階層作成。"
+    },
+    "keyPoint": "政策由雇主承諾；員工參與不會移轉雇主責任。",
+    "examTip": "政策題先找雇主或最高管理階層，不要誤選職安衛幕僚。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "肆、1.1職業安全衛生政策"
+      },
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、二、（一）政策"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第21題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-77b4c8c3ed",
+    "correctReason": "PDCA依序是Plan規劃、Do實施、Check檢查、Action改進，與A的四項順序完全一致。",
+    "optionReasons": {
+      "A": "規劃、實施、檢查、改進正確對應P、D、C、A。",
+      "B": "程序不是Plan的標準對應，且考核與改進順序也不符PDCA。",
+      "C": "Development與Confirmation不是TOSHMS指引對D、C採用的管理功能。",
+      "D": "檢討排在執行之前且缺少明確檢查階段，未正確呈現循環。"
+    },
+    "keyPoint": "PDCA＝規劃、實施、檢查、改進。",
+    "examTip": "先翻成四個英文字，再比選項順序，避免被近義詞干擾。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "貳、基本概念及圖一PDCA循環"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第22題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-eeb2d1e955",
+    "correctReason": "建置期先做先期審查、風險評估並訂定目標與方案；矯正措施要針對運作後發現的不符合採取，屬改善階段，故D不是建置期主要工作。",
+    "optionReasons": {
+      "A": "先期審查用來盤點現況與法規落差，是建置初期的重要基礎。",
+      "B": "風險評估辨識及排序危害，建置控制方案前必須完成。",
+      "C": "根據政策與評估結果設定目標及方案，屬建置期的規劃工作。",
+      "D": "矯正措施針對已辨識的不符合或事件原因，通常在系統運作與查核後啟動。"
+    },
+    "keyPoint": "建置期重在審查、評估、目標方案；矯正屬運作後改善。",
+    "examTip": "用時間軸判斷：先建制度，再查核，發現不符合後才矯正。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "肆、3.1先期審查、3.3目標、伍、5.1預防與矯正措施"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第23題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：題目未引用已修法規，且TOSHMS建置與改善階段的區分仍一致，答案D無衝突。"
+  },
+  {
+    "questionId": "OFF-22200-efdfe89d16",
+    "correctReason": "現行管理辦法第12條之1列有教育訓練、安全衛生資訊及個人防護具管理，沒有工作時間規劃，因此C仍是非計畫列舉事項。",
+    "optionReasons": {
+      "A": "安全衛生教育訓練是現行第12條之1第8款的計畫事項。",
+      "B": "安全衛生資訊的蒐集、分享及運用列於現行第11款。",
+      "C": "工作時間規劃未列在15款職安衛管理計畫事項中，故為答案。",
+      "D": "個人防護具管理列於現行第9款，必須依風險納入計畫。"
+    },
+    "keyPoint": "2026年7月起計畫法源移至管理辦法第12條之1，共15款。",
+    "examTip": "舊題雖寫施行細則，作答應核對現行管理辦法第12條之1。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第12條之1第4項第8款、第9款、第11款"
+      },
+      {
+        "sourceId": "osha-enforcement-rules-2020-02-27",
+        "locator": "第31條第8款、第9款、第12款（歷史法源）"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第24題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：原法源施行細則第31條已於2026-07-01刪除並移列管理辦法第12條之1；A、B、D仍明列，C仍未列，答案不變。"
+  },
+  {
+    "questionId": "OFF-22200-13b78cb6bc",
+    "correctReason": "現行計畫事項要求調查處理及統計分析職災、虛驚事故與影響身心健康事件，不包含產品不合格品，所以A正確。",
+    "optionReasons": {
+      "A": "不合格品屬品質管理對象，不在職安衛事故調查分析的三類事件內。",
+      "B": "職業災害明列為應調查處理及統計分析的首要事故類型。",
+      "C": "影響身心健康事件已明文納入計畫事項，不能排除。",
+      "D": "虛驚事故雖未造成損失，仍須調查以預防類似危害演變為事故。"
+    },
+    "keyPoint": "事故分析三類：職災、虛驚事故、影響身心健康事件。",
+    "examTip": "看到不合格品，辨識為品質用語，不要混入職安衛事件調查。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第12條之1第4項第13款"
+      },
+      {
+        "sourceId": "osha-enforcement-rules-2020-02-27",
+        "locator": "第31條第14款（歷史法源）"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第25題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：法源雖由舊施行細則移至管理辦法，三類調查事件未變，不合格品仍非列舉事項。"
+  },
+  {
+    "questionId": "OFF-22200-75695f7512",
+    "correctReason": "原題適用的2020-02-27版施行細則第31條確實逐款列出16項職業安全衛生管理計畫事項，故歷史答案A（16項）應計分。2026-07-01起該條刪除，現行管理辦法第12條之1第4項改列15款。",
+    "optionReasons": {
+      "A": "16是舊施行細則第31條的歷史數字；該條已刪除，不能作為現行答案。",
+      "B": "14既不是舊法16款，也不是現行15款，無任何適用版本支持。",
+      "C": "12低於現行15款及舊法16款，並非管理計畫法定項目總數。",
+      "D": "10同樣不符任何相關版本，不能因便於記憶而縮減項目。"
+    },
+    "keyPoint": "現行職安衛管理計畫共15款；舊施行細則曾為16款。",
+    "examTip": "原題按舊施行細則選16；現行複習另記2026-07-01起管理辦法改列15款。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第12條之1第4項第1款至第15款（2026-07-01施行）"
+      },
+      {
+        "sourceId": "osha-enforcement-rules-2020-02-27",
+        "locator": "第31條第1款至第16款（沿用至2026-06-30）"
+      },
+      {
+        "sourceId": "osha-enforcement-rules",
+        "locator": "第31條（2026-07-01刪除）"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第26題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "歷史評分依2020-02-27版施行細則第31條，答案A的16項唯一成立；2026-07-01起該條刪除且現行管理辦法改列15款，現行無相符選項但不回溯改分。",
+    "historicalGrading": {
+      "basisDate": "2020-02-27",
+      "basisSourceRef": { "sourceId": "osha-enforcement-rules-2020-02-27", "locator": "第31條第1款至第16款（沿用至2026-06-30）" },
+      "currentLawDate": "2026-07-01",
+      "currentLawSourceRef": { "sourceId": "osha-management-measures", "locator": "第12條之1第4項第1款至第15款（2026-07-01施行）" }
+    }
+  },
+  {
+    "questionId": "OFF-22200-6ed169ed25",
+    "correctReason": "管理辦法把職安衛人員定位為擬訂、規劃、推動及查核管理事項並指導部門實施；由其彙整各部門自動檢查執行計畫，符合C。",
+    "optionReasons": {
+      "A": "勞工代表參與政策與特定法定事項，不負責例行彙整各部門檢查計畫。",
+      "B": "雇主負最終核定與資源責任，但通常不親自執行跨部門資料彙整。",
+      "C": "職安衛人員具整合規劃、推動及查核職責，最符合彙整各部門計畫的角色。",
+      "D": "人事主管主要處理人力資源，管理辦法未把自動檢查計畫彙整列為其職責。"
+    },
+    "keyPoint": "職安衛人員負責跨部門規劃整合，各部門仍對本身執行負責。",
+    "examTip": "問彙整者選職安衛幕僚；問最終核定者再選雇主。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第5條之1、第79條"
+      },
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、二、（三）各單位職責"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第27題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-1ca50e2f06",
+    "correctReason": "管理辦法第12條之1要求依事業單位規模、性質及風險評估結果訂定計畫；題目空格與『規模及性質』固定組合相符，故D正確。",
+    "optionReasons": {
+      "A": "產品可能影響個別危害，但不是條文與事業規模並列的法定基準。",
+      "B": "範圍未出現在第12條之1的訂定基準，不能取代事業性質。",
+      "C": "行業可反映部分性質，法條仍使用更完整的『性質』用語。",
+      "D": "性質與規模、風險評估結果共同決定管理計畫內容，符合現行條文。"
+    },
+    "keyPoint": "現行三基準為規模、性質及風險評估結果。",
+    "examTip": "題目只留一格時選性質；但要知道2026年條文另明列風險評估結果。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第12條之1第2項"
+      },
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、一、定義"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第28題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：2026年條文新增明示風險評估結果，但仍保留『規模及性質』，答案D不變。"
+  },
+  {
+    "questionId": "OFF-22200-ee96d98bc1",
+    "correctReason": "現行條文准許『勞工人數未滿30人』者以執行紀錄或文件代替管理計畫；題幹卻問『多少人以下』，會把剛好30人也納入，四個選項均不精確。",
+    "optionReasons": {
+      "A": "選30配合『以下』會成為30人以下，包含30人；現行法只准未滿30人，故A不成立。",
+      "B": "50人以下明顯超過未滿30人的適用上限，無法使用替代文件。",
+      "C": "100人以下把大量依法應訂計畫者納入，與第12條之1牴觸。",
+      "D": "300人以下更遠超法定小型事業範圍，不能作為替代門檻。"
+    },
+    "keyPoint": "未滿30人＝最多29人；30人以下＝包含30人，兩者不同。",
+    "examTip": "門檻題逐字辨識『未滿』與『以下』；邊界不同就不能勉強選。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第12條之1第2項"
+      },
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、一、定義"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第29題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-no-valid-option",
+    "conflictNote": "2026-08-20查核：現行第12條之1第2項明定『未滿三十人』，題幹『多少人以下』使官方A包含30人，造成無精確有效選項。"
+  },
+  {
+    "questionId": "OFF-22200-6c63876afe",
+    "correctReason": "現行指導原則要求書面政策傳達全體員工、承攬人及利害關係人，並未把一般醫療機構列為必然接收對象，所以B正確。",
+    "optionReasons": {
+      "A": "勞工是政策落實的核心對象，必須知悉組織的職安衛承諾與方向。",
+      "B": "醫療機構若非承攬人或其他利害關係人，指導原則沒有要求一律傳達。",
+      "C": "承攬人進入或影響工作場所風險，明列為政策須傳達的對象。",
+      "D": "利害關係人關切組織職安衛績效，亦列在政策傳達範圍。"
+    },
+    "keyPoint": "政策傳達三群：全體員工、承攬人、利害關係人。",
+    "examTip": "問不須傳達者，就找未必與組織職安衛風險有關的外部機構。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、二、（一）政策"
+      },
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "肆、1.1政策及2.5溝通"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第30題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：2026年指導原則仍明列員工、承攬人及利害關係人，未列一般醫療機構，答案B一致。"
+  },
+  {
+    "questionId": "OFF-22200-c8ebfad446",
+    "correctReason": "主動目標衡量事前投入與預防活動；完成250人次教育訓練是可在災害前追蹤的活動量，所以C正確。",
+    "optionReasons": {
+      "A": "職災頻率是事故發生後統計的結果，屬落後或被動目標。",
+      "B": "交通事故為零仍以事故結果衡量，並非主動預防活動指標。",
+      "C": "教育訓練人次反映預防活動執行量，可作為主動目標。",
+      "D": "無失能職災是結果性紀錄，屬被動而非主動目標。"
+    },
+    "keyPoint": "主動目標看預防活動；被動目標看事故、傷病及損失結果。",
+    "examTip": "四項中若三項都是『零事故／低頻率』，活動量那項通常是主動指標。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、二、（二）目標（領先指標與落後指標）"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第31題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：現行指導原則將教育訓練等過程活動歸於領先指標，答案C無衝突。"
+  },
+  {
+    "questionId": "OFF-22200-a0750041bc",
+    "correctReason": "為特殊需要或試驗而設定明確期間，期限到即恢復原狀，正是暫時性變更的特徵，因此B正確。",
+    "optionReasons": {
+      "A": "緊急性變更著重立即處置急迫狀況，不以預定期限屆滿復原為定義核心。",
+      "B": "暫時性變更必須界定期間並於期滿復原，完全符合題幹。",
+      "C": "永久性變更預期長期保留，不會在期限屆滿時恢復原狀。",
+      "D": "同型替換指規格與設計要素一致的替換，與有期限的試驗變更不同。"
+    },
+    "keyPoint": "暫時性變更有明確起訖時間，期滿須恢復或另辦永久變更。",
+    "examTip": "抓『界定期間、期滿恢復』兩個關鍵詞。",
+    "sourceRefs": [
+      {
+        "sourceId": "change-management-guideline",
+        "locator": "第4點（一）變更範圍及暫時性變更"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第32題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-ef0eb4b816",
+    "correctReason": "在請購規範中先訂材質安全等級，並確認符合法規及安全規範，是把職安衛要求納入採購流程，故D正確。",
+    "optionReasons": {
+      "A": "承攬管理針對交付工作及共同作業風險，不是機台材質請購規格。",
+      "B": "變更管理評估改變造成的新風險，題幹重點是採購前安全規格。",
+      "C": "風險管理是上位概念，題示請購、規格及法規確認有更精確的採購管理名稱。",
+      "D": "採購管理要求在請購與驗收階段納入安全衛生規格，答案正確。"
+    },
+    "keyPoint": "採購管理要在請購規格與驗收兩端把關安全衛生要求。",
+    "examTip": "題幹出現請購、供應商、規格或驗收，優先選採購管理。",
+    "sourceRefs": [
+      {
+        "sourceId": "procurement-management-guideline",
+        "locator": "第1點及第4點（一）至（三）"
+      },
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第12條之4"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第33題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-0eab100ae9",
+    "correctReason": "兩只閘閥的尺寸、壓力等級、填料材質與基本設計相同，只是廠牌不同，指引範例明確認定為同型物料替換，故A正確。",
+    "optionReasons": {
+      "A": "規格四要素一致，正是指引所列同型物料替換範例。",
+      "B": "若改成球閥或任一關鍵規格不同才屬非同型替換，本題並無差異。",
+      "C": "永久性描述變更期限，不足以推翻本題規格一致的同型判定。",
+      "D": "同型替換雖可依既有系統辦理，仍是一項物料替換，不能說完全沒有替換。"
+    },
+    "keyPoint": "同型替換比對尺寸、工作條件、材質及型式／基本設計。",
+    "examTip": "廠牌不同不必然是非同型；先逐項比對四個關鍵規格。",
+    "sourceRefs": [
+      {
+        "sourceId": "change-management-guideline",
+        "locator": "第4點（一）同型替換範例"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第34題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-511a9eb5d8",
+    "correctReason": "未造成傷害或損失，但暴露出將來可能造成事故的事件，定義上是虛驚事故，因此C正確。",
+    "optionReasons": {
+      "A": "輕微事故仍表示已造成某種傷害或損失，與題幹零損失不同。",
+      "B": "急救事故已需要急救處置，代表有人受傷，不符合未造成損失。",
+      "C": "虛驚事故沒有實際損失卻顯示事故潛勢，正合定義。",
+      "D": "失能事故造成工作能力損失，嚴重程度與題幹相反。"
+    },
+    "keyPoint": "虛驚事故重點是『沒有損失，但有事故潛勢』。",
+    "examTip": "先看有無實際傷害；無傷害但差點出事，就選虛驚事故。",
+    "sourceRefs": [
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "參、名詞定義：事故（accident）"
+      },
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第12條之1第4項第13款"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第35題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-40759eb2a4",
+    "correctReason": "緊急應變指引明定至少應規劃二條疏散路線及二處集合地點，並定期檢查保持通暢可用；條文沒有要求採最短距離，因此D不是疏散路線要求。",
+    "optionReasons": {
+      "A": "至少二條疏散路線是指引第4點（四）第4目明定的最低要求，A不是答案。",
+      "B": "事故發生前即須規劃路線、集合點與責任，不能臨時決定。",
+      "C": "指引要求定期檢查疏散路線與集合地點，使其保持通暢可用，C不是答案。",
+      "D": "指引規範最低路線數、集合地點及定期檢查，未規定路線必須是幾何上的最短距離，D正確。"
+    },
+    "keyPoint": "至少應規劃二條疏散路線及二處集合地點，並定期檢查保持通暢可用；最短距離不是明定條件。",
+    "examTip": "問『非要求』時，排除看似有效率但可能穿越危害區的最短距離。",
+    "sourceRefs": [
+      {
+        "sourceId": "emergency-response-guideline",
+        "locator": "第4點（四）第4目：至少二條疏散路線、二處集合地點及定期檢查"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第36題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-68995d67ca",
+    "correctReason": "『失能傷害頻率在0.13以下』是具體且可量測的預期成果，屬職安衛管理計畫的計畫目標，所以B正確。",
+    "optionReasons": {
+      "A": "基本方針表達原則性方向，不會只用一個量化頻率門檻呈現。",
+      "B": "明確的頻率上限具體、可量測，符合計畫目標的性質。",
+      "C": "實施細目會說明方法、責任與資源，不是單一成果數值。",
+      "D": "預定進度回答何時完成，0.13是績效數值而非時間。"
+    },
+    "keyPoint": "量化成果值是目標；日期是進度；做法與責任才是實施內容。",
+    "examTip": "看到『下降多少、低於多少』，先判定為計畫目標。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、二、（二）目標"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第37題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：指導原則仍要求具體、可量測且可行的目標，頻率0.13以下屬目標，答案B一致。"
+  },
+  {
+    "questionId": "OFF-22200-197ae65653",
+    "correctReason": "管理計畫應考量現場實態、內部部門及勞工對職安衛的意見；外部客戶對產品品質的抱怨與職安衛計畫關聯較弱，所以B正確。",
+    "optionReasons": {
+      "A": "作業現場實態直接決定危害與控制需求，必須納入規劃。",
+      "B": "產品品質抱怨主要屬品質管理資訊，除非涉及安全風險，通常不是職安衛計畫重點。",
+      "C": "生產部門掌握製程與作業變化，其意見能協助辨識實務危害。",
+      "D": "勞工抱怨可能反映暴露、不安全設備或制度缺失，應納入考量。"
+    },
+    "keyPoint": "計畫考量須與工作場所危害、執行部門或勞工經驗有關。",
+    "examTip": "遇到外部產品品質抱怨，先確認是否只是把品質管理混入職安衛。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、一、定義；參、二、（二）目標"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第38題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：現行指導原則以風險評估、法規、職災統計及組織意見為計畫來源，純產品品質抱怨仍非核心，答案B無衝突。"
+  },
+  {
+    "questionId": "OFF-22200-a5ef2e0d63",
+    "correctReason": "檢討上年度職安衛計畫是為確認延續、增列與成效；修訂下半年度品質管理要點屬另一管理領域，故C較不屬於檢討目的。",
+    "optionReasons": {
+      "A": "辨認仍需持續的工作，可避免有效控制措施中斷，屬年度檢討目的。",
+      "B": "依新風險或未達目標增列工作，是滾動改善的重要結果。",
+      "C": "品質管理要點不等於職安衛計畫，且題目問上年度檢討並非下半年品質修訂。",
+      "D": "評估已完成工作的效果，是判斷措施有效性與下年度資源配置的基礎。"
+    },
+    "keyPoint": "年度檢討回答：哪些延續、哪些新增、已做工作效果如何。",
+    "examTip": "領域不同的品質管理選項通常是干擾項。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、二、（八）績效考核"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第39題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：現行指導原則仍以績效、修正及翌年度精進為檢討目的，答案C一致。"
+  },
+  {
+    "questionId": "OFF-22200-e94c63b3f6",
+    "correctReason": "管理計畫要把政策轉化成年度目標與措施，因此製作前必須先了解事業單位的安全衛生政策，答案為B。",
+    "optionReasons": {
+      "A": "經營績效可影響資源，但不能取代職安衛計畫的政策起點。",
+      "B": "政策提供管理方向與承諾，目標及計畫都應由此展開。",
+      "C": "職業教育程度可能影響訓練方法，並非所有計畫的首要依據。",
+      "D": "設備與流程是風險評估資料，但計畫仍須先與組織政策一致。"
+    },
+    "keyPoint": "計畫依政策定方向，再依風險評估訂目標與項目。",
+    "examTip": "問『先了解』優先找安全衛生政策；設備流程接著用於風險評估。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、二、（一）政策；參、二、（二）目標"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第40題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：現行指導原則仍要求由政策展開目標與年度計畫，答案B無衝突。"
+  },
+  {
+    "questionId": "OFF-22200-ca986ebeed",
+    "correctReason": "失能傷害案件下降5%描述要達成的量化成果，不是工作方法或項目名稱，因此屬計畫目標D。",
+    "optionReasons": {
+      "A": "計畫項目是機械管理、訓練或緊急應變等工作領域，不是下降5%的成果值。",
+      "B": "實施要領會說明如何執行，題幹只有預期下降幅度。",
+      "C": "工作項目是具體活動，例如檢查或教育訓練，與績效結果不同。",
+      "D": "下降5%具體且可量測，符合計畫目標要求。"
+    },
+    "keyPoint": "用百分比表達預期改善幅度，通常就是計畫目標。",
+    "examTip": "辨識『做什麼』與『做到多少』；後者是目標。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、二、（二）目標"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第41題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：量化下降5%仍符合現行具體可量測目標，答案D一致。"
+  },
+  {
+    "questionId": "OFF-22200-5101310aba",
+    "correctReason": "實施工作安全分析並訂定安全作業標準，對應管理計畫法定『安全衛生作業標準』領域，屬計畫項目B。",
+    "optionReasons": {
+      "A": "目標應表達預期績效值，工作安全分析及訂標準是執行活動。",
+      "B": "安全衛生作業標準是管理辦法明列的計畫項目，答案正確。",
+      "C": "工作項目可作更細活動拆解，但題幹問管理計畫所屬上位分類。",
+      "D": "實施要領是操作方法與程序，不是法定計畫項目名稱。"
+    },
+    "keyPoint": "安全作業標準是管理計畫15項之一，其下可安排JSA等活動。",
+    "examTip": "先找法定計畫項目名稱，再把具體工作歸類。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第12條之1第4項第6款"
+      },
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、二、（四）計畫項目第6目：安全衛生作業標準"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第42題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：現行第12條之1仍明列安全衛生作業標準，JSA與訂標準歸此項，答案B無衝突。"
+  },
+  {
+    "questionId": "OFF-22200-da29702798",
+    "correctReason": "要求在合格證6月期滿前完成定期檢查，設定的是完成期限與時程，因此屬工作進度D。",
+    "optionReasons": {
+      "A": "工作項目會寫申請鍋爐定期檢查本身，未必包含何時完成。",
+      "B": "計畫項目是機械設備管理等上位分類，不是6月前的時間安排。",
+      "C": "計畫目標描述預期成果，6月前只是在法定期限前排定執行。",
+      "D": "完成期限用於進度管制，正是工作進度的內容。"
+    },
+    "keyPoint": "日期或月份回答『何時完成』，屬進度或完成期限。",
+    "examTip": "看到『6月前』先找進度，不要被檢查工作本身帶去選項目。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、二、（五）實施方法與績效指標；參、二、（六）實施單位及人員、完成期限（鍋爐範例）"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第43題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-edea7a754d",
+    "correctReason": "擬訂自動檢查前要先確定哪些設備、作業與部位需要檢查，才能再決定週期、人員及結果處理，所以D為第一步。",
+    "optionReasons": {
+      "A": "檢查人員須依對象所需資格與能力指派，不能在對象未定前先決定。",
+      "B": "檢查週期取決於設備種類、法定頻率與風險，排在對象辨識之後。",
+      "C": "結果處理是檢查完成後的矯正與追蹤程序，不是擬訂起點。",
+      "D": "先選定檢查對象及項目，才能設計表單、頻率及責任，答案正確。"
+    },
+    "keyPoint": "自動檢查規劃順序先對象與項目，再週期、人員、方法及處理。",
+    "examTip": "問第一步先回答『檢查什麼』。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第13條至第16條、第79條、第80條"
+      },
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、二、（四）計畫項目第7目：定期檢查、重點檢查、作業檢點及現場巡視"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第44題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-d79138acdb",
+    "correctReason": "雇主負有訂定並實施自動檢查計畫的法定義務，最終核定亦應由雇主作成，所以D正確。",
+    "optionReasons": {
+      "A": "職安衛業務主管可擬訂、規劃及查核，但最終責任仍在雇主。",
+      "B": "各部門主管負責所轄執行，無權單獨核定整個事業單位計畫。",
+      "C": "題目所稱職業代表不是管理辦法的計畫核定角色。",
+      "D": "第79條直接以雇主為訂定與實施義務主體，與核定責任相符。"
+    },
+    "keyPoint": "自動檢查計畫由職安衛人員規劃整合，最終由雇主負責核定實施。",
+    "examTip": "擬訂、彙整與核定是不同角色；核定找法定義務主體雇主。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第79條"
+      },
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、二、（三）各單位職責"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第45題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-02bd3da6af",
+    "correctReason": "現行法只要求雇主訂定計畫及紀錄必要事項，並未唯一指定『執行部門主管』負責設計檢查表；各單位可依權責與專業分工，故本題不宜計分。",
+    "optionReasons": {
+      "A": "雇主負最終義務，但可授權專業單位設計表格，不能說必由雇主親自訂定。",
+      "B": "執行部門主管可能最了解作業，但法規與指導原則未把他列為唯一適任者。",
+      "C": "承攬商可提供其設備資料，卻不當然負責原事業單位全部檢查表格。",
+      "D": "維修保養人員可能具設備專業，也可能參與表格設計，不能一概排除。"
+    },
+    "keyPoint": "表格設計應依設備專業與組織權責分工，沒有跨事業通用的唯一職稱。",
+    "examTip": "題目用『較為妥適』而法源未指定唯一角色時，應標為非唯一答案。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第79條、第80條"
+      },
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、二、（三）各單位職責；參、二、（六）實施單位及人員、完成期限"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第46題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-no-valid-option",
+    "conflictNote": "2026-08-20查核：現行法與指導原則要求依組織職掌精確指派，未唯一指定執行部門主管訂表；官方B僅為實務偏好，非唯一可驗證答案。"
+  },
+  {
+    "questionId": "OFF-22200-f3d52cd510",
+    "correctReason": "官方B反映舊有行政體系逐級審查慣例；2026指導原則改以職安衛管理單位擬訂，經工作場所負責人、職安衛委員會審議後推動，四項沒有完整現行程序，故排除計分。",
+    "optionReasons": {
+      "A": "一般事業管理計畫不須報勞動檢查機構核准，A把內部計畫誤作行政許可。",
+      "B": "行政各級主管審查及事業主核准未涵蓋現行指導原則所列工作場所負責人與委員會審議。",
+      "C": "僅由職安衛業務主管核准不足以取代管理單位、工作場所負責人及委員會分工。",
+      "D": "工會可參與與表示意見，但法規未要求以工會同意作為發布的唯一前提。"
+    },
+    "keyPoint": "現行計畫重點是管理單位擬訂、負責人與委員會審議、各部門執行。",
+    "examTip": "程序題若所有選項都漏掉現行必要角色，就不要沿用舊慣例硬選。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、二、（三）各單位職責"
+      },
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第5條之1、第12條之1"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第47題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-no-valid-option",
+    "conflictNote": "2026-08-21逐題追查：未找到原題發布時直接、具日期的官方法規或技術文件，足以證明B所稱各級行政主管審查、事業主持人核准是唯一程序；2026指導原則亦採不同角色架構。排除原因是歷史官方鍵欠缺獨立來源證明，而不只是法制更新。"
+  },
+  {
+    "questionId": "OFF-22200-ede2b38aa3",
+    "correctReason": "兩個以上事業單位分別出資共同承攬工程時，職安法第28條要求互推一人為代表人，視為該工程事業雇主，故A正確。",
+    "optionReasons": {
+      "A": "互推一名代表人是第28條明定作法，由其負本法雇主防災責任。",
+      "B": "共同出資者仍須互推代表，不能只以籠統共同負責取代法定代表機制。",
+      "C": "出資多寡不是法條指定代表人的決定標準。",
+      "D": "勞工人數多少同樣不是第28條選定責任主體的規則。"
+    },
+    "keyPoint": "共同承攬工程：各事業單位互推一人為代表人。",
+    "examTip": "看到『分別出資共同承攬』就對應職安法第28條代表人。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第28條（2026-07-01施行版本）"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第48題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-df6eca3692",
+    "correctReason": "協議組織處理共同作業的危險作業、作業環境及設備進場等安全管制，不處理承攬人勞工薪資，因此A不是協議事項。",
+    "optionReasons": {
+      "A": "承攬人薪資屬勞動條件與其僱傭管理，不是共同作業安全協議事項。",
+      "B": "動火、高架、開挖、爆破及高壓電活線等高風險作業需要共同管制與協調。",
+      "C": "密閉空間及有害物質作業的環境管制涉及多方風險，應納入協議。",
+      "D": "電氣機具入廠可能影響共同場所安全，設備進入與使用管制屬協議範圍。"
+    },
+    "keyPoint": "協議組織管共同作業的安全介面，不管承攬商內部薪資。",
+    "examTip": "選項若是純勞動條件而非安全衛生介面，通常不屬協議事項。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第27條第1項"
+      },
+      {
+        "sourceId": "osha-enforcement-rules",
+        "locator": "第38條共同作業協議事項"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第49題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：2026年施行細則第38條雖調整列舉方式，承攬人薪資仍非共同作業安全協議事項，答案A不變。"
+  },
+  {
+    "questionId": "OFF-22200-8ceb59550a",
+    "correctReason": "原事業單位須辦理共同作業協議、巡視，並應要求承攬人於正式開工前提出含危害風險控制的施工說明書或計畫書；承攬商自有移動式起重機的定期檢查申請不因此轉由原事業單位代辦，故A不是其義務。",
+    "optionReasons": {
+      "A": "原事業單位可管制未合格機具進場，但不等於負責替承攬商提出定期檢查申請。",
+      "B": "共同作業時設置協議組織並指定工作場所負責人，是第27條明定措施。",
+      "C": "工作場所巡視屬原事業單位防止共同作業職災的法定措施。",
+      "D": "承攬管理指引要求事業單位應要求承攬人於正式開工前提出施工說明書或計畫書，且內容須含危害與風險控制規劃，D正確。"
+    },
+    "keyPoint": "原事業單位管制合格與共同作業介面，不替承攬雇主履行其機械申檢義務。",
+    "examTip": "區分『不准未合格設備進場』與『代替設備雇主申請檢查』。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第16條、第27條第1項第1款、第3款"
+      },
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第84條（原事業單位提供設備時之自動檢查責任，僅供分析A）"
+      },
+      {
+        "sourceId": "contractor-management-guideline",
+        "locator": "第4點（五）第4目：事業單位應要求承攬人於正式開工前提出施工說明書或計畫書"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第50題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：現行法仍由設備雇主負檢查義務；原事業單位負共同作業管制，官方答案A無衝突。"
+  },
+  {
+    "questionId": "OFF-22200-b3ea87bbdd",
+    "correctReason": "甲與乙共同作業時，甲須管制共同場所及設備介面；說甲對乙使用的機具設備『無權管制』會否定其法定協調及進場管制責任，因此A錯誤。",
+    "optionReasons": {
+      "A": "共同場所內的承攬設備可能影響所有人安全，原事業單位有權且有責任設定進場與使用管制。",
+      "B": "交付承攬前應完成風險評估並告知工作環境、危害因素及應採措施，敘述正確。",
+      "C": "共同作業的危險性機械操作信號應協調一致，避免不同單位指令衝突。",
+      "D": "原事業單位須對承攬人的職安衛教育訓練提供指導及協助，敘述正確。"
+    },
+    "keyPoint": "共同作業下，原事業單位須管理跨承攬介面，包括人員與機具進場。",
+    "examTip": "絕對詞『無權管制』常與第27條的統合管理責任衝突。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第26條、第27條"
+      },
+      {
+        "sourceId": "osha-enforcement-rules",
+        "locator": "第36條、第38條"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第51題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：2026修法強化事前風險評估與共同作業管制，官方A仍明顯錯誤。"
+  },
+  {
+    "questionId": "OFF-22200-2850486d54",
+    "correctReason": "在職安衛範圍內，A因第27條的教育訓練指導協助與人員進場管制而錯；但D使用未限定的『勞工法令』，現行第12條之5只要求促使遵守職業安全衛生法令，第27條也只支持相關安全衛生教育訓練，不能擴張為所有勞動法規，因此A、D均可能被判錯，無唯一答案。",
+    "optionReasons": {
+      "A": "共同作業義務及於承攬、再承攬介面，不能因勞工由再承攬人僱用就完全切割。",
+      "B": "教育訓練未完成者進場會增加共同風險，原事業單位應以進場制度管制。",
+      "C": "再承攬雇主對其勞工未施必要教育訓練，仍負直接法定責任。",
+      "D": "若限於職業安全衛生法令，可由第27條及第12條之5支持；但選項寫成無限制的『勞工法令』，涵蓋範圍過廣，不能視為完整正確。"
+    },
+    "keyPoint": "直接雇主負訓練義務；原事業單位負職安衛訓練協助與進場管制，但責任範圍不是所有勞工法令。",
+    "examTip": "actor與法令範圍都要逐字核對；『職業安全衛生法令』不可擴寫為全部『勞工法令』。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第27條第1項第4款、第5款；第32條第1項"
+      },
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第12條之5第1項"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第52題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-no-valid-option",
+    "conflictNote": "2026-08-20查核：A違反職安法第27條的訓練協助與進場管制義務；D卻把第12條之5限定的『職業安全衛生法令』擴張成所有『勞工法令』，A、D均非完整正確，無唯一答案。"
+  },
+  {
+    "questionId": "OFF-22200-08a545d01f",
+    "correctReason": "原題已由官方題庫標示『本題刪題』，只能作為歷史資料保留；即使現行第12條之1仍以100人為管理規章門檻，也不得把刪除題重新列入計分。",
+    "optionReasons": {
+      "A": "30人不是現行訂定管理規章的門檻，且刪題狀態已使本選項無計分意義。",
+      "B": "50人未見於第12條之1管理規章門檻，亦不能使刪題恢復有效。",
+      "C": "100人符合現行規定，但官方已明示刪題，內容正確也不可計分。",
+      "D": "300人高於現行100人門檻，且不影響官方刪題處置。"
+    },
+    "keyPoint": "來源標示刪題即排除計分；法律查核僅供理解，不得覆蓋來源狀態。",
+    "examTip": "先看題源狀態，再看法條；『本題刪題』一律不進成績。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第12條之1第3項"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第53題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "excluded-source-deleted",
+    "conflictNote": "2026-08-20查核：現行門檻仍為100人，但官方題幹已明示『本題刪題』，依來源狀態排除。"
+  },
+  {
+    "questionId": "OFF-22200-2f6357385c",
+    "correctReason": "共同作業下建置門檻計算原事業單位及承攬、再承攬勞工；甲場所共412人，且題示機械加工屬第一類，超過現行200人門檻，因此僅甲負建置義務，選A。",
+    "optionReasons": {
+      "A": "甲作為事業單位及共同場所統合者，合計193＋39＋180＝412人，達第一類200人門檻。",
+      "B": "丙自身180人未達第一類200人門檻，不能只因在甲廠共同作業就個別被列入答案。",
+      "C": "丙勞工180人不足現行門檻，且共同作業合計義務由甲判斷。",
+      "D": "乙39人與丙180人都未各自達門檻，不能把三家全列為建置義務人。"
+    },
+    "keyPoint": "共同作業人數納入原事業單位門檻：193＋39＋180＝412；第一類現行門檻200。",
+    "examTip": "先算共同場所總數，再分清誰是負建置義務的事業單位。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第3條之2、第12條之2第1項第1款"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第54題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-ddae16632d",
+    "correctReason": "管理辦法要求事業單位依規模及性質訂定管理規章，雇主負最終管理責任；有關人員擬定後應由雇主核定實施，所以C正確。",
+    "optionReasons": {
+      "A": "職安衛人員可擬訂及規劃，但不能自行取代雇主作最終核定。",
+      "B": "單一部門主管只負所轄職責，無權核定整個事業單位管理規章。",
+      "C": "雇主是法定義務與資源決策主體，應核定後公告實施。",
+      "D": "工會或勞工代表可參與特定事項，但管理規章不以其單獨核定為準。"
+    },
+    "keyPoint": "擬訂可授權專業人員，最終核定仍回到雇主或最高主管。",
+    "examTip": "角色題區分幕僚擬訂、部門執行、雇主核定。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第5條之1、第12條之1"
+      },
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "貳、二、（一）規章之架構第7目：頒布實施及修正"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第55題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-8e08bb1e69",
+    "correctReason": "承攬管理旨在守法、照顧承攬人員安全及履行企業責任，不以處罰承攬商增加營收為目的，因此A正確。",
+    "optionReasons": {
+      "A": "罰款最多是契約管理手段，不能把增加營收當作承攬安全管理目的。",
+      "B": "確保原事業單位與承攬人履行職安衛法令，是制度的基本目的。",
+      "C": "控制共同作業危害能保障承攬商及其勞工，符合預防職災目的。",
+      "D": "供應鏈安全與承攬勞工保護屬企業社會責任的重要面向。"
+    },
+    "keyPoint": "承攬管理以預防共同作業職災為核心，懲罰不是營利工具。",
+    "examTip": "目的題遇『處罰增加營收』這類背離安全目的的語句即可排除。",
+    "sourceRefs": [
+      {
+        "sourceId": "contractor-management-guideline",
+        "locator": "第1點簡介、第3點基本原則"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第56題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-fb5c01114f",
+    "correctReason": "真正承攬人應獨立完成工作、具雇主性質並自負經營損益；只負責出工、不承擔損益較像人力供應或僱傭，故A不是承攬特徵。",
+    "optionReasons": {
+      "A": "只提供勞力且不負工作成果與盈虧風險，欠缺承攬的獨立經營性。",
+      "B": "承攬人僱用並指揮其勞工，具備雇主性質，是承攬關係重要特徵。",
+      "C": "承攬人原則上自主決定完成工作的方法，不受定作人逐項人事指揮。",
+      "D": "獨立營運與承擔成果風險可區別承攬與假承攬的人力使用。"
+    },
+    "keyPoint": "承攬看獨立性、成果責任與盈虧風險，不只看契約名稱。",
+    "examTip": "題幹『只出工、不負損益』通常指向非真正承攬。",
+    "sourceRefs": [
+      {
+        "sourceId": "contractor-management-guideline",
+        "locator": "第1點及第3點承攬人資格與管理原則"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第57題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：2026承攬法制修正未改變獨立承攬須具雇主性質與自主風險的判斷，答案A一致。"
+  },
+  {
+    "questionId": "OFF-22200-e7fbff0456",
+    "correctReason": "職安法第34條明定安全衛生工作守則應報勞動檢查機構備查後公告實施；其他三項沒有一般性的同一備查要求，所以D正確。",
+    "optionReasons": {
+      "A": "管理計畫應依規模、性質及風險訂定，但通常不須向勞檢機構備查。",
+      "B": "健康檢查結果有保存、通知及健康管理義務，不是本題所問勞檢備查文件。",
+      "C": "新僱勞工訓練須實施並留存紀錄，不須逐案報勞檢機構備查。",
+      "D": "安全衛生工作守則依法須報勞檢機構備查，並公告讓勞工遵行。"
+    },
+    "keyPoint": "一般管理文件中，工作守則有明文勞檢備查程序。",
+    "examTip": "看到『報勞動檢查機構備查』就先聯想到安全衛生工作守則。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第34條"
+      },
+      {
+        "sourceId": "osha-enforcement-rules",
+        "locator": "第42條"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第58題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：2026年職安法第34條及施行細則第42條仍維持工作守則備查，答案D無衝突。"
+  },
+  {
+    "questionId": "OFF-22200-7d5301be6b",
+    "correctReason": "工作守則須會同勞工代表訂定、報勞檢備查，內容也必須適合實際需要且可執行；只要合理而不顧可行性的說法錯誤，故D。",
+    "optionReasons": {
+      "A": "職安法第34條要求會同勞工代表訂定，確保規範符合現場需求。",
+      "B": "工作守則須報勞動檢查機構備查後公告實施，敘述正確。",
+      "C": "訂定與提供安全工作制度是雇主責任，不能藉守則把法定責任轉嫁給勞工。",
+      "D": "無法執行的守則不能有效防災；內容除合理外也須適合需要並具可行性。"
+    },
+    "keyPoint": "工作守則要合法、符合實際需要且可執行。",
+    "examTip": "絕對說法『合理即可、不須可行』忽略守則落實性，應判錯。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第34條"
+      },
+      {
+        "sourceId": "osha-enforcement-rules",
+        "locator": "第41條、第42條"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第59題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-ad9bdf51b9",
+    "correctReason": "工作守則依法備查並公告後，現職全體勞工均有遵行義務，不因到職時間或個別是否表示同意而異，所以D正確。",
+    "optionReasons": {
+      "A": "守則效力源於法定訂定與公告程序，不以每名勞工個別同意為成立條件。",
+      "B": "新受僱勞工在職期間同樣受公告守則拘束，不能以不同意排除。",
+      "C": "已離職者不再於該事業單位從事工作，沒有繼續遵行內部守則的義務。",
+      "D": "在職全體勞工均應切實遵行，與第34條第2項一致。"
+    },
+    "keyPoint": "公告後效力及於所有在職勞工，不要求逐人簽署同意。",
+    "examTip": "抓住『在職』範圍；未同意或新進都不是例外，離職者才不再受拘束。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第34條第2項"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第60題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-8128c210c7",
+    "correctReason": "施行細則第41條要求工作守則內容包括教育及訓練等事項，題目四項中只有C是法定擬定內容基礎。",
+    "optionReasons": {
+      "A": "事業經營方針不是第41條列舉的工作守則內容項目。",
+      "B": "勞工學歷不能決定守則是否適用，法規也未以學歷作擬定基準。",
+      "C": "教育及訓練明列在工作守則應包括事項中，答案正確。",
+      "D": "勞工體能可影響工作適性安排，但不是第41條所列守則內容名稱。"
+    },
+    "keyPoint": "工作守則法定內容含管理與權責、設備維護、作業安全、教育訓練、健康及急救等。",
+    "examTip": "法條列舉題要找原文用語；本題唯一原文是教育及訓練。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-enforcement-rules",
+        "locator": "第41條第6款"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第61題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-a61f7955be",
+    "correctReason": "勞工代表的產生有法定優先順序：事業單位有企業工會者先由工會推派，因此B為第一優先。",
+    "optionReasons": {
+      "A": "勞資會議勞方代表僅在無企業工會等後順位情形才適用。",
+      "B": "有企業工會時由工會推派，位於第43條規定的第一順位。",
+      "C": "全體勞工共同推選是在無工會且無勞資會議勞方代表等情況下採用。",
+      "D": "由雇主任命會破壞代表性，亦不在法定推派或推選順序。"
+    },
+    "keyPoint": "勞工代表第一順位是企業工會推派。",
+    "examTip": "順序題先看有無企業工會；有工會就不用往後選。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-enforcement-rules",
+        "locator": "第43條第1款至第3款"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第62題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-38f2a091d7",
+    "correctReason": "工作安全分析辨識危害通常檢視人員、方法、材料、機械設備與環境；訓練是改善與控制手段，不是危害根源本身，所以A正確。",
+    "optionReasons": {
+      "A": "訓練可改善知能及行為，是控制措施；『訓練不足』才可能形成管理缺失。",
+      "B": "不安全工作方法可能造成暴露或錯誤動作，屬危害根源。",
+      "C": "人員的不安全行為、能力或負荷可能成為分析因素。",
+      "D": "材料的形狀、重量、毒性或可燃性都可能產生危害。"
+    },
+    "keyPoint": "JSA分析人、機械、材料、方法與環境；訓練是控制工具。",
+    "examTip": "注意選項寫的是『訓練』而不是『訓練不足』。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "附錄一第2節（PDF第9頁起）：辨識危害及後果、表四危害類型參考例"
+      },
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "貳、二、（二）規章之種類第6類「安全衛生管控」第7目、第14目"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第63題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-12f69591f7",
+    "correctReason": "機械夾捲、切割、撞擊等傷害由物理性機械能造成，屬物理性危害，所以B正確。",
+    "optionReasons": {
+      "A": "火災爆炸常依能量或化學反應另分類，題目所求典型物理危害以機械傷害最明確。",
+      "B": "機械性傷害由運動部件、夾點或動能造成，是典型物理性危害。",
+      "C": "病菌感染由細菌、病毒等生物因子造成，屬生物性危害。",
+      "D": "過度疲勞多與人因、工作負荷及組織管理相關，不屬典型物理因子。"
+    },
+    "keyPoint": "物理性危害可來自機械能、噪音、振動、溫度、輻射等。",
+    "examTip": "先排除生物性病菌與人因疲勞，再選最典型的機械性危害。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "附錄一第2節表四（PDF第11頁至第13頁）：危害類型參考例"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第64題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-de3ad0b593",
+    "correctReason": "主管觀察實際工作、分解步驟、辨識潛在危害並共同建立安全方法，描述的是工作安全分析JSA，因此D正確。",
+    "optionReasons": {
+      "A": "安全作業標準是JSA完成後形成的安全工作程序，不是分析過程本身。",
+      "B": "安全觀察可發現行為偏差，但題幹還包含步驟分析與協商建立方法，範圍更完整。",
+      "C": "風險管理是上位制度，題幹描述的是其中一項具體定性分析方法。",
+      "D": "觀察、分解工作、找危害並訂安全方法，完全符合JSA流程。"
+    },
+    "keyPoint": "JSA把工作拆成步驟，逐步找危害並決定安全方法。",
+    "examTip": "題目若同時出現觀察工作步驟、潛在危害與建立方法，就是JSA。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "第4點流程及附錄一第1節至第2節（PDF第2頁、第6頁至第9頁）"
+      },
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "貳、二、（二）規章之種類第6類「安全衛生管控」第7目、第14目"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第65題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-e70a388ec3",
+    "correctReason": "經工作安全分析建立並文件化的正確工作程序，用來消除不安全行為、設備與環境，就是安全作業標準，故A正確。",
+    "optionReasons": {
+      "A": "安全作業標準把分析所得的安全方法轉成可遵循程序，答案正確。",
+      "B": "安全觀察是查核實際行為的方法，不是完整的標準工作程序。",
+      "C": "風險管理包含辨識、評估、控制及檢討，範圍比題示文件更廣。",
+      "D": "工作安全分析是產生安全方法的分析過程，成果文件才是安全作業標準。"
+    },
+    "keyPoint": "JSA是分析方法；安全作業標準是分析後形成的工作程序。",
+    "examTip": "看到『建立正確工作程序／標準』選安全作業標準，不選JSA。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "貳、二、（二）規章之種類第6類「安全衛生管控」第7目、第14目"
+      },
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第12條之1第4項第6款"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第66題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-4ed7a575ab",
+    "correctReason": "自動檢查、JSA及安全觀察紀錄都直接記載設備、步驟或現場缺失；教育訓練實施紀錄主要證明課程與出席，較難直接反映現場危害，所以C正確。",
+    "optionReasons": {
+      "A": "自動檢查紀錄會記載設備狀態、異常及改善，能直接呈現現場危害。",
+      "B": "JSA單逐步列出潛在危害與安全方法，是辨識現場危害的重要資料。",
+      "C": "訓練紀錄通常只載課程、人員與時數，除非另附觀察，較不能直接呈現危害。",
+      "D": "安全觀察紀錄直接反映實際行為與作業環境，可協助辨識危害。"
+    },
+    "keyPoint": "危害資料要能對應設備、步驟、行為或環境；出席紀錄本身資訊有限。",
+    "examTip": "辨識『有上課』與『現場有何危害』是不同證據。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "第4點（二）第2目及附錄一第2節（PDF第2頁、第9頁至第14頁）"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第67題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：訓練紀錄仍主要證明實施情形，較其他三項少有現場危害內容，答案C無衝突。"
+  },
+  {
+    "questionId": "OFF-22200-fcb6eaabfe",
+    "correctReason": "JSA先選工作、分解步驟、逐步找出危害，最後才為各危害尋求避免事故的安全方法，所以A是最後程序。",
+    "optionReasons": {
+      "A": "在危害已辨識後決定消除或控制方法，是分析流程的最後實質步驟。",
+      "B": "決定分析哪項工作是起始選題，不可能位於最後。",
+      "C": "找出危害及可能事故必須先於決定安全方法。",
+      "D": "分解工作步驟是辨識各步驟危害的前提，位在流程前段。"
+    },
+    "keyPoint": "JSA四步：選工作→拆步驟→找危害→定安全方法。",
+    "examTip": "問最後一步就選避免危害及事故的方法。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "第4點流程（PDF第2頁至第4頁）：辨識作業、危害及控制措施"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第68題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-df37a07c57",
+    "correctReason": "JSA針對可由作業設計與管理控制的人、設備及環境危害；天災是外部天然事件，不屬題目所稱的作業潛在危險類別，所以D正確。",
+    "optionReasons": {
+      "A": "不安全行為可透過觀察與程序分析辨識，是JSA的重要危險來源。",
+      "B": "設備缺陷、護罩不足或故障會直接造成作業危險。",
+      "C": "照明、動線、暴露與空間等不安全環境都應納入分析。",
+      "D": "天災應納入整體風險與緊急應變，但不是本題JSA的人、設備、環境作業危險分類。"
+    },
+    "keyPoint": "JSA聚焦作業步驟中的不安全行為、設備與環境。",
+    "examTip": "別把所有可能事故來源都硬塞入題目限定的JSA分類。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "第4點（二）及附錄一第2節表四（PDF第2頁、第11頁至第13頁）"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第69題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-25ef9f5416",
+    "correctReason": "JSA應優先分析事故頻率高、新增、臨時或後果嚴重的工作；低風險工作優先度最低，所以D不是優先對象。",
+    "optionReasons": {
+      "A": "傷害頻率高表示暴露與控制問題反覆發生，應優先分析。",
+      "B": "新工作缺乏既有經驗與控制驗證，應在上線前優先分析。",
+      "C": "臨時工作常缺乏成熟程序且條件變動，亦適合優先分析。",
+      "D": "低風險工作在資源有限時通常後排，不是優先選擇。"
+    },
+    "keyPoint": "JSA優先高頻、高嚴重、新工作與非常態工作。",
+    "examTip": "題目問非優先，找明確低風險者。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "第4點（四）、（五）（PDF第3頁）：風險分級及優先控制"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第70題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-debfed3327",
+    "correctReason": "官方答案把領班視為典型分析者，但現行官方指引只要求依組織權責與工作知識指派適任人員，沒有規定必由領班，四項均可能因組織而異，故排除計分。",
+    "optionReasons": {
+      "A": "事業經營負責人可能參與高風險或小型單位分析，法源未絕對排除。",
+      "B": "廠長可主持或參與重大作業分析，不能依法認定一定不適任。",
+      "C": "具現場知識的急救人員也可能是分析小組成員，雖通常不是唯一主責。",
+      "D": "領班常熟悉實作而適合分析，但官方指引未把此職稱定為唯一分析者。"
+    },
+    "keyPoint": "JSA人員要熟悉實際作業並具風險辨識能力，職稱應依組織分工決定。",
+    "examTip": "遇到『通常為某職稱』卻無法定或官方唯一角色，不能當成唯一答案。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "第4點（一）第3、4目及附錄一第1節（PDF第2頁、第6頁）：熟悉作業員工參與"
+      },
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、二、（三）各單位職責"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第71題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-no-valid-option",
+    "conflictNote": "2026-08-20查核：官方一級資料未指定JSA分析者必為領班；應依作業知識與組織權責指派，官方D僅屬慣例而非唯一答案。"
+  },
+  {
+    "questionId": "OFF-22200-0737b22092",
+    "correctReason": "官方答案指定職安衛人員初核，但現行官方指引沒有統一的JSA簽核職稱或層級，初核者應由事業單位依權責設計，故本題沒有可普遍驗證的唯一答案。",
+    "optionReasons": {
+      "A": "小型事業的經營負責人可能直接審查，官方資料未禁止。",
+      "B": "廠長在不同組織可能擔任初核或核准者，不能只靠職稱排除。",
+      "C": "職安衛人員具專業查核職責，常可初核，但並非所有事業的法定唯一初核者。",
+      "D": "領班可先確認工作步驟與現場內容，也可能構成內部初核的一環。"
+    },
+    "keyPoint": "JSA簽核層級須寫入企業程序，法律沒有全國一致的初核職稱。",
+    "examTip": "題庫慣例與法定唯一角色要分開；查不到唯一法源就排除。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "第4點（一）第3、4目及附錄一第1節（PDF第2頁、第6頁）：未指定固定初核職稱"
+      },
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、二、（三）各單位職責"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第72題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-no-valid-option",
+    "conflictNote": "2026-08-20查核：官方指引未規定JSA初核者必為職安衛人員，組織得依權責設計簽核流程，官方C非唯一。"
+  },
+  {
+    "questionId": "OFF-22200-b7dc431789",
+    "correctReason": "官方答案把廠長列為最適批准者，但官方規範只要求依風險與組織授權核准，未統一限定廠長；小型或多廠組織的批准者可能不同，故不計分。",
+    "optionReasons": {
+      "A": "事業經營負責人可能保留重大作業的核准權，不能一概說不適合。",
+      "B": "廠長通常具廠級資源與指揮權，但不是所有事業法定的唯一批准者。",
+      "C": "職安衛人員可作專業審查，在獲正式授權時也可能具核准權。",
+      "D": "領班可能在低風險或分層授權制度下核准特定作業分析，不能絕對排除。"
+    },
+    "keyPoint": "JSA批准權應與風險等級、資源權限及企業授權相配。",
+    "examTip": "『最適合』若只憑職稱而無共同法源，屬非唯一實務判斷。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "第4點（五）第4目及附錄一第1節（PDF第3頁、第6頁）：依組織指派、未指定廠長"
+      },
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、二、（三）各單位職責"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第73題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-no-valid-option",
+    "conflictNote": "2026-08-20查核：官方一級資料未指定JSA批准者必為廠長；批准層級應依組織授權與風險決定，官方B非普遍唯一答案。"
+  },
+  {
+    "questionId": "OFF-22200-d5f1a55c9d",
+    "correctReason": "JSA把工作步驟、危害與安全方法整理成可教導內容，可作新進或在職安全教導參考，因此B正確。",
+    "optionReasons": {
+      "A": "JSA可間接提供設備需求，但不以採購品質評選為主要功能。",
+      "B": "逐步列出安全方法有利教育訓練及工作前說明，符合JSA功能。",
+      "C": "升遷應依人事制度與能力績效，不能把JSA當作員工升遷依據。",
+      "D": "健康管理需健康資料與暴露評估，JSA不是其主要參考文件。"
+    },
+    "keyPoint": "JSA成果可用於安全作業標準、教育訓練與現場觀察。",
+    "examTip": "功能題找直接使用工作步驟與安全方法的安全教導。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "第4點（七）第2目及附錄一第1節（PDF第4頁、第6頁）：結果溝通與員工能力"
+      },
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "貳、二、（二）規章之種類第6類「安全衛生管控」第7目、第14目；參、二、（四）計畫項目第8目：安全衛生教育訓練"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第74題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-732fb5c4c8",
+    "correctReason": "JSA目的在辨識消除危害、確認安全工具設備並作訓練依據，不是找人究責或懲罰犯錯員工，所以C正確。",
+    "optionReasons": {
+      "A": "發現並杜絕工作危害是JSA最直接的預防目的。",
+      "B": "分析各步驟可確認需要的工具、設備及防護措施，屬合理目的。",
+      "C": "JSA著眼系統與作業改善，不應被用作懲罰犯錯員工的工具。",
+      "D": "安全方法可轉成在職訓練教材，協助勞工一致執行。"
+    },
+    "keyPoint": "JSA是預防與學習工具，不是追究個人責任的懲處工具。",
+    "examTip": "目的題遇到『懲罰員工』通常與預防文化相反。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "第1點及第4點（二）、（五）（PDF第1頁至第3頁）：辨識、控制與預防目的"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第75題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-c36e67a539",
+    "correctReason": "JSA分析人員、方法、機械設備、材料與環境等危害因素；經費屬資源規劃，不是作業步驟中的危害因素，所以B正確。",
+    "optionReasons": {
+      "A": "人員行為、能力、姿勢或負荷都可能影響作業風險，應納入分析。",
+      "B": "經費會影響改善資源，但不是題目所問作業潛在危險的分析要素。",
+      "C": "工作方法與順序不當可能直接造成事故，必須逐步分析。",
+      "D": "機械的動能、夾點及防護狀況是JSA重要分析對象。"
+    },
+    "keyPoint": "JSA分析作業危害來源；經費在選定控制後另行編列。",
+    "examTip": "把危害辨識與資源預算分成兩個階段。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "第4點（二）及附錄一第2節表四（PDF第2頁、第11頁至第13頁）"
+      },
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、二、（七）經費編列"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第76題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-9b66393e33",
+    "correctReason": "工作安全分析把工作步驟分析與危險預知結合，逐步辨識危害並決定安全方法，屬簡單定性的風險管理方法，因此D正確。",
+    "optionReasons": {
+      "A": "工作風險分析是泛稱，題幹所述固定教材定義對應工作安全分析JSA。",
+      "B": "安全觀察著重觀察實際行為是否符合標準，不等同完整工作分解與危險預知。",
+      "C": "風險評估是上位程序，可使用多種定性或定量方法，名稱不夠精確。",
+      "D": "JSA正是逐步工作分析加危害預知的定性工具。"
+    },
+    "keyPoint": "JSA＝工作步驟分析＋潛在危害預知＋安全方法。",
+    "examTip": "題幹若直接描述兩者結合，選完整名稱工作安全分析。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "附錄一前言（PDF第6頁）：以工作安全分析說明風險評估"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第77題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：JSA仍可作為簡單定性危害辨識與風險控制方法，答案D無法規衝突。"
+  },
+  {
+    "questionId": "OFF-22200-ab1ba86c26",
+    "correctReason": "觀察記錄危害並採用適當方法與程序來防止危害，直接服務於發現及杜絕工作危害，故D正確。",
+    "optionReasons": {
+      "A": "分析成果確可用於訓練，但題幹強調辨識與防止危害本身，不是教材用途。",
+      "B": "資格條件可能是控制措施之一，未涵蓋題幹全部危害觀察與程序改善。",
+      "C": "安全觀察可參考JSA，但那是衍生用途，不是題述的直接目的。",
+      "D": "詳細觀察、記錄並採安全方法，正是在發現並杜絕工作危害。"
+    },
+    "keyPoint": "JSA直接目的先是找危害並消除或控制，訓練與觀察是後續用途。",
+    "examTip": "題幹描述危害本身的處理，就選發現及杜絕工作危害。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "第1點、第4點（二）、（五）（PDF第1頁至第3頁）：辨識危害及降低風險"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第78題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-802d55fa7e",
+    "correctReason": "題目問『不安全主體』，是指可能做出不安全行為的人；材料、機械與環境是客體或條件，因此D正確。",
+    "optionReasons": {
+      "A": "材料可具有毒性、重量或銳利危害，但不會主動做出不安全行為。",
+      "B": "機械可能存在不安全狀態，仍不是題目所稱行為主體。",
+      "C": "環境可能不安全，屬作業條件而非具有行為的主體。",
+      "D": "人是執行動作與決策的主體，可形成不安全行為，答案正確。"
+    },
+    "keyPoint": "人對應不安全行為；機械、材料與環境對應不安全狀態。",
+    "examTip": "抓題幹『主體』兩字，能行動的人才是答案。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "附錄一第2節表四（PDF第11頁至第13頁）：人員行為與設備環境危害"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第79題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-5c17d1a07b",
+    "correctReason": "JSA檢視人、機械設備、材料、方法及環境，以預防作業傷害；產品品質屬品質管理結果，不是其一般考量項目，所以C正確。",
+    "optionReasons": {
+      "A": "人的動作、知能及負荷會影響每個工作步驟風險，應納入。",
+      "B": "環境的動線、照明、溫度與暴露條件均可能造成危害。",
+      "C": "產品品質可能是製程成果，但JSA關注的是作業危害與安全方法。",
+      "D": "材料的物理化學性質、重量及形狀都是分析因素。"
+    },
+    "keyPoint": "JSA焦點是作業安全，不是產品品質檢驗。",
+    "examTip": "題目混入品質用語時，確認它是否直接構成作業危害。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "附錄一第2節表四（PDF第11頁至第13頁）：作業危害類型，不含產品品質"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第80題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-6c1d09b929",
+    "correctReason": "JSA表通常列工作步驟、潛在危險及安全工作方法；成本分析屬方案資源評估，並非JSA表的核心欄位，所以B正確。",
+    "optionReasons": {
+      "A": "工作步驟是逐步分析的骨架，必須列入表格。",
+      "B": "成本可在控制方案選定時另評估，但不是JSA基本欄位。",
+      "C": "每一步驟的潛在危險是JSA要辨識的核心內容。",
+      "D": "安全工作方法記錄如何消除或降低已辨識危害，屬必要成果。"
+    },
+    "keyPoint": "JSA表三欄核心：工作步驟、潛在危害、安全方法。",
+    "examTip": "表格題先背三欄；成本另放改善計畫或預算。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "附錄一第2節表一至表三（PDF第9頁至第10頁）：作業、危害、防護與控制欄位"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第81題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-4e3b343e1e",
+    "correctReason": "新設冷卻風扇尚缺乏成熟作業經驗，應把操作維護工作分步辨識潛在危害，最適合使用JSA，所以C正確。",
+    "optionReasons": {
+      "A": "自動檢查可確認設備狀況，不能完整分析每個操作步驟與人的互動危害。",
+      "B": "安全觀察適合查核既有作業行為，新設備尚未建立程序時資訊不足。",
+      "C": "JSA適合新工作，能在啟用前分解步驟並建立安全方法。",
+      "D": "教育訓練要以已辨識的危害與程序為內容，不能取代前端分析。"
+    },
+    "keyPoint": "新設備／新工作先做JSA，再據以訂標準與訓練。",
+    "examTip": "題幹強調『新設』及『發掘潛在危害』，直接連到JSA。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "附錄一第1節（PDF第6頁）：新機械設備導入時及JSA適用人為操作"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第82題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：新設備啟用前仍應做風險評估，JSA為可用的定性方法，答案C無衝突。"
+  },
+  {
+    "questionId": "OFF-22200-6e29b9aa53",
+    "correctReason": "事故、製程改變及不可忍受風險都會觸發檢討；但題幹未限定『違反標準』只是單純不遵循，違規也可能暴露標準不可行或控制不足而須修訂。官方C只有在額外假設標準本身仍適切時才成立，現行一級資料未使C成為唯一的非修訂時機，故不計分。",
+    "optionReasons": {
+      "A": "事故顯示現行程序可能未辨識或未控制風險，是重要修訂時機。",
+      "B": "製程改變會使步驟、設備或危害改變，必須同步檢討標準。",
+      "C": "違規應先調查原因；若只是未遵循可不改標準，但若反映標準不可行或風險控制不足，就應檢討修訂，題幹未提供區分前提。",
+      "D": "風險評估發現不可忍受風險，必須新增或強化控制並修訂標準。"
+    },
+    "keyPoint": "違反標準不是固定的『不修訂』情境；必須調查究竟是未遵循，還是標準本身不可行或不足。",
+    "examTip": "題幹沒有交代違規原因時，不可自行補上『既有標準有效』的前提來維持唯一答案。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "第4點（五）及（七）第4目（PDF第3頁至第4頁）：不可接受風險與檢討時機"
+      },
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、二、（八）績效考核"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第83題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-no-valid-option",
+    "conflictNote": "2026-08-20查核：C僅在違規屬單純未遵循且標準仍有效的未明示前提下成立；違規若暴露標準不可行或控制不足也應修訂，現有選項無唯一答案。"
+  },
+  {
+    "questionId": "OFF-22200-bc59b25d31",
+    "correctReason": "風險評估指引可支持確認工作步驟與辨識不安全因素，但現行管理指導原則只把安全作業標準、事故處理及自動檢查列為不同管理事項，未列出一套製作程序來證明B必須納入而C必須排除；官方C缺乏使其唯一的現行一級依據，故不計分。",
+    "optionReasons": {
+      "A": "不掌握實際工作步驟就無法寫出可執行標準，屬首要製作工作。",
+      "B": "事故處理在管理指導原則中另列為第9類規章；來源未明定它必然是每一安全作業標準的製作步驟。",
+      "C": "自動檢查屬另一管理活動，但來源同樣未提供排他的製作步驟清單，不能只據分類就斷定C是唯一不包括者。",
+      "D": "辨識各步驟不安全因素是決定安全方法的必要基礎。"
+    },
+    "keyPoint": "確認步驟與辨識危害有直接風險評估依據；B與C的納入或排除缺少明確的製作程序法源。",
+    "examTip": "不能把『分屬不同管理類別』自行推導成唯一的文件製作程序答案。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "貳、二、（二）規章之種類第6類「安全衛生管控」第7目、第14目；第9類「事故處理」"
+      },
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "第4點流程及附錄一第1節至第2節（PDF第2頁、第6頁至第9頁）"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第84題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-no-valid-option",
+    "conflictNote": "2026-08-20查核：現行一級來源未列安全作業標準的排他製作程序；B事故處理與C自動檢查雖分屬不同管理事項，仍不足以證明只有C應排除，無唯一答案。"
+  },
+  {
+    "questionId": "OFF-22200-306f71e510",
+    "correctReason": "安全作業標準必須忠實反映工作，因此先確認現場實際工作步驟，之後才逐步辨識不安全因素、可能傷害與處置，故A正確。",
+    "optionReasons": {
+      "A": "確認實際工作步驟建立分析骨架，是製作標準的首要步驟。",
+      "B": "不安全因素要依每一已確認步驟辨識，不能先於步驟盤點。",
+      "C": "可能傷害是危害後果分析，亦須建立在具體步驟與危害之上。",
+      "D": "事故處理方法是異常情境的後段規劃，不是製作起點。"
+    },
+    "keyPoint": "先把實際工作拆清楚，才能逐步找危害與寫安全方法。",
+    "examTip": "首要步驟題選『確認實際工作步驟』。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "第4點（一）、（二）及附錄一第1節（PDF第2頁、第6頁至第8頁）"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第85題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-931212541e",
+    "correctReason": "安全作業標準確實可作事故調查的一項比對資料，但『較好』取決於事故型態，教育訓練、自動檢查及應變紀錄也可能更直接；官方資料未建立固定優先順位，故不計分。",
+    "optionReasons": {
+      "A": "若事故發生於應變或疏散，緊急應變計畫可能是關鍵比對資料，不能普遍排除。",
+      "B": "安全作業標準可檢查正常程序與實際行為差異，但不必然對所有事故最佳。",
+      "C": "若事故涉及能力或未受訓，教育訓練紀錄可能直接支持原因分析。",
+      "D": "設備失效事故中，自動檢查表可能比一般作業標準更有證據力。"
+    },
+    "keyPoint": "事故調查應整合程序、訓練、檢查、變更與現場證據，不能固定只看一種文件。",
+    "examTip": "『較好參考』若未限定事故情境，通常無法形成唯一文件答案。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第12條之1第4項第13款"
+      },
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "貳、二、（二）規章之種類第9類「事故處理」；參、二、（八）績效考核"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第86題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-no-valid-option",
+    "conflictNote": "2026-08-20查核：官方一級資料要求依事故情境蒐集多元證據，未規定安全作業標準一律為『較好』資料；題幹未限定情境，官方B非唯一。"
+  },
+  {
+    "questionId": "OFF-22200-1995103f19",
+    "correctReason": "現行管理辦法第12條之2以第一類200人、第二類500人為一般門檻，另明列石油裂解及達量危害性化學品場所；因此A、B門檻錯，C、D正確。",
+    "optionReasons": {
+      "A": "第一類一般門檻已是200人以上，不是題列100人以上。",
+      "B": "第二類一般門檻已是500人以上，不是題列300人以上。",
+      "C": "從事石油裂解之石化工業工作場所明列為應建置對象，不受一般人數門檻取代。",
+      "D": "製造、處置或使用危害性化學品達規定量的工作場所亦明列應建置。"
+    },
+    "keyPoint": "2026現行建置門檻：第一類200、第二類500；石油裂解與達量化學品另列。",
+    "examTip": "多選門檻逐項核對，不要沿用早期100／300數字。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第12條之2第1項第1款至第4款"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第87題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-a7364fb619",
+    "correctReason": "職安法第34條、第37條及作業環境監測辦法第12條，分別要求工作守則、職災調查及監測會同勞工代表辦理；JSA雖宜讓熟悉作業者參與，卻無相同的法定會同程序，故A、B、D正確。",
+    "optionReasons": {
+      "A": "第34條明定工作守則須會同勞工代表訂定，A應選。",
+      "B": "第37條要求職災調查、分析及紀錄會同勞工代表辦理，B應選。",
+      "C": "JSA適合吸收作業勞工經驗，但法條未將其列為必須會同勞工代表的特定程序。",
+      "D": "作業環境監測辦法第12條第1項明定，訂定監測計畫及實施監測時應會同職安衛人員與勞工代表，D應選。"
+    },
+    "keyPoint": "法定會同事項要抓明文：工作守則、職災調查、作業環境監測。",
+    "examTip": "『實務上宜參與』不等於『法規明定應會同』。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第12條、第34條、第37條"
+      },
+      {
+        "sourceId": "osha-enforcement-rules",
+        "locator": "第43條"
+      },
+      {
+        "sourceId": "workplace-environment-monitoring-rules",
+        "locator": "第12條第1項：訂定監測計畫及實施監測應會同職安衛人員及勞工代表"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第88題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-77456f4c89",
+    "correctReason": "現行計畫15項明列機械設備管理、安全作業標準與緊急應變；肌肉骨骼疾病預防是職安法第6條措施，但未被單獨列為管理計畫項目，所以A、B、D。",
+    "optionReasons": {
+      "A": "安全衛生作業標準列於第12條之1第4項第6款，A應選。",
+      "B": "緊急應變措施列於同項第12款，B應選。",
+      "C": "肌肉骨骼疾病預防雖是雇主法定措施，卻不是15款中的獨立計畫項目名稱。",
+      "D": "機械、設備或器具管理列於第1款，D應選。"
+    },
+    "keyPoint": "是否為法定義務與是否被15款逐項列名，要分開判斷。",
+    "examTip": "多選題依第12條之1清單逐字比，不靠『看起來也重要』。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第12條之1第4項第1款、第6款、第12款"
+      },
+      {
+        "sourceId": "osha-act",
+        "locator": "第6條第2項第1款"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第89題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：原舊法源已移列，但現行15款仍逐字包含A、B、D，C仍未獨立列名，答案不變。"
+  },
+  {
+    "questionId": "OFF-22200-ebe88337ab",
+    "correctReason": "原題適用的2016-02-19版管理辦法第12條之1第2項，明列雇主應使各級主管及負責指揮、監督之有關人員執行管理事項，故歷史答案B、C應計分。2026-07-01起改寫為各級主管依職責指揮、監督所屬人員。",
+    "optionReasons": {
+      "A": "雇主負訂定與資源責任，但現行執行條文重點是要求各級主管依職責指揮監督。",
+      "B": "各級主管仍是現行明文執行角色，B部分正確。",
+      "C": "現行法不再把籠統『有關人員』獨立列為與各級主管並列的第二類對象。",
+      "D": "職安衛人員負擬訂、推動及查核等專業職責，但本題問的是舊條文所列被要求執行對象。"
+    },
+    "keyPoint": "2026年起條文改寫為『各級主管依其職責指揮、監督所屬人員』。",
+    "examTip": "原題按舊條文複選B、C；現行版本則把角色整合成各級主管依職責指揮監督所屬。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-measures-2016-02-19",
+        "locator": "第12條之1第2項（各級主管及負責指揮、監督之有關人員；沿用至2026-06-30）"
+      },
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第12條之1第2項（2026-07-01施行：各級主管依職責指揮、監督所屬人員）"
+      },
+      {
+        "sourceId": "osha-management-measures-history",
+        "locator": "2026-06-29修正沿革"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第90題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "歷史評分依2016-02-19版第12條之1第2項，答案B、C均為明列角色；2026-07-01施行文字改寫角色與關係，現行更新不回溯推翻原題複選答案。",
+    "historicalGrading": {
+      "basisDate": "2016-02-19",
+      "basisSourceRef": { "sourceId": "osha-management-measures-2016-02-19", "locator": "第12條之1第2項（各級主管及負責指揮、監督之有關人員；沿用至2026-06-30）" },
+      "currentLawDate": "2026-07-01",
+      "currentLawSourceRef": { "sourceId": "osha-management-measures", "locator": "第12條之1第2項（2026-07-01施行：各級主管依職責指揮、監督所屬人員）" }
+    }
+  },
+  {
+    "questionId": "OFF-22200-e49a2407e7",
+    "correctReason": "計畫目標應具體、可量測且可行，故可達成的A與可量測的D正確；模糊或一味越高越好都不利管理。",
+    "optionReasons": {
+      "A": "目標必須考量資源與風險而具可達成性，否則無法有效推動。",
+      "B": "模糊目標無法判斷是否完成，也無法作績效考核。",
+      "C": "目標不是越高越好，過度不切實際會失去可行性與管理作用。",
+      "D": "可量測才能追蹤進度、比較結果並進行PDCA檢討。"
+    },
+    "keyPoint": "好目標要具體、可量測、可行／可達成。",
+    "examTip": "排除『模糊』與『越高越好』兩個反向特性。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "參、二、（二）目標"
+      },
+      {
+        "sourceId": "toshms-guidelines-2007",
+        "locator": "肆、3.3目標"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第91題"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "gradable",
+    "conflictNote": "2026-08-20查核：2026指導原則仍要求具體、可量測且具可行性，官方AD一致。"
+  },
+  {
+    "questionId": "OFF-22200-7697f5805f",
+    "correctReason": "各級主管應依職責負管理責任並明定職掌，雇主也須依規模、性質及規定設組織人員；管理規章只要求100人以上者另訂，並非所有事業，故A、B、C。",
+    "optionReasons": {
+      "A": "各級主管對所屬負指揮、監督、協調與指導責任，A正確。",
+      "B": "為使權責相符，管理計畫與規章應明定各階層職安衛職掌，B正確。",
+      "C": "職安法第23條要求雇主依規模、性質及風險設置組織與人員，C正確。",
+      "D": "現行第12條之1只要求100人以上另訂管理規章，『皆應』範圍過廣。"
+    },
+    "keyPoint": "主管責任與職掌都要明確；管理規章現行門檻為100人以上。",
+    "examTip": "多選遇『皆、全部』先查門檻與例外。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第23條"
+      },
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第5條之1、第12條之1第2項、第3項"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第92題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-0cd8781232",
+    "correctReason": "工作守則應依法訂定適合需要的內容、會同勞工代表，並報勞檢機構備查後公告；不須地方主管機關認可，所以A、B、D正確。",
+    "optionReasons": {
+      "A": "依職安法及相關規定訂定適合實際需要的守則，是第34條基本要求。",
+      "B": "會同勞工代表訂定是法定參與程序，B應選。",
+      "C": "法定程序是勞動檢查機構備查，不是當地勞工主管機關『認可』。",
+      "D": "報勞檢機構備查後公告實施，與第34條文字一致。"
+    },
+    "keyPoint": "工作守則程序：會同勞工代表→報勞檢備查→公告實施。",
+    "examTip": "辨識『備查』不是『主管機關認可』。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-act",
+        "locator": "第34條"
+      },
+      {
+        "sourceId": "osha-enforcement-rules",
+        "locator": "第41條至第43條"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第93題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-59212f3821",
+    "correctReason": "JSA的核心程序是分解工作步驟、辨識潛在危害及決定安全工作方法，因此B、C、D正確；製作作業標準是後續成果運用。",
+    "optionReasons": {
+      "A": "安全作業標準可由JSA成果編製，但不是分析流程本身的核心要項。",
+      "B": "將工作拆成可觀察步驟，是逐步分析的基礎，B應選。",
+      "C": "對每個危害決定安全方法，是JSA控制階段，C應選。",
+      "D": "辨識各步驟潛在危害是JSA最核心的分析工作，D應選。"
+    },
+    "keyPoint": "JSA流程三核心：拆步驟、找危害、定安全方法。",
+    "examTip": "把『產出安全作業標準』放在JSA程序完成之後。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "第4點流程及附錄一第1節至第2節（PDF第2頁、第6頁至第9頁）"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第94題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-a637733c34",
+    "correctReason": "JSA優先選新工作與傷害嚴重率高的工作，故A、C正確；從未出事或僅因經常性本身，並不足以優先。",
+    "optionReasons": {
+      "A": "新工作缺乏既有經驗及驗證過的程序，應在開始前優先分析。",
+      "B": "未曾發生事故不代表零風險，但單憑此條件不能排在高風險工作之前。",
+      "C": "傷害嚴重率高表示後果重大，應優先投入分析與控制資源。",
+      "D": "經常性只描述頻度，若風險低且程序成熟，不必因此優先。"
+    },
+    "keyPoint": "優先條件看新穎性、事故頻率及後果嚴重度，不只看是否常做。",
+    "examTip": "多選先抓『新工作』與『嚴重率高』兩個高優先訊號。",
+    "sourceRefs": [
+      {
+        "sourceId": "risk-assessment-guideline",
+        "locator": "第4點（四）、（五）（PDF第3頁）：嚴重度可能性、風險分級與優先控制"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第95題"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-22200-c098335d9f",
+    "correctReason": "安全作業標準可作安全觀察與事故調查的基準，也能藉標準化方法預防危害；其目的不是提供違規懲處依據，所以A、C、D。",
+    "optionReasons": {
+      "A": "安全觀察可把實際行為與標準步驟比對，A是重要功用。",
+      "B": "標準的核心在預防與教導，不應把違規懲處設定為主要功用。",
+      "C": "事故調查可比較事故當時作法與既定標準，協助辨識程序或執行缺失。",
+      "D": "把安全方法標準化並教育落實，能預防工作場所危害，D應選。"
+    },
+    "keyPoint": "安全作業標準用於教導、觀察、調查及預防，不以懲罰為核心。",
+    "examTip": "多選把『違規懲處』排除，其餘三項都直接使用標準作基準。",
+    "sourceRefs": [
+      {
+        "sourceId": "osha-management-plan-guidance-2026",
+        "locator": "貳、二、（二）規章之種類第6類「安全衛生管控」第7目、第14目"
+      },
+      {
+        "sourceId": "osha-management-measures",
+        "locator": "第12條之1第4項第6款、第13款"
+      },
+      {
+        "sourceId": "official-bank-22200-A15",
+        "locator": "wi02第96題"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2275 @@
+[
+  {
+    "questionId": "OFF-90008-764993de15",
+    "correctReason": "A16第1題公布答案為B；聯合國明定每年六月五日舉行世界環境日。核心依據是世界環境日固定在六月五日。",
+    "optionReasons": {
+      "A": "第1題A項：三月八日是國際婦女節，並非世界環境日。",
+      "B": "第1題B項：聯合國明定每年六月五日舉行世界環境日。",
+      "C": "第1題C項：十一月十二日不是聯合國世界環境日日期。",
+      "D": "第1題D項：四月十日亦非世界環境日的固定日期。"
+    },
+    "keyPoint": "世界環境日固定在六月五日。",
+    "examTip": "6 月5 日：三月八日是國際婦女節，並非世界環境日",
+    "sourceRefs": [
+      {
+        "sourceId": "un-world-environment-day",
+        "locator": "頁面標題及第一段（World Environment Day is celebrated annually on 5 June）"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第1題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-370225c54a",
+    "correctReason": "A16第2題公布答案為C；巴黎協定以控制全球平均升溫為核心目標。核心依據是巴黎協定核心是抑制全球升溫。",
+    "optionReasons": {
+      "A": "第2題A項：臭氧層保護主要由蒙特婁議定書處理。",
+      "B": "第2題B項：持久性污染物主要由斯德哥爾摩公約處理。",
+      "C": "第2題C項：巴黎協定以控制全球平均升溫為核心目標。",
+      "D": "第2題D項：生物多樣性保育另有生物多樣性公約體系。"
+    },
+    "keyPoint": "巴黎協定核心是抑制全球升溫。",
+    "examTip": "巴黎協定以控制全球平均升溫為核心目標；臭氧層保護主要由蒙特婁議定書處理",
+    "sourceRefs": [
+      {
+        "sourceId": "un-paris-agreement",
+        "locator": "第一段及 Key elements 第1項（global warming）"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第2題（公布答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-437a84f48a",
+    "correctReason": "A16第3題公布答案為C；鐵馬與步行符合節約能源及減少污染的方向。核心依據是步行或騎自行車能降低個人運輸耗能與排放。",
+    "optionReasons": {
+      "A": "第3題A項：提高肉食比例通常增加資源與排放負荷。",
+      "B": "第3題B項：單人開車不共乘不能降低每人運輸負荷。",
+      "C": "第3題C項：鐵馬與步行符合節約能源及減少污染的方向。",
+      "D": "第3題D項：不隨手關燈會浪費能源，與環保作為相反。"
+    },
+    "keyPoint": "步行或騎自行車能降低個人運輸耗能與排放。",
+    "examTip": "鐵馬步行；提高肉食比例通常增加資源與排放負荷",
+    "sourceRefs": [
+      {
+        "sourceId": "un-actnow-transport",
+        "locator": "Walk or bike；步行與自行車屬低排放交通選擇"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第3題（公布答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-4a8b8d40fc",
+    "correctReason": "A16第4題公布答案為B；外來種可能競爭、捕食或傳播疾病而衝擊原生種。核心依據是引入外來物種可能破壞原生生態平衡。",
+    "optionReasons": {
+      "A": "第4題A項：種植適地原生樹木有助維持在地生態。",
+      "B": "第4題B項：外來種可能競爭、捕食或傳播疾病而衝擊原生種。",
+      "C": "第4題C項：國家公園是保育自然環境的制度工具。",
+      "D": "第4題D項：自然保護區旨在保護棲地及生物多樣性。"
+    },
+    "keyPoint": "引入外來物種可能破壞原生生態平衡。",
+    "examTip": "外來種可能競爭、捕食或傳播疾病而衝擊原生種；種植適地原生樹木有助維持在地生態",
+    "sourceRefs": [
+      {
+        "sourceId": "us-nps-invasive-species-impacts",
+        "locator": "Overview：外來入侵種會危害原生物種與生態系"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第4題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-02f2c7a9c1",
+    "correctReason": "A16第5題公布答案為B；多選天然蔬果可降低高碳肉品及加工消費。核心依據是天然蔬果導向的低加工飲食較符合減量消費。",
+    "optionReasons": {
+      "A": "第5題A項：速食常伴隨高加工與一次性包裝負荷。",
+      "B": "第5題B項：多選天然蔬果可降低高碳肉品及加工消費。",
+      "C": "第5題C項：反芻牛肉的排放負荷通常高於植物性食物。",
+      "D": "第5題D項：吃到飽容易造成過量取食與食物浪費。"
+    },
+    "keyPoint": "天然蔬果導向的低加工飲食較符合減量消費。",
+    "examTip": "多吃天然蔬果；速食常伴隨高加工與一次性包裝負荷",
+    "sourceRefs": [
+      {
+        "sourceId": "un-actnow-food",
+        "locator": "Eat more plant-based foods；天然蔬果相較高肉食與高度加工選項"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第5題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-4875b6f949",
+    "correctReason": "A16第6題公布答案為A；犬隻主人是污染行為相關的所有人，應優先清除。核心依據是公共場所犬隻便溺由所有人或管理人清除。",
+    "optionReasons": {
+      "A": "第6題A項：犬隻主人是污染行為相關的所有人，應優先清除。",
+      "B": "第6題B項：清潔隊不替特定飼主承擔即時清除責任。",
+      "C": "第6題C項：警察負責執法秩序，不是犬便清除義務人。",
+      "D": "第6題D項：土地所有人並非當然替他人犬隻清便的主體。"
+    },
+    "keyPoint": "公共場所犬隻便溺由所有人或管理人清除。",
+    "examTip": "犬隻主人是污染行為相關的所有人，應優先清除；清潔隊不替特定飼主承擔即時清除責任",
+    "sourceRefs": [
+      {
+        "sourceId": "waste-disposal-act",
+        "locator": "第11條第6款"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第6題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-04ef46054c",
+    "correctReason": "A16第7題公布答案為A；自備可洗餐具正是以重複使用取代一次用品。核心依據是自備餐具的直接效果是同一器具重複使用。",
+    "optionReasons": {
+      "A": "第7題A項：自備可洗餐具正是以重複使用取代一次用品。",
+      "B": "第7題B項：回收再生是廢棄後進入材料再製的階段。",
+      "C": "第7題C項：環保選購是購買決策，與題述自備使用行為不同。",
+      "D": "第7題D項：降低成本可能是附帶效果，不是綠色消費分類重點。"
+    },
+    "keyPoint": "自備餐具的直接效果是同一器具重複使用。",
+    "examTip": "重複使用：自備可洗餐具正是以重複使用取代一次用品；回收再生是廢棄後進入材料再製的階段",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-reduce-reuse-basics",
+        "locator": "Benefits of Reducing and Reusing：重複使用取代一次性用品"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第7題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-c6738a9448",
+    "correctReason": "A16第8題公布答案為C；BCD恰為風力、太陽能及水力三種再生能源。核心依據是風力、太陽能與水力均屬法定再生能源。",
+    "optionReasons": {
+      "A": "第8題A項：化石燃料不可永續再生，因此ABCD組合錯誤。",
+      "B": "第8題B項：ABD仍包含化石燃料且漏列太陽能。",
+      "C": "第8題C項：BCD恰為風力、太陽能及水力三種再生能源。",
+      "D": "第8題D項：ACD包含化石燃料並漏掉風力，不能成立。"
+    },
+    "keyPoint": "風力、太陽能與水力均屬法定再生能源。",
+    "examTip": "BCD恰為風力、太陽能及水力三種再生能源；化石燃料不可永續再生，因此ABCD組合錯誤",
+    "sourceRefs": [
+      {
+        "sourceId": "renewable-energy-development-act",
+        "locator": "第3條第1款"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第8題（公布答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-4c21ec59f5",
+    "correctReason": "A16第9題公布答案為D；第3條明文規定此時應以環境保護優先。核心依據是嚴重不良影響或危害時應以環境保護優先。",
+    "optionReasons": {
+      "A": "第9題A項：經濟發展須兼顧環境，發生嚴重衝突時不優先。",
+      "B": "第9題B項：科技發展亦受環境優先原則約束。",
+      "C": "第9題C項：社會發展同樣不能凌駕嚴重環境危害。",
+      "D": "第9題D項：第3條明文規定此時應以環境保護優先。"
+    },
+    "keyPoint": "嚴重不良影響或危害時應以環境保護優先。",
+    "examTip": "環境是判斷軸：第3條明文規定此時應以環境保護優先；經濟發展須兼顧環境，發生嚴重衝突時不優先",
+    "sourceRefs": [
+      {
+        "sourceId": "environmental-basic-act",
+        "locator": "第3條"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第9題（公布答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-3dbf868f89",
+    "correctReason": "A16第10題公布答案為A；A水資源減少、C暖化加劇、D多樣性降低均合理。核心依據是森林減少會削弱保水、碳匯及生物棲地功能。",
+    "optionReasons": {
+      "A": "第10題A項：A水資源減少、C暖化加劇、D多樣性降低均合理。",
+      "B": "第10題B項：B稱減緩暖化與森林消失的碳匯損失方向相反。",
+      "C": "第10題C項：含B的ABD把森林減少誤寫成減緩暖化。",
+      "D": "第10題D項：ABCD仍包含錯誤的B，因此不能全選。"
+    },
+    "keyPoint": "森林減少會削弱保水、碳匯及生物棲地功能。",
+    "examTip": "A水資源減少、C暖化加劇、D多樣性降低均合理；B稱減緩暖化與森林消失的碳匯損失方向相反",
+    "sourceRefs": [
+      {
+        "sourceId": "fao-forests-climate-biodiversity-water",
+        "locator": "Forests：碳匯、生物多樣性及水資源服務"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第10題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-676ca3b93a",
+    "correctReason": "A16第11題公布答案為C；定期監測水質是觀察工具，不是塑膠減量措施本身。核心依據是海水監測能掌握污染卻不會直接減少塑膠使用或清除塑膠。",
+    "optionReasons": {
+      "A": "第11題A項：限制免費塑膠袋可從源頭減少一次塑膠。",
+      "B": "第11題B項：禁用塑膠柔珠可阻止微塑膠進入水體。",
+      "C": "第11題C項：定期監測水質是觀察工具，不是塑膠減量措施本身。",
+      "D": "第11題D項：淨灘與淨海可直接移除已進入環境的塑膠。"
+    },
+    "keyPoint": "海水監測能掌握污染卻不會直接減少塑膠使用或清除塑膠。",
+    "examTip": "定期進行海水水質監測：定期監測水質是觀察工具，不是塑膠減量措施本身；限制免費塑膠袋可從源頭減少一次塑膠",
+    "sourceRefs": [
+      {
+        "sourceId": "noaa-marine-debris-prevention",
+        "locator": "Prevention：源頭減量、重複使用與清除海洋廢棄物"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第11題（公布答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-60c8f3478a",
+    "correctReason": "A16第12題公布答案為B；環境教育法第23條明定接受環境講習。核心依據是符合停工停業或五千元以上罰鍰者須接受環境講習。",
+    "optionReasons": {
+      "A": "第12題A項：道路交通安全講習適用交通違規，非本條處分。",
+      "B": "第12題B項：環境教育法第23條明定接受環境講習。",
+      "C": "第12題C項：衛生講習不是環境法違規的法定講習名稱。",
+      "D": "第12題D項：消防講習與題述環境行政處分無關。"
+    },
+    "keyPoint": "符合停工停業或五千元以上罰鍰者須接受環境講習。",
+    "examTip": "環境教育法第23條明定接受環境講習；道路交通安全講習適用交通違規，非本條處分",
+    "sourceRefs": [
+      {
+        "sourceId": "environmental-education-act",
+        "locator": "第23條"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第12題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-151c622fd3",
+    "correctReason": "A16第14題公布答案為B；東太平洋表層海溫異常上升符合聖嬰定義。核心依據是聖嬰是赤道中東太平洋表層海水異常偏暖。",
+    "optionReasons": {
+      "A": "第14題A項：西太平洋暖池並不是題目所稱聖嬰異常增溫核心區。",
+      "B": "第14題B項：東太平洋表層海溫異常上升符合聖嬰定義。",
+      "C": "第14題C項：聖嬰屬太平洋現象，不是西印度洋現象。",
+      "D": "第14題D項：東印度洋增溫也不是聖嬰的定義區域。"
+    },
+    "keyPoint": "聖嬰是赤道中東太平洋表層海水異常偏暖。",
+    "examTip": "東太平洋表層海水：西太平洋暖池並不是題目所稱聖嬰異常增溫核心區",
+    "sourceRefs": [
+      {
+        "sourceId": "noaa-el-nino-overview",
+        "locator": "What is El Niño? 第1至2段"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第14題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-e12bd3d760",
+    "correctReason": "A16第15題公布答案為A；環境部說明國內外研究者及本部研究報告以雨水pH＜5.0作為酸雨定義，故A有直接官方依據。",
+    "optionReasons": {
+      "A": "環境部酸雨資訊明載雨水pH＜5.0即認定受人為酸性污染物影響，符合公布答案。",
+      "B": "pH 6.0雖呈微酸，卻高於環境部採用的酸雨定義門檻5.0。",
+      "C": "pH 7.0為中性，不符合酸雨的酸性沉降定義。",
+      "D": "pH 8.0屬鹼性，更不可能作為酸雨門檻。"
+    },
+    "keyPoint": "環境部以雨水pH＜5.0界定酸雨，A具有直接官方依據。",
+    "examTip": "環境部酸雨資訊明載雨水pH＜5.0即認定受人為酸性污染物影響，符合公布答案；pH 6.0雖呈微酸，卻高於環境部採用的酸雨定義門檻5.0",
+    "sourceRefs": [
+      {
+        "sourceId": "moenv-acid-rain-definition",
+        "locator": "何謂酸雨？第1段：許多研究者及本部研究報告將雨水pH＜5.0定義為酸雨"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第15題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-3c8091c262",
+    "correctReason": "A16第16題公布答案為B；一般條件下水溫上升，水中可溶解氧量下降。核心依據是水溫升高會降低氧在水中的溶解度。",
+    "optionReasons": {
+      "A": "第16題A項：升溫不會讓飽和溶氧增加，方向相反。",
+      "B": "第16題B項：一般條件下水溫上升，水中可溶解氧量下降。",
+      "C": "第16題C項：溶氧受溫度明顯影響，不能視為不變。",
+      "D": "第16題D項：題目限定一般而言，趨勢可判定而非完全不一定。"
+    },
+    "keyPoint": "水溫升高會降低氧在水中的溶解度。",
+    "examTip": "減少；升溫不會讓飽和溶氧增加，方向相反",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-dissolved-oxygen",
+        "locator": "Temperature 及 Sources and Activities that Suggest Listing DO as a Candidate Cause 兩節"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第16題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-96f8529cb5",
+    "correctReason": "A16第17題公布答案為D；所有接觸二手菸的人都可能承受健康風險。核心依據是二手菸暴露對兒童與成人皆有健康危害。",
+    "optionReasons": {
+      "A": "第17題A項：危害並不限於十二歲以下孩童。",
+      "B": "第17題B項：孕婦與胎兒是高風險群，但不是唯一受害者。",
+      "C": "第17題C項：高齡者亦會受害，卻不是唯一受影響族群。",
+      "D": "第17題D項：所有接觸二手菸的人都可能承受健康風險。"
+    },
+    "keyPoint": "二手菸暴露對兒童與成人皆有健康危害。",
+    "examTip": "所有接觸二手菸的人都可能承受健康風險；危害並不限於十二歲以下孩童",
+    "sourceRefs": [
+      {
+        "sourceId": "cdc-secondhand-smoke-health",
+        "locator": "Overview 及 Health Problems in Adults and Children 兩節"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第17題（公布答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-1cb4cc476d",
+    "correctReason": "A16第18題公布答案為B；AC同時包含減少肉食及在地食材兩項合理作法。核心依據是少肉多菜與選擇在地食材都可降低消費環境負荷。",
+    "optionReasons": {
+      "A": "第18題A項：AB中的罐頭替代不必然低碳，不能與A併列。",
+      "B": "第18題B項：AC同時包含減少肉食及在地食材兩項合理作法。",
+      "C": "第18題C項：免洗餐具增加一次性廢棄物，AD組合錯誤。",
+      "D": "第18題D項：ACD因D的免洗餐具主張而不能成立。"
+    },
+    "keyPoint": "少肉多菜與選擇在地食材都可降低消費環境負荷。",
+    "examTip": "AC；AB中的罐頭替代不必然低碳，不能與A併列",
+    "sourceRefs": [
+      {
+        "sourceId": "un-actnow-food",
+        "locator": "Eat more plant-based foods and choose local and seasonal foods"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第18題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-1c8b115125",
+    "correctReason": "A16第19題公布答案為A；ABC是題庫答案，但未交代載客率與車型，不能證明固定排序。核心依據是運具排放須依載客率、車型、能源及系統邊界計算。",
+    "optionReasons": {
+      "A": "第19題A項：ABC是題庫答案，但未交代載客率與車型，不能證明固定排序。",
+      "B": "第19題B項：ACB把自駕與大眾運輸次序對調，仍欠共同計算基準。",
+      "C": "第19題C項：BAC讓大眾運輸低於腳踏車，亦缺乏題設條件。",
+      "D": "第19題D項：CBA以自駕最低更不符合一般減碳方向，但仍非定量證據。"
+    },
+    "keyPoint": "運具排放須依載客率、車型、能源及系統邊界計算。",
+    "examTip": "ABC是題庫答案，但未交代載客率與車型，不能證明固定排序；ACB把自駕與大眾運輸次序對調，仍欠共同計算基準",
+    "sourceRefs": [
+      {
+        "sourceId": "un-actnow-transport",
+        "locator": "Walk, bike or take public transport；官方僅給方向，未提供無條件固定單位排碳排序"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第19題（公布答案A）"
+      }
+    ],
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-no-valid-option",
+    "conflictNote": "2026-08-21依環境基本法只能確認低碳運輸政策方向；題幹未給載客率、燃料、車型與生命週期邊界，無法由一手資料證成唯一ABC排序。"
+  },
+  {
+    "questionId": "OFF-90008-784ad89f0e",
+    "correctReason": "A16第20題公布答案為C；廢紙回收箱可能集塵或受潮，來源沒有證成其必然不是污染源。核心依據是官方列舉建材、家具與辦公設備等室內污染源，但未排除回收箱。",
+    "optionReasons": {
+      "A": "第20題A項：建材可能逸散化學物或累積污染，確屬室內來源。",
+      "B": "第20題B項：影印機等辦公事務機可能釋放室內污染物。",
+      "C": "第20題C項：廢紙回收箱可能集塵或受潮，來源沒有證成其必然不是污染源。",
+      "D": "第20題D項：油漆與塗料可逸散揮發性有機物，是典型室內來源。"
+    },
+    "keyPoint": "官方列舉建材、家具與辦公設備等室內污染源，但未排除回收箱。",
+    "examTip": "廢紙回收箱：廢紙回收箱可能集塵或受潮，來源沒有證成其必然不是污染源；建材可能逸散化學物或累積污染，確屬室內來源",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-office-indoor-air",
+        "locator": "Sources of Indoor Air Pollution in Office Buildings 一節"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第20題（公布答案C）"
+      }
+    ],
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-no-valid-option",
+    "conflictNote": "2026-08-21查核EPA辦公室室內空氣資料可確認A、B、D為來源，卻沒有把廢紙回收箱排除為不可能的來源；題幹用絕對的「不是」不足以形成唯一答案。"
+  },
+  {
+    "questionId": "OFF-90008-1d9778c576",
+    "correctReason": "A16第21題公布答案為D；加入二氧化碳主要調整碳酸平衡，不是題列消毒方式。核心依據是臭氧、氯與紫外線均可用於水消毒，二氧化碳不是常規消毒劑。",
+    "optionReasons": {
+      "A": "第21題A項：臭氧具有氧化消毒作用，可用於淨水。",
+      "B": "第21題B項：氯氣或含氯藥劑是常見飲水消毒方式。",
+      "C": "第21題C項：紫外線能使微生物失活，也屬消毒技術。",
+      "D": "第21題D項：加入二氧化碳主要調整碳酸平衡，不是題列消毒方式。"
+    },
+    "keyPoint": "臭氧、氯與紫外線均可用於水消毒，二氧化碳不是常規消毒劑。",
+    "examTip": "加入二氧化碳主要調整碳酸平衡，不是題列消毒方式；臭氧具有氧化消毒作用，可用於淨水",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-water-disinfection",
+        "locator": "Section 2.3(b), Disinfection/Chemical Oxidation（ozone、chlorine與UV）"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第21題（公布答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-75f22c578d",
+    "correctReason": "A16第22題公布答案為D；樹木生長吸收二氧化碳，與前三項排放方向不同。核心依據是種植樹木可增加碳吸存，並非暖化排放源。",
+    "optionReasons": {
+      "A": "第22題A項：汽機車燃燒燃料會排放二氧化碳等溫室氣體。",
+      "B": "第22題B項：工廠能源與製程廢氣可能增加溫室氣體。",
+      "C": "第22題C項：火力發電燃燒化石燃料是重要溫室氣體來源。",
+      "D": "第22題D項：樹木生長吸收二氧化碳，與前三項排放方向不同。"
+    },
+    "keyPoint": "種植樹木可增加碳吸存，並非暖化排放源。",
+    "examTip": "種植樹木是判斷軸：樹木生長吸收二氧化碳，與前三項排放方向不同；汽機車燃燒燃料會排放二氧化碳等溫室氣體",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-carbon-sequestration-trees",
+        "locator": "Urban Tree Planting：樹木生長可吸存二氧化碳"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第22題（公布答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-baf0f2f5ab",
+    "correctReason": "A16第23題公布答案為B；雨水酸化主要是水質議題，不是臺灣水量減少主因。核心依據是超抽、淤積與浪費直接減少可用水量，酸雨並非主要水量因素。",
+    "optionReasons": {
+      "A": "第23題A項：超抽地下水會耗損地下水資源與儲量。",
+      "B": "第23題B項：雨水酸化主要是水質議題，不是臺灣水量減少主因。",
+      "C": "第23題C項：水庫淤積會降低有效蓄水容量。",
+      "D": "第23題D項：濫用水資源會增加需求並消耗可用水量。"
+    },
+    "keyPoint": "超抽、淤積與浪費直接減少可用水量，酸雨並非主要水量因素。",
+    "examTip": "雨水酸化主要是水質議題，不是臺灣水量減少主因；超抽地下水會耗損地下水資源與儲量",
+    "sourceRefs": [
+      {
+        "sourceId": "wra-taiwan-water-resources",
+        "locator": "水庫水情資訊、河川水情資訊：臺灣可用水量以水庫、河川等水源調度"
+      },
+      {
+        "sourceId": "moenv-acid-rain-definition",
+        "locator": "何謂酸雨？酸雨是雨水酸化與污染影響，非可用水量減少的直接定義"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第23題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-bb309cb3b7",
+    "correctReason": "A16第24題公布答案為A；紅潮可由營養污染與有害藻華形成，屬海洋污染現象。核心依據是營養鹽污染可促成藻華，紅潮屬海洋藻華現象。",
+    "optionReasons": {
+      "A": "第24題A項：紅潮可由營養污染與有害藻華形成，屬海洋污染現象。",
+      "B": "第24題B項：黑潮是西北太平洋洋流，不是污染造成的現象。",
+      "C": "第24題C項：溫室效應是大氣能量平衡問題，不是海域污染表徵。",
+      "D": "第24題D項：臭氧層破洞發生於高層大氣，也非海洋污染現象。"
+    },
+    "keyPoint": "營養鹽污染可促成藻華，紅潮屬海洋藻華現象。",
+    "examTip": "形成紅潮：紅潮可由營養污染與有害藻華形成，屬海洋污染現象；黑潮是西北太平洋洋流，不是污染造成的現象",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-nutrient-pollution",
+        "locator": "Effects: Harmful algal blooms 一節"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第24題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-7c32d592d6",
+    "correctReason": "A16第25題公布答案為B；有機污染物越多，微生物分解需氧通常越高。核心依據是BOD反映微生物分解水中有機物所需氧量。",
+    "optionReasons": {
+      "A": "第25題A項：硬水是鈣鎂等礦物含量概念，不能由BOD直接判定。",
+      "B": "第25題B項：有機污染物越多，微生物分解需氧通常越高。",
+      "C": "第25題C項：酸鹼度由pH表示，並非BOD的意義。",
+      "D": "第25題D項：高BOD表示分解耗氧多，不是耗氧少。"
+    },
+    "keyPoint": "BOD反映微生物分解水中有機物所需氧量。",
+    "examTip": "有機污染物越多，微生物分解需氧通常越高；硬水是鈣鎂等礦物含量概念，不能由BOD直接判定",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-biochemical-oxygen-demand",
+        "locator": "BOD definition：微生物分解有機物所消耗的氧量；亦作有機污染程度指標"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第25題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-4696c8284b",
+    "correctReason": "A16第26題公布答案為A；湖泊水質酸化是酸雨已知的直接環境影響。核心依據是酸沉降會使湖泊與溪流水體酸化。",
+    "optionReasons": {
+      "A": "第26題A項：湖泊水質酸化是酸雨已知的直接環境影響。",
+      "B": "第26題B項：酸雨會傷害森林，不能概括說增加生長速度。",
+      "C": "第26題C項：酸沉降會淋失養分或釋放鋁，不等於土壤更肥沃。",
+      "D": "第26題D項：水體酸化會降低敏感物種存活，通常不會增加種類。"
+    },
+    "keyPoint": "酸沉降會使湖泊與溪流水體酸化。",
+    "examTip": "湖泊水質酸化：酸雨會傷害森林，不能概括說增加生長速度",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-acid-rain-effects",
+        "locator": "Effects of Acid Rain on Fish and Wildlife 一節"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第26題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-8be18020a0",
+    "correctReason": "A16第27題公布答案為B；溶氧濃度下降會直接壓迫魚類呼吸甚至大量死亡。核心依據是溶氧過低會使魚類窒息並造成死亡。",
+    "optionReasons": {
+      "A": "第27題A項：氨氮降低通常不是造成缺氧魚死的直接濃度變化。",
+      "B": "第27題B項：溶氧濃度下降會直接壓迫魚類呼吸甚至大量死亡。",
+      "C": "第27題C項：二氧化碳降低不等同水中可呼吸氧氣不足。",
+      "D": "第27題D項：BOD降低表示有機耗氧壓力減輕，方向相反。"
+    },
+    "keyPoint": "溶氧過低會使魚類窒息並造成死亡。",
+    "examTip": "溶氧濃度下降會直接壓迫魚類呼吸甚至大量死亡；氨氮降低通常不是造成缺氧魚死的直接濃度變化",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-dissolved-oxygen",
+        "locator": "Low Dissolved Oxygen Effects 一節"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第27題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-771dd5728a",
+    "correctReason": "A16第28題公布答案為A；少吃燒烤可減少餐飲燃燒與油煙產生的粒狀污染物。核心依據是減少燒烤可降低燃燒煙塵與細懸浮微粒排放。",
+    "optionReasons": {
+      "A": "第28題A項：少吃燒烤可減少餐飲燃燒與油煙產生的粒狀污染物。",
+      "B": "第28題B項：使用吸塵器主要處理室內灰塵，未必減少排放。",
+      "C": "第28題C項：運動有健康效益，但不是PM2.5排放減量措施。",
+      "D": "第28題D項：飲水量與環境中細懸浮微粒排放沒有直接關係。"
+    },
+    "keyPoint": "減少燒烤可降低燃燒煙塵與細懸浮微粒排放。",
+    "examTip": "少吃燒烤食物；使用吸塵器主要處理室內灰塵，未必減少排放",
+    "sourceRefs": [
+      {
+        "sourceId": "moenv-pm25-smoke-controls",
+        "locator": "防制煙塵掃除PM2.5：餐飲油煙列為PM2.5管制措施"
+      },
+      {
+        "sourceId": "air-pollution-control-act",
+        "locator": "第32條第1項第5款：餐飲業從事烹飪致散布油煙或異味污染物"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第28題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-7afef26e32",
+    "correctReason": "A16第29題公布答案為D；加裝消音器降低噪音，並非空氣污染防制設備。核心依據是消音器針對聲音，不會降低廢氣污染物濃度或排放量。",
+    "optionReasons": {
+      "A": "第29題A項：定期排氣檢驗可促使高污染車輛維修改善。",
+      "B": "第29題B項：汰換老舊柴油車能降低高排放移動污染源。",
+      "C": "第29題C項：禁止露天燃燒稻草可直接減少煙塵與污染氣體。",
+      "D": "第29題D項：加裝消音器降低噪音，並非空氣污染防制設備。"
+    },
+    "keyPoint": "消音器針對聲音，不會降低廢氣污染物濃度或排放量。",
+    "examTip": "加裝消音器降低噪音，並非空氣污染防制設備；定期排氣檢驗可促使高污染車輛維修改善",
+    "sourceRefs": [
+      {
+        "sourceId": "air-pollution-control-act",
+        "locator": "第40條、第44條、第45條：露天燃燒與移動污染源檢驗、管制"
+      },
+      {
+        "sourceId": "noise-control-act",
+        "locator": "第3條、第9條：消音器屬噪音而非廢氣污染控制脈絡"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第29題（公布答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-bc64564a74",
+    "correctReason": "A16第30題公布答案為C；平流層臭氧能吸收大量有害紫外線。核心依據是臭氧層可吸收有害紫外線，但原題已由官方刪除。",
+    "optionReasons": {
+      "A": "第30題A項：臭氧層不是維持地表溫度的主要表述。",
+      "B": "第30題B項：大氣對流最旺盛處在對流層，非臭氧層功能。",
+      "C": "第30題C項：平流層臭氧能吸收大量有害紫外線。",
+      "D": "第30題D項：光害來自人造光，不是臭氧層造成。"
+    },
+    "keyPoint": "臭氧層可吸收有害紫外線，但原題已由官方刪除。",
+    "examTip": "吸收紫外線；臭氧層不是維持地表溫度的主要表述",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-ozone-layer",
+        "locator": "Basic Ozone Layer Science：平流層臭氧吸收有害紫外線"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第30題（公布答案C；原卷標示本題刪題）"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "excluded-source-deleted",
+    "conflictNote": "2026-08-21查核答案C仍符合臭氧層保護概念，但A16原卷明列「本題刪題」，故僅保留歷史題目供學習而不計分。"
+  },
+  {
+    "questionId": "OFF-90008-847edd8797",
+    "correctReason": "A16第31題公布答案為A；只供工廠掛名而未執行專責職務，違反專責人員制度。核心依據是廢水專責人員須實際依法執行職務，不能只出租證照。",
+    "optionReasons": {
+      "A": "第31題A項：只供工廠掛名而未執行專責職務，違反專責人員制度。",
+      "B": "第31題B項：雙方獲利不能排除法定專責義務。",
+      "C": "第31題C項：價格合理不是證照出租合法化的條件。",
+      "D": "第31題D項：地方環保局也無權准許規避法律的掛名行為。"
+    },
+    "keyPoint": "廢水專責人員須實際依法執行職務，不能只出租證照。",
+    "examTip": "只供工廠掛名而未執行專責職務，違反專責人員制度；雙方獲利不能排除法定專責義務",
+    "sourceRefs": [
+      {
+        "sourceId": "water-pollution-control-act",
+        "locator": "第21條、第48條第3項"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第31題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-e4211007e7",
+    "correctReason": "A16第32題公布答案為B；人工溼地同時具污染削減與生態棲地功能。核心依據是人工溼地可藉植物、微生物淨化水質並提供棲地。",
+    "optionReasons": {
+      "A": "第32題A項：一般運動公園以遊憩為主，未必具有水質淨化系統。",
+      "B": "第32題B項：人工溼地同時具污染削減與生態棲地功能。",
+      "C": "第32題C項：滯洪池主要調節洪峰，生態與淨水不是必然設計。",
+      "D": "第32題D項：水庫主要供蓄水，不等同河川水質生態處理設施。"
+    },
+    "keyPoint": "人工溼地可藉植物、微生物淨化水質並提供棲地。",
+    "examTip": "人工溼地：人工溼地同時具污染削減與生態棲地功能；一般運動公園以遊憩為主，未必具有水質淨化系統",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-wetlands",
+        "locator": "America's Wetlands 第1段（improve water quality and provide wildlife habitats）"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第32題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-bf717cfe44",
+    "correctReason": "A16第33題公布答案為B；河川取水及水庫蓄水是主要公共給水來源。核心依據是臺灣公共給水原水主要來自河川與水庫等地面水源。",
+    "optionReasons": {
+      "A": "第33題A項：海水須額外淡化，並非臺灣自來水主要水源。",
+      "B": "第33題B項：河川取水及水庫蓄水是主要公共給水來源。",
+      "C": "第33題C項：臺灣沒有以綠洲作為自來水主要水源。",
+      "D": "第33題D項：灌溉渠道服務農業配水，不是主要自來水原水類別。"
+    },
+    "keyPoint": "臺灣公共給水原水主要來自河川與水庫等地面水源。",
+    "examTip": "河川取水及水庫蓄水是主要公共給水來源；海水須額外淡化，並非臺灣自來水主要水源",
+    "sourceRefs": [
+      {
+        "sourceId": "wra-national-water-use-report-2023",
+        "locator": "中文摘要：全臺供水來源主要為地面水（水庫水、河川水）、地下水及其他水源，並按北、中、南、東及離島統計；四選項僅B對應主要水源類別"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第33題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-304cb1e68c",
+    "correctReason": "A16第34題公布答案為B；含磷廢水提供過量營養鹽，會引發優養化。核心依據是磷進入水體會促進藻類過度生長而造成優養化。",
+    "optionReasons": {
+      "A": "第34題A項：綠牡蠣與銅污染相關，不是磷清潔劑的典型結果。",
+      "B": "第34題B項：含磷廢水提供過量營養鹽，會引發優養化。",
+      "C": "第34題C項：秘雕魚是污染事件稱呼，非磷的營養作用名稱。",
+      "D": "第34題D項：烏腳病與砷暴露相關，不是磷清潔劑造成。"
+    },
+    "keyPoint": "磷進入水體會促進藻類過度生長而造成優養化。",
+    "examTip": "優養化是判斷軸：含磷廢水提供過量營養鹽，會引發優養化；綠牡蠣與銅污染相關，不是磷清潔劑的典型結果",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-nutrient-pollution",
+        "locator": "Sources and Solutions: Agriculture and Stormwater 及 Effects 兩節"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第34題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-a3e7041f89",
+    "correctReason": "A16第35題公布答案為A；冷媒回收不當可能逸散氟氯碳化物並破壞臭氧層。核心依據是舊冰箱冷媒若含破壞臭氧層物質，回收時須防止逸散。",
+    "optionReasons": {
+      "A": "第35題A項：冷媒回收不當可能逸散氟氯碳化物並破壞臭氧層。",
+      "B": "第35題B項：甲醛是室內污染物，不是冰箱製冷循環主要介質。",
+      "C": "第35題C項：汞可能存在部分元件，但不是題述臭氧破壞物質。",
+      "D": "第35題D項：苯是揮發性污染物，並非冰箱應回收的冷媒。"
+    },
+    "keyPoint": "舊冰箱冷媒若含破壞臭氧層物質，回收時須防止逸散。",
+    "examTip": "冷媒回收不當可能逸散氟氯碳化物並破壞臭氧層；甲醛是室內污染物，不是冰箱製冷循環主要介質",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-refrigerant-ozone",
+        "locator": "Many refrigerants are ozone-depleting substances；管理逸散可保護臭氧層"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第35題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-1ab3d9160e",
+    "correctReason": "A16第36題公布答案為A；精神很集中不是噪音危害，通常反而干擾注意力。核心依據是噪音會干擾安寧與身心狀態，不會使精神更集中。",
+    "optionReasons": {
+      "A": "第36題A項：精神很集中不是噪音危害，通常反而干擾注意力。",
+      "B": "第36題B項：噪音干擾休息可造成煩躁與失眠。",
+      "C": "第36題C項：持續噪音壓力可能帶來緊張與焦慮。",
+      "D": "第36題D項：噪音妨礙溝通與專注，可能降低工作效率。"
+    },
+    "keyPoint": "噪音會干擾安寧與身心狀態，不會使精神更集中。",
+    "examTip": "精神很集中：精神很集中不是噪音危害，通常反而干擾注意力；噪音干擾休息可造成煩躁與失眠",
+    "sourceRefs": [
+      {
+        "sourceId": "who-environmental-noise-health",
+        "locator": "Overview：噪音可擾亂睡眠、造成煩擾與心理生理影響、認知受損並降低表現"
+      },
+      {
+        "sourceId": "us-niosh-noise-physical-hazards",
+        "locator": "Noise：噪音可造成心理壓力、干擾溝通與專注並降低生產力"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第36題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-a781ee7a56",
+    "correctReason": "A16第37題公布答案為B；費用隨油品銷售量由製造或輸入端徵收。核心依據是移動污染源空污費由燃料製造者或輸入者按銷售量繳納。",
+    "optionReasons": {
+      "A": "第37題A項：法律未按個別車輛行駛里程直接向車主計費。",
+      "B": "第37題B項：費用隨油品銷售量由製造或輸入端徵收。",
+      "C": "第37題C項：牌照課徵屬其他稅費機制，不是本項空污費。",
+      "D": "第37題D項：引擎排氣量不是移動污染源空污費法定徵收基礎。"
+    },
+    "keyPoint": "移動污染源空污費由燃料製造者或輸入者按銷售量繳納。",
+    "examTip": "費用隨油品銷售量由製造或輸入端徵收；法律未按個別車輛行駛里程直接向車主計費",
+    "sourceRefs": [
+      {
+        "sourceId": "air-pollution-control-act",
+        "locator": "第16條第1項第2款"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第37題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-f5fb52a87c",
+    "correctReason": "A16第38題公布答案為B；甲醛來自壓製木材與黏著劑，且有刺激與致癌疑慮。核心依據是裝修建材可逸散甲醛並刺激黏膜，長期暴露具致癌風險。",
+    "optionReasons": {
+      "A": "第38題A項：臭氧有呼吸刺激性，但不是建材樹脂常見逸散物答案。",
+      "B": "第38題B項：甲醛來自壓製木材與黏著劑，且有刺激與致癌疑慮。",
+      "C": "第38題C項：氟氯碳化物主要關聯冷媒與臭氧層，不符合建材敘述。",
+      "D": "第38題D項：二氧化碳可反映通風，卻不是題述裝修致癌逸散物。"
+    },
+    "keyPoint": "裝修建材可逸散甲醛並刺激黏膜，長期暴露具致癌風險。",
+    "examTip": "甲醛：臭氧有呼吸刺激性，但不是建材樹脂常見逸散物答案",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-formaldehyde-indoor-air",
+        "locator": "Sources of Formaldehyde 及 Health Effects 兩節"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第38題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-d220d71803",
+    "correctReason": "A16第39題公布答案為A；懸浮微粒形成可見濃煙並影響健康與行車能見度。核心依據是露天燃燒稻草會產生大量煙塵與懸浮微粒。",
+    "optionReasons": {
+      "A": "第39題A項：懸浮微粒形成可見濃煙並影響健康與行車能見度。",
+      "B": "第39題B項：二氧化碳無色，不能解釋題述濃煙遮蔽。",
+      "C": "第39題C項：臭氧屬二次污染物，不是燃燒現場濃煙主體。",
+      "D": "第39題D項：沼氣主要由厭氧分解產生，非稻草露天燃燒煙塵。"
+    },
+    "keyPoint": "露天燃燒稻草會產生大量煙塵與懸浮微粒。",
+    "examTip": "懸浮微粒形成可見濃煙並影響健康與行車能見度；二氧化碳無色，不能解釋題述濃煙遮蔽",
+    "sourceRefs": [
+      {
+        "sourceId": "moenv-pm25-smoke-controls",
+        "locator": "PM2.5管制包含農業廢棄物燃燒煙霧；燃燒所生粒狀污染物屬應管制之煙塵來源"
+      },
+      {
+        "sourceId": "air-pollution-control-act",
+        "locator": "第32條第1項第1款、第2款：燃燒或逸散粒狀污染物致明顯污染"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第39題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-b19828d8ff",
+    "correctReason": "A16第40題公布答案為B；污染物不易擴散可能發生，卻不能僅由熱島一詞必然推出。核心依據是熱島影響污染擴散取決於風場、邊界層與都市形態，題幹不足。",
+    "optionReasons": {
+      "A": "第40題A項：都市熱島有時增強對流降雨，但不是必然單一效果。",
+      "B": "第40題B項：污染物不易擴散可能發生，卻不能僅由熱島一詞必然推出。",
+      "C": "第40題C項：污染物易擴散在某些對流條件也可能，題設未給氣象資訊。",
+      "D": "第40題D項：熱島的定義是都市較暖，稱溫度降低明顯相反。"
+    },
+    "keyPoint": "熱島影響污染擴散取決於風場、邊界層與都市形態，題幹不足。",
+    "examTip": "空氣污染物不易擴散；都市熱島有時增強對流降雨，但不是必然單一效果",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-heat-islands-air-quality",
+        "locator": "Heat Island Impacts—Air Quality：影響與氣象、污染物化學及都市條件相關，不能由題幹唯一推出B"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第40題（公布答案B）"
+      }
+    ],
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-no-valid-option",
+    "conflictNote": "2026-08-21查核現行空污法採空品區與污染條件管理；污染擴散仍受風、穩定度及邊界層影響，題幹無法證成B為熱島的必然唯一效果。"
+  },
+  {
+    "questionId": "OFF-90008-b742442e76",
+    "correctReason": "A16第41題公布答案為D；痢疾主要經受污染食物或水的糞口途徑傳播。核心依據是痢疾主要經糞口途徑傳播，非蚊媒疾病。",
+    "optionReasons": {
+      "A": "第41題A項：日本腦炎病毒可由病媒蚊傳播。",
+      "B": "第41題B項：瘧疾由瘧蚊傳播，屬典型蚊媒疾病。",
+      "C": "第41題C項：登革熱由斑蚊傳播，也是蚊媒疾病。",
+      "D": "第41題D項：痢疾主要經受污染食物或水的糞口途徑傳播。"
+    },
+    "keyPoint": "痢疾主要經糞口途徑傳播，非蚊媒疾病。",
+    "examTip": "痢疾主要經受污染食物或水的糞口途徑傳播；日本腦炎病毒可由病媒蚊傳播",
+    "sourceRefs": [
+      {
+        "sourceId": "cdc-mosquito-diseases",
+        "locator": "Common Bugs and Diseases They Spread 表格：Mosquitoes列舉Japanese encephalitis、malaria及dengue"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第41題（公布答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-4e3a8260b0",
+    "correctReason": "A16第42題公布答案為D；用過衛生紙受污染且纖維短，不列廢紙回收。核心依據是受污染的使用過衛生紙不屬可回收廢紙。",
+    "optionReasons": {
+      "A": "第42題A項：乾淨報紙可進入廢紙回收系統。",
+      "B": "第42題B項：乾淨雜誌屬常見廢紙回收物。",
+      "C": "第42題C項：乾淨紙袋可依紙類規則回收。",
+      "D": "第42題D項：用過衛生紙受污染且纖維短，不列廢紙回收。"
+    },
+    "keyPoint": "受污染的使用過衛生紙不屬可回收廢紙。",
+    "examTip": "用過的衛生紙；乾淨報紙可進入廢紙回收系統",
+    "sourceRefs": [
+      {
+        "sourceId": "moenv-resource-recyclable-items",
+        "locator": "廢紙類回收及不可回收紙品分類段落"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第42題（公布答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-0c625ee20a",
+    "correctReason": "A16第43題公布答案為A；AB正確指出容器廢棄及運輸排放兩項外部負荷。核心依據是瓶裝水容器與運輸皆增加環境負荷，安全性不能一概高於自來水。",
+    "optionReasons": {
+      "A": "第43題A項：AB正確指出容器廢棄及運輸排放兩項外部負荷。",
+      "B": "第43題B項：C的「一定比較安全」欠缺依據，使BC不能成立。",
+      "C": "第43題C項：AC同樣因C的絕對安全宣稱而錯誤。",
+      "D": "第43題D項：ABC包含錯誤的C，不能全數視為正確。"
+    },
+    "keyPoint": "瓶裝水容器與運輸皆增加環境負荷，安全性不能一概高於自來水。",
+    "examTip": "A、B分別對應容器廢棄與運輸排放；C的絕對用語是陷阱，瓶裝水不一定比煮沸自來水安全。",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-bottled-water-environment",
+        "locator": "Bottled Water Basics：瓶裝水與自來水均受規範，不能一概宣稱瓶裝水較安全；包裝與運輸另有負荷"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第43題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-1ef475a451",
+    "correctReason": "A16第44題公布答案為B；家用殺蟲劑用來防治蚊蠅蟑螂，屬環境衛生用藥。核心依據是殺蟲劑以防治環境衛生害蟲為目的，屬環境用藥。",
+    "optionReasons": {
+      "A": "第44題A項：體香劑作用於人體氣味，不是防治環境害蟲的藥劑。",
+      "B": "第44題B項：家用殺蟲劑用來防治蚊蠅蟑螂，屬環境衛生用藥。",
+      "C": "第44題C項：一般洗滌劑用於清潔，不以防治病媒為主要用途。",
+      "D": "第44題D項：乾燥劑吸濕防潮，並非環境衛生用藥。"
+    },
+    "keyPoint": "殺蟲劑以防治環境衛生害蟲為目的，屬環境用藥。",
+    "examTip": "殺蟲劑：家用殺蟲劑用來防治蚊蠅蟑螂，屬環境衛生用藥；體香劑作用於人體氣味，不是防治環境害蟲的藥劑",
+    "sourceRefs": [
+      {
+        "sourceId": "environmental-agent-control-act",
+        "locator": "第5條第1款、第2款"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第44題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-5085521a88",
+    "correctReason": "A16第45題公布答案為A；ABC三種都是公告應回收的容器類廢棄物。核心依據是鋁箔包、紙容器與寶特瓶均屬公告回收容器。",
+    "optionReasons": {
+      "A": "第45題A項：ABC三種都是公告應回收的容器類廢棄物。",
+      "B": "第45題B項：AC漏掉同樣應回收的廢紙容器。",
+      "C": "第45題C項：BC漏掉可回收的廢鋁箔包。",
+      "D": "第45題D項：只選寶特瓶忽略另外兩種公告回收物。"
+    },
+    "keyPoint": "鋁箔包、紙容器與寶特瓶均屬公告回收容器。",
+    "examTip": "ABC三種都是公告應回收的容器類廢棄物；AC漏掉同樣應回收的廢紙容器",
+    "sourceRefs": [
+      {
+        "sourceId": "moenv-resource-recyclable-items",
+        "locator": "容器類：紙容器、塑膠容器及其他公告回收容器"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第45題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-01b3c2dcd0",
+    "correctReason": "A16第46題公布答案為D；資源垃圾、廚餘、一般垃圾正是家戶三分類。核心依據是家戶垃圾分成資源垃圾、廚餘與一般垃圾。",
+    "optionReasons": {
+      "A": "第46題A項：事業廢棄物不是家戶日常垃圾三分類之一。",
+      "B": "第46題B項：本組合仍誤把事業廢棄物列入家戶分類。",
+      "C": "第46題C項：放射性與事業廢棄物均非宣導所稱家戶三類。",
+      "D": "第46題D項：資源垃圾、廚餘、一般垃圾正是家戶三分類。"
+    },
+    "keyPoint": "家戶垃圾分成資源垃圾、廚餘與一般垃圾。",
+    "examTip": "資源垃圾、廚餘、一般垃圾是判斷軸：資源垃圾、廚餘、一般垃圾正是家戶三分類；事業廢棄物不是家戶日常垃圾三分類之一",
+    "sourceRefs": [
+      {
+        "sourceId": "moenv-household-waste-three-categories",
+        "locator": "宣導段落：垃圾排出前分為資源垃圾、一般垃圾及廚餘三類"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第46題（公布答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-2e60f22933",
+    "correctReason": "A16第47題公布答案為B；交藥局曾是題庫答案，但並非所有藥局或所有地區一律收受。核心依據是原題指定交藥局回收，但現行家戶廢藥處理依地方回收政策並非一律如此。",
+    "optionReasons": {
+      "A": "第47題A項：倒入馬桶會讓藥物進入污水系統，不是妥善方法。",
+      "B": "第47題B項：交藥局曾是題庫答案，但並非所有藥局或所有地區一律收受。",
+      "C": "第47題C項：過期藥品可能失效或變質，不應繼續服用。",
+      "D": "第47題D項：藥品須按個人處方與專業指示，不可轉送他人服用。"
+    },
+    "keyPoint": "原題指定交藥局回收，但現行家戶廢藥處理依地方回收政策並非一律如此。",
+    "examTip": "交藥局曾是題庫答案，但並非所有藥局或所有地區一律收受；倒入馬桶會讓藥物進入污水系統，不是妥善方法",
+    "sourceRefs": [
+      {
+        "sourceId": "us-fda-disposal-unused-medicines",
+        "locator": "Take-back options：廢藥回收與處置依藥品及地區制度而異；不足以證明所有臺灣藥局一律收受"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第47題（公布答案B；原卷標示本題刪題）"
+      }
+    ],
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-source-deleted",
+    "conflictNote": "2026-08-21查核一般廢棄物處理規範及地方政策後，無法證明所有過期藥均應交任何藥局；且A16明列本題刪題，僅保留歷史題目而不計分。"
+  },
+  {
+    "questionId": "OFF-90008-f2ae9396a7",
+    "correctReason": "A16第48題公布答案為B；牡蠣累積高濃度銅後呈綠色，符合事件成因。核心依據是臺灣西部綠牡蠣事件是牡蠣累積銅污染所致。",
+    "optionReasons": {
+      "A": "第48題A項：汞具有毒性，但不是綠牡蠣事件的致色金屬。",
+      "B": "第48題B項：牡蠣累積高濃度銅後呈綠色，符合事件成因。",
+      "C": "第48題C項：磷會造成優養化，並非牡蠣綠化污染物。",
+      "D": "第48題D項：鎘可生物累積，但不是此歷史事件所指物質。"
+    },
+    "keyPoint": "臺灣西部綠牡蠣事件是牡蠣累積銅污染所致。",
+    "examTip": "銅：牡蠣累積高濃度銅後呈綠色，符合事件成因；汞具有毒性，但不是綠牡蠣事件的致色金屬",
+    "sourceRefs": [
+      {
+        "sourceId": "moenv-green-oyster-copper",
+        "locator": "綠牡蠣事件與含銅廢水說明段落"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第48題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-0158fe1923",
+    "correctReason": "A16第49題公布答案為D；生物累積性使POPs進入組織並沿食物鏈濃縮。核心依據是食物鏈越高濃度越高描述的是生物累積與生物放大。",
+    "optionReasons": {
+      "A": "第49題A項：持久性是難分解、停留久，未直接描述食物鏈濃縮。",
+      "B": "第49題B項：半揮發性解釋長距離傳輸，不是體內逐級濃縮。",
+      "C": "第49題C項：高毒性描述危害強度，不是濃度沿食物鏈增加。",
+      "D": "第49題D項：生物累積性使POPs進入組織並沿食物鏈濃縮。"
+    },
+    "keyPoint": "食物鏈越高濃度越高描述的是生物累積與生物放大。",
+    "examTip": "生物累積性使POPs進入組織並沿食物鏈濃縮；持久性是難分解、停留久，未直接描述食物鏈濃縮",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-pops-food-chain",
+        "locator": "POPS and the Food Chain：POPs在脂肪累積並沿食物鏈濃縮（biomagnification）"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第49題（公布答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-1d43cd5060",
+    "correctReason": "A16第50題公布答案為C；雄蟲不吸哺乳類血，稱雌雄皆吸血錯誤。核心依據是只有雌成蟲為繁殖吸血，並非雌雄都吸血。",
+    "optionReasons": {
+      "A": "第50題A項：官方資料記載白天活動且中午前後常見高峰。",
+      "B": "第50題B項：幼蟲生活於青苔藻類等富有機質環境並攝食。",
+      "C": "第50題C項：雄蟲不吸哺乳類血，稱雌雄皆吸血錯誤。",
+      "D": "第50題D項：竹林果園與植被邊緣等潮濕青苔處是常見棲地。"
+    },
+    "keyPoint": "只有雌成蟲為繁殖吸血，並非雌雄都吸血。",
+    "examTip": "只有雌成蟲會為繁殖吸血，雄蟲不吸血；因此聲稱雌雄皆吸血的C才是錯誤敘述。",
+    "sourceRefs": [
+      {
+        "sourceId": "moenv-small-biting-midge",
+        "locator": "成蟲吸血、幼蟲食性、活動時間及孳生環境各段"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第50題（公布答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-509df29d02",
+    "correctReason": "A16第51題公布答案為A；可燃垃圾焚化後剩灰渣，體積會大幅縮減。核心依據是焚化最直接的處理優點是顯著減少垃圾體積。",
+    "optionReasons": {
+      "A": "第51題A項：可燃垃圾焚化後剩灰渣，體積會大幅縮減。",
+      "B": "第51題B項：焚化不能去除所有毒物，仍須管制廢氣與灰渣。",
+      "C": "第51題C項：焚化本身可能產生空污，不能稱會減少空氣污染。",
+      "D": "第51題D項：焚化仍需前處理、燃燒與灰渣處置，程序不會消失。"
+    },
+    "keyPoint": "焚化最直接的處理優點是顯著減少垃圾體積。",
+    "examTip": "可燃垃圾焚化後剩灰渣，體積會大幅縮減；焚化不能去除所有毒物，仍須管制廢氣與灰渣",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-energy-recovery-incineration",
+        "locator": "Energy Recovery from Combustion；灰渣約為原廢棄物體積5%至15%"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第51題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-0287041168",
+    "correctReason": "A16第52題公布答案為C；畜牧糞尿為生物質來源，其沼氣發電屬生質能。核心依據是豬隻排泄物屬生物質，可經厭氧消化產氣發電。",
+    "optionReasons": {
+      "A": "第52題A項：地熱能取自地球內部熱能，非動物排泄物。",
+      "B": "第52題B項：太陽能直接利用日照，與糞尿發電途徑不同。",
+      "C": "第52題C項：畜牧糞尿為生物質來源，其沼氣發電屬生質能。",
+      "D": "第52題D項：核能利用核分裂，不使用豬隻排泄物作燃料。"
+    },
+    "keyPoint": "豬隻排泄物屬生物質，可經厭氧消化產氣發電。",
+    "examTip": "生質能；地熱能取自地球內部熱能，非動物排泄物",
+    "sourceRefs": [
+      {
+        "sourceId": "renewable-energy-development-act",
+        "locator": "第3條第1款（生質能）"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第52題（公布答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-cfddeda2e5",
+    "correctReason": "A16第53題公布答案為B；所有垃圾一律掩埋會耗用土地，且許多材料不會自然快速分解。核心依據是垃圾須分類、回收及妥善處理，不能全數掩埋並假設自然分解。",
+    "optionReasons": {
+      "A": "第53題A項：分類可使可用材料回收再利用，觀念正確。",
+      "B": "第53題B項：所有垃圾一律掩埋會耗用土地，且許多材料不會自然快速分解。",
+      "C": "第53題C項：廚餘經適當堆肥可轉為土壤改良或肥料資材。",
+      "D": "第53題D項：可燃垃圾焚化可減容，但仍須符合污染防制規範。"
+    },
+    "keyPoint": "垃圾須分類、回收及妥善處理，不能全數掩埋並假設自然分解。",
+    "examTip": "所有垃圾一律掩埋會耗用土地，且許多材料不會自然快速分解；分類可使可用材料回收再利用，觀念正確",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-waste-management-hierarchy",
+        "locator": "Waste Management Hierarchy：源頭減量、再利用、回收、能源回收後才是處理與處置"
+      },
+      {
+        "sourceId": "us-epa-energy-recovery-incineration",
+        "locator": "Combustion FAQ：焚化後仍有灰渣須掩埋，不能假設所有垃圾自然分解"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第53題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-75473f9ac5",
+    "correctReason": "A16第54題公布答案為B；移除積水容器可阻斷幼蟲生長，是最根本方法。核心依據是病媒蚊防治首重清除積水等孳生源。",
+    "optionReasons": {
+      "A": "第54題A項：殺蟲劑只能暫時降低成蚊，不能取代源頭管理。",
+      "B": "第54題B項：移除積水容器可阻斷幼蟲生長，是最根本方法。",
+      "C": "第54題C項：網捕成蚊效率有限，無法消除繁殖場所。",
+      "D": "第54題D項：逐隻拍打只能處理少量成蚊，防治效果不足。"
+    },
+    "keyPoint": "病媒蚊防治首重清除積水等孳生源。",
+    "examTip": "清除孳生源；殺蟲劑只能暫時降低成蚊，不能取代源頭管理",
+    "sourceRefs": [
+      {
+        "sourceId": "cdc-mosquito-control-home",
+        "locator": "Control mosquitoes outside your home：Remove standing water where mosquitoes lay eggs"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第54題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-1e11b1d656",
+    "correctReason": "A16第55題公布答案為A；委託合法清除機構可追蹤並送往合法處理場所。核心依據是裝修工程廢棄物應交由具資格的清除處理體系。",
+    "optionReasons": {
+      "A": "第55題A項：委託合法清除機構可追蹤並送往合法處理場所。",
+      "B": "第55題B項：倒在偏遠山坡地屬任意棄置，會污染環境。",
+      "C": "第55題C項：河岸掩埋可能污染水土，也不是合法處理方式。",
+      "D": "第55題D項：裝修工程廢棄物不能未分類就交家戶垃圾車。"
+    },
+    "keyPoint": "裝修工程廢棄物應交由具資格的清除處理體系。",
+    "examTip": "委託合法清除機構可追蹤並送往合法處理場所；倒在偏遠山坡地屬任意棄置，會污染環境",
+    "sourceRefs": [
+      {
+        "sourceId": "waste-disposal-act",
+        "locator": "第28條、第41條"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第55題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-84ad63bce7",
+    "correctReason": "A16第56題公布答案為A；ABC涵蓋地下水污染、人體毒性及生物累積三項風險。核心依據是廢電池重金屬可污染水體、危害健康並在生物體累積，但不造成營養鹽優養化。",
+    "optionReasons": {
+      "A": "第56題A項：ABC涵蓋地下水污染、人體毒性及生物累積三項風險。",
+      "B": "第56題B項：ABCD多選了與氮磷營養鹽相關的優養化。",
+      "C": "第56題C項：ACD同樣錯把重金屬污染列為優養化成因。",
+      "D": "第56題D項：BCD既漏地下水污染又誤列優養化。"
+    },
+    "keyPoint": "廢電池重金屬可污染水體、危害健康並在生物體累積，但不造成營養鹽優養化。",
+    "examTip": "ABC：ABC涵蓋地下水污染、人體毒性及生物累積三項風險；ABCD多選了與氮磷營養鹽相關的優養化",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-used-household-batteries",
+        "locator": "Background：電池所含汞、鉛、鎘、鎳等金屬若不當管理會威脅人體健康或環境"
+      },
+      {
+        "sourceId": "us-epa-mercury-batteries",
+        "locator": "Mercury in Batteries：掩埋後汞可能進入地下水及飲用水源"
+      },
+      {
+        "sourceId": "us-epa-toxics-food-web",
+        "locator": "Metals：部分金屬可在生物體累積並沿食物網放大"
+      },
+      {
+        "sourceId": "us-epa-nutrient-pollution",
+        "locator": "The Problem：優養化由過量氮、磷營養鹽驅動，不是重金屬的典型效應"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第56題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-a1052958ce",
+    "correctReason": "A16第57題公布答案為C；回鍋油經適當回收處理可用於製造肥皂。核心依據是回鍋油含油脂，可經皂化作為肥皂原料。",
+    "optionReasons": {
+      "A": "第57題A項：食醋主要是稀醋酸水溶液，不是製皂油脂。",
+      "B": "第57題B項：果皮可堆肥或利用，但不是肥皂的主要油脂原料。",
+      "C": "第57題C項：回鍋油經適當回收處理可用於製造肥皂。",
+      "D": "第57題D項：熟廚餘成分混雜含水高，不是製皂主要原料。"
+    },
+    "keyPoint": "回鍋油含油脂，可經皂化作為肥皂原料。",
+    "examTip": "回鍋油經適當回收處理可用於製造肥皂；食醋主要是稀醋酸水溶液，不是製皂油脂",
+    "sourceRefs": [
+      {
+        "sourceId": "moenv-used-cooking-oil",
+        "locator": "廢食用油回收後製成肥皂及生質燃料說明段落"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第57題（公布答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-97cb963f0a",
+    "correctReason": "A16第58題公布答案為C；戴奧辛在脂肪食物鏈累積，飲食攝入通常最重要。核心依據是一般族群戴奧辛暴露主要經受污染食物攝入，但原題已刪除。",
+    "optionReasons": {
+      "A": "第58題A項：皮膚接觸不是一般族群主要戴奧辛進入途徑。",
+      "B": "第58題B項：呼吸可能發生職業暴露，卻非一般主要來源。",
+      "C": "第58題C項：戴奧辛在脂肪食物鏈累積，飲食攝入通常最重要。",
+      "D": "第58題D項：雨水不是人體吸收戴奧辛的主要直接途徑。"
+    },
+    "keyPoint": "一般族群戴奧辛暴露主要經受污染食物攝入，但原題已刪除。",
+    "examTip": "透過飲食是判斷軸：戴奧辛在脂肪食物鏈累積，飲食攝入通常最重要；皮膚接觸不是一般族群主要戴奧辛進入途徑",
+    "sourceRefs": [
+      {
+        "sourceId": "who-dioxins-food-exposure",
+        "locator": "Key facts：戴奧辛在食物鏈累積；超過90%人類暴露來自食物"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第58題（公布答案C；原卷標示本題刪題）"
+      }
+    ],
+    "conflictAdjudication": "reviewed-no-conflict",
+    "gradingStatus": "excluded-source-deleted",
+    "conflictNote": "2026-08-21查核持久性有機污染物資料仍支持飲食為一般主要暴露途徑；惟A16原卷明列「本題刪題」，故僅保留歷史題目並排除計分。"
+  },
+  {
+    "questionId": "OFF-90008-4442fda7a9",
+    "correctReason": "A16第59題公布答案為A；垃圾分類回收可減少最終處置量並保存資源。核心依據是源頭減量、分類與資源回收優先於末端擴建處理設施。",
+    "optionReasons": {
+      "A": "第59題A項：垃圾分類回收可減少最終處置量並保存資源。",
+      "B": "第59題B項：焚化是末端處理手段，不能取代源頭減量回收。",
+      "C": "第59題C項：輸出國外只是轉移處理負荷，並非永續對策。",
+      "D": "第59題D項：填海掩埋耗用環境空間且有長期污染風險。"
+    },
+    "keyPoint": "源頭減量、分類與資源回收優先於末端擴建處理設施。",
+    "examTip": "垃圾分類回收可減少最終處置量並保存資源；焚化是末端處理手段，不能取代源頭減量回收",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-waste-management-hierarchy",
+        "locator": "Waste Management Hierarchy：源頭減量與回收優先於能源回收及最終處置"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第59題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-5a0eca5775",
+    "correctReason": "A16第60題公布答案為C；材質可回收的商品較能進入資源循環體系。核心依據是可回收材質有助材料循環並減少一次性廢棄。",
+    "optionReasons": {
+      "A": "第60題A項：用過即丟會增加資源耗用與垃圾量。",
+      "B": "第60題B項：一次性產品使用壽命短，不符合循環方向。",
+      "C": "第60題C項：材質可回收的商品較能進入資源循環體系。",
+      "D": "第60題D項：過度包裝增加不必要材料與廢棄物。"
+    },
+    "keyPoint": "可回收材質有助材料循環並減少一次性廢棄。",
+    "examTip": "材質可以回收的商品：材質可回收的商品較能進入資源循環體系；用過即丟會增加資源耗用與垃圾量",
+    "sourceRefs": [
+      {
+        "sourceId": "moenv-green-mark-products",
+        "locator": "環保產品原則：可回收、低污染、省資源，避免一次性及過度包裝"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第60題（公布答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-723ea212be",
+    "correctReason": "A16第61題公布答案為B；環境影響評估法第1條文字與題幹立法目的一致。核心依據是環評法明定預防及減輕開發行為不良環境影響。",
+    "optionReasons": {
+      "A": "第61題A項：公害糾紛處理法著重爭議處理，不是題述預防開發影響目的。",
+      "B": "第61題B項：環境影響評估法第1條文字與題幹立法目的一致。",
+      "C": "第61題C項：環境基本法是整體環境政策基本原則，非該句專法。",
+      "D": "第61題D項：環境教育法目的在推動教育與學習，不是審查開發。"
+    },
+    "keyPoint": "環評法明定預防及減輕開發行為不良環境影響。",
+    "examTip": "環境影響評估法第1條文字與題幹立法目的一致；公害糾紛處理法著重爭議處理，不是題述預防開發影響目的",
+    "sourceRefs": [
+      {
+        "sourceId": "environmental-impact-assessment-act",
+        "locator": "第1條"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第61題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-f8ca1741f2",
+    "correctReason": "A16第62題公布答案為D；ABC三項均屬達公告規模時應實施環評的類型。核心依據是工業園區、交通工程與採礦均是法定可能應環評的開發類型。",
+    "optionReasons": {
+      "A": "第62題A項：AB漏掉採礦也是第5條列舉開發行為。",
+      "B": "第62題B項：BC漏掉科學園區等工業區開發。",
+      "C": "第62題C項：AC漏掉捷運等交通建設。",
+      "D": "第62題D項：ABC三項均屬達公告規模時應實施環評的類型。"
+    },
+    "keyPoint": "工業園區、交通工程與採礦均是法定可能應環評的開發類型。",
+    "examTip": "ABC：AB漏掉採礦也是第5條列舉開發行為",
+    "sourceRefs": [
+      {
+        "sourceId": "environmental-impact-assessment-act",
+        "locator": "第5條第1項第3款、第5款、第6款"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第62題（公布答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-9ee47e4e48",
+    "correctReason": "A16第63題公布答案為A；無重大影響之虞時可作成通過環評審查結論。核心依據是足認無重大影響之虞時，審查結論可為通過。",
+    "optionReasons": {
+      "A": "第63題A項：無重大影響之虞時可作成通過環評審查結論。",
+      "B": "第63題B項：繼續第二階段適用有重大影響之虞，與題設相反。",
+      "C": "第63題C項：認定不應開發不是題設已足認無重大影響的結果。",
+      "D": "第63題D項：補正可能是程序處置，不是題述判斷後的通過結論。"
+    },
+    "keyPoint": "足認無重大影響之虞時，審查結論可為通過。",
+    "examTip": "無重大影響之虞時可作成通過環評審查結論；繼續第二階段適用有重大影響之虞，與題設相反",
+    "sourceRefs": [
+      {
+        "sourceId": "environmental-impact-assessment-act",
+        "locator": "第7條第2項、第3項"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第63題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-54a1a368b6",
+    "correctReason": "A16第64題公布答案為D；民眾或團體抗爭本身不是法律列舉的決定方式。核心依據是二階環評由法定規模、審查認定或開發者自願等途徑決定，抗爭本身不是法定判準。",
+    "optionReasons": {
+      "A": "第64題A項：施行細則可明定重大影響之虞的開發類型與規模。",
+      "B": "第64題B項：環評審查委員會可依具體影響認定須進二階。",
+      "C": "第64題C項：開發單位得依程序自願進行較完整評估。",
+      "D": "第64題D項：民眾或團體抗爭本身不是法律列舉的決定方式。"
+    },
+    "keyPoint": "二階環評由法定規模、審查認定或開發者自願等途徑決定，抗爭本身不是法定判準。",
+    "examTip": "有民眾或團體抗爭；施行細則可明定重大影響之虞的開發類型與規模",
+    "sourceRefs": [
+      {
+        "sourceId": "environmental-impact-assessment-act",
+        "locator": "第8條：審查結論認定有重大影響之虞者應進行第二階段環評"
+      },
+      {
+        "sourceId": "environmental-impact-assessment-rules",
+        "locator": "第19條：重大影響之虞認定基準及開發單位自願進入第二階段之程序"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第64題（公布答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-2ecd598d72",
+    "correctReason": "A16第65題公布答案為B；第19條明定優先選擇環境教育設施或場所。核心依據是環境教育戶外學習應選擇環境教育設施或場所。",
+    "optionReasons": {
+      "A": "第65題A項：一般遊樂園若未具環教設施場所資格，不能只憑名稱符合。",
+      "B": "第65題B項：第19條明定優先選擇環境教育設施或場所。",
+      "C": "第65題C項：森林遊樂區須另具環教設施場所條件，名稱本身不足。",
+      "D": "第65題D項：海洋世界同樣不是法定類別名稱，須看是否認證。"
+    },
+    "keyPoint": "環境教育戶外學習應選擇環境教育設施或場所。",
+    "examTip": "第19條明定優先選擇環境教育設施或場所；一般遊樂園若未具環教設施場所資格，不能只憑名稱符合",
+    "sourceRefs": [
+      {
+        "sourceId": "environmental-education-act",
+        "locator": "第19條第2項"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第65題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-7f389b08bb",
+    "correctReason": "A16第66題公布答案為B；對國家經濟不利不是第19條列舉的環境重大影響類型。核心依據是重大環境影響列舉生態、健康與跨境環境，不包含國家經濟不利。",
+    "optionReasons": {
+      "A": "第66題A項：保育類動植物棲息生存受顯著不利是法定重大影響。",
+      "B": "第66題B項：對國家經濟不利不是第19條列舉的環境重大影響類型。",
+      "C": "第66題C項：對國民健康顯著不利明列於法定判準。",
+      "D": "第66題D項：對其他國家環境顯著不利亦屬跨境重大影響。"
+    },
+    "keyPoint": "重大環境影響列舉生態、健康與跨境環境，不包含國家經濟不利。",
+    "examTip": "對國家經濟有顯著不利之影響；保育類動植物棲息生存受顯著不利是法定重大影響",
+    "sourceRefs": [
+      {
+        "sourceId": "environmental-impact-assessment-rules",
+        "locator": "第19條第1項第5款至第8款"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第66題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-93697dc462",
+    "correctReason": "A16第67題公布答案為D；目的事業主管機關應依公告場所及期限舉行公聽會。核心依據是第二階段評估中目的事業主管機關應舉行公聽會。",
+    "optionReasons": {
+      "A": "第67題A項：研討會不是第12條指定的法定會議名稱。",
+      "B": "第67題B項：聽證會與公聽會法律程序不同，條文明定後者。",
+      "C": "第67題C項：辯論會不屬環評法第12條程序。",
+      "D": "第67題D項：目的事業主管機關應依公告場所及期限舉行公聽會。"
+    },
+    "keyPoint": "第二階段評估中目的事業主管機關應舉行公聽會。",
+    "examTip": "目的事業主管機關應依公告場所及期限舉行公聽會；研討會不是第12條指定的法定會議名稱",
+    "sourceRefs": [
+      {
+        "sourceId": "environmental-impact-assessment-act",
+        "locator": "第12條"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第67題（公布答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-a0b5f53755",
+    "correctReason": "A16第68題公布答案為C；環境監測計畫變更是第37條明列對照表事項。核心依據是環境監測計畫變更明列得以變更內容對照表辦理。",
+    "optionReasons": {
+      "A": "第68題A項：設備增產還須生產規模條件且污染總量不得增加，題述反而增加。",
+      "B": "第68題B項：降低環保設施等級或效率屬須重新環評的風險變更。",
+      "C": "第68題C項：環境監測計畫變更是第37條明列對照表事項。",
+      "D": "第68題D項：規模增加是否重辦以法定百分之十等門檻判斷，並非五趴即當然適用。"
+    },
+    "keyPoint": "環境監測計畫變更明列得以變更內容對照表辦理。",
+    "examTip": "環境監測計畫變更：環境監測計畫變更是第37條明列對照表事項；設備增產還須生產規模條件且污染總量不得增加，題述反而增加",
+    "sourceRefs": [
+      {
+        "sourceId": "environmental-impact-assessment-rules",
+        "locator": "第37條第1項第3款；第38條第1項第3款、第4款"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第68題（公布答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-2170f43a22",
+    "correctReason": "A16第69題公布答案為A；維持處理等級與效率並未落入降低效率的重辦條件。核心依據是不降低環保設施處理等級或效率本身不是第38條重辦事由。",
+    "optionReasons": {
+      "A": "第69題A項：維持處理等級與效率並未落入降低效率的重辦條件。",
+      "B": "第69題B項：規模擴增百分之十以上是法定重新環評事由。",
+      "C": "第69題C項：對環境品質維護不利也是重辦判斷條件。",
+      "D": "第69題D項：涉及原規劃保護區的土地使用變更屬重辦事由。"
+    },
+    "keyPoint": "不降低環保設施處理等級或效率本身不是第38條重辦事由。",
+    "examTip": "維持處理等級與效率並未落入降低效率的重辦條件；規模擴增百分之十以上是法定重新環評事由",
+    "sourceRefs": [
+      {
+        "sourceId": "environmental-impact-assessment-rules",
+        "locator": "第38條第1項第1款至第5款"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第69題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-561b5086b0",
+    "correctReason": "A16第70題公布答案為B；氨氣須依公告靛酚／分光光度法定量，不能由人的嗅覺判定濃度。施行細則第24條另支持儀器檢查、異味嗅覺官能測定及粒狀污染物肉眼目測，且A221.70B影像法是不同技術路徑，因此B是唯一錯誤。",
+    "optionReasons": {
+      "A": "第70題A項：依中央公告方法使用儀器檢查符合檢測法制。",
+      "B": "第70題B項：人的嗅覺不能定量判定氨氣濃度，該敘述錯誤。",
+      "C": "第70題C項：異味污染物可依公告嗅覺測定方法評定異味濃度。",
+      "D": "第70題D項：施行細則第24條仍准受訓檢查人員以肉眼目測粒狀污染物；NIEA A221.70B另為攝影與影像分析的影像判定法，兩種方法不可混稱。"
+    },
+    "keyPoint": "氨濃度須依公告方法儀器定量，嗅覺只能評定異味感受。",
+    "examTip": "檢查人員以嗅覺進行氨氣濃度之判定是判斷軸：人的嗅覺不能定量判定氨氣濃度，該敘述錯誤；依中央公告方法使用儀器檢查符合檢測法制",
+    "sourceRefs": [
+      {
+        "sourceId": "air-pollution-control-enforcement-rules",
+        "locator": "第24條第1項：儀器檢查依中央方法；官能檢查之目測係檢查人員以肉眼判定粒狀污染物排放濃度，異味官能測定則以嗅覺判定氣味"
+      },
+      {
+        "sourceId": "nera-ammonia-indophenol-method",
+        "locator": "NIEA A408.73B：排放管道氨氣以靛酚／分光光度法定量，不以稽查員嗅覺判濃度"
+      },
+      {
+        "sourceId": "nera-odor-bag-method",
+        "locator": "NIEA A201.15A：異味由合格嗅覺判定員以三點比較式嗅袋法測定"
+      },
+      {
+        "sourceId": "nera-opacity-image-method",
+        "locator": "NIEA A221.70B第1至3頁：以數位相機或攝影機拍攝煙流並由影像分析單元辨識不透光率；此影像判定法不得改寫為肉眼目測"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第70題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-099fcdbf3f",
+    "correctReason": "A16第71題公布答案為A；只有A正確：中央訂定標準，但可按行業與設施分別規範。核心依據是排放標準由中央主管機關依行業與污染設施設定，並非一律相同。",
+    "optionReasons": {
+      "A": "第71題A項：只有A正確：中央訂定標準，但可按行業與設施分別規範。",
+      "B": "第71題B項：B錯誤，法律容許依行業別及污染設施種類訂不同標準。",
+      "C": "第71題C項：AB不能皆正確，因為所有行業標準相同不成立。",
+      "D": "第71題D項：A已有明文依據，因此也不是AB皆錯。"
+    },
+    "keyPoint": "排放標準由中央主管機關依行業與污染設施設定，並非一律相同。",
+    "examTip": "只有A正確：中央訂定標準，但可按行業與設施分別規範；B錯誤，法律容許依行業別及污染設施種類訂不同標準",
+    "sourceRefs": [
+      {
+        "sourceId": "air-pollution-control-act",
+        "locator": "第20條第1項、第2項"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第71題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-40b958b50f",
+    "correctReason": "A16第72題公布答案為B且原卷刪題；2012年納管時PM2.5年平均標準確為15 μg/m³，但環境部已於2024-09-30降為12 μg/m³，歷史答案不得當成現行標準。",
+    "optionReasons": {
+      "A": "自動監測即時值可供預警，單一即時值超標不等於完成法定年平均或日平均達標判定。",
+      "B": "歷史制度以中央公告手動標準方法作為PM2.5法規判定基礎，與當年15 μg/m³標準組合成官方答案B。",
+      "C": "15 μg/m³是2012年至2024-09-29的年平均舊值；2024-09-30起現行值為12 μg/m³。",
+      "D": "A的即時值判定過度簡化，因此ABC不會全部正確；且本題已由原卷刪除。"
+    },
+    "keyPoint": "PM2.5年平均標準須分辨2012年的15 μg/m³與2024-09-30起的12 μg/m³，且原題已刪除。",
+    "examTip": "僅BC：歷史制度以中央公告手動標準方法作為PM2.5法規判定基礎，與當年15 μg/m³標準組合成官方答案B；自動監測即時值可供預警，單一即時值超標不等於完成法定年平均或日平均達標判定",
+    "sourceRefs": [
+      {
+        "sourceId": "air-quality-standards-2012",
+        "locator": "2012-05-14增訂PM2.5年平均15 μg/m³（歷史標準）"
+      },
+      {
+        "sourceId": "air-quality-standards-current",
+        "locator": "2024-09-30修正PM2.5年平均12 μg/m³（現行標準）"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第72題（公布答案B；原卷標示本題刪題）"
+      }
+    ],
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-source-deleted",
+    "conflictNote": "歷史／現行分流：環保署於2012-05-14將PM2.5年平均訂為15 μg/m³，足以說明舊題C；環境部於2024-09-30修正為12 μg/m³。原卷另明列刪題，故保留excluded-source-deleted且不供計分。"
+  },
+  {
+    "questionId": "OFF-90008-1ad62cf52e",
+    "correctReason": "A16第73題公布答案為B；BC包含推廣電動機車及降低燃油硫含量兩項合理措施。核心依據是電動化及降低油品硫含量可減少移動污染排放，二行程汰換方向相反。",
+    "optionReasons": {
+      "A": "第73題A項：二行程機車通常污染較高，全面換回二行程不能減排。",
+      "B": "第73題B項：BC包含推廣電動機車及降低燃油硫含量兩項合理措施。",
+      "C": "第73題C項：AC因A的二行程倒退措施而錯誤。",
+      "D": "第73題D項：ABC同樣含有錯誤的A，不能全選。"
+    },
+    "keyPoint": "電動化及降低油品硫含量可減少移動污染排放，二行程汰換方向相反。",
+    "examTip": "BC包含推廣電動機車及降低燃油硫含量兩項合理措施；二行程機車通常污染較高，全面換回二行程不能減排",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-cleaner-vehicles-fuels",
+        "locator": "Cleaner vehicles and fuels：電動化及低硫燃料可降低移動源空氣污染"
+      },
+      {
+        "sourceId": "air-pollution-control-act",
+        "locator": "第36條、第39條至第40條：移動污染源與燃料成分管制"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第73題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-14be2c7363",
+    "correctReason": "A16第74題公布答案為A；二氧化碳可連續量測並反映人員聚集場所換氣狀況。核心依據是二氧化碳是公告場所通風與人員密度的自動監測指標。",
+    "optionReasons": {
+      "A": "第74題A項：二氧化碳可連續量測並反映人員聚集場所換氣狀況。",
+      "B": "第74題B項：一氧化碳雖屬室內污染物，非題述公告自動監測指定答案。",
+      "C": "第74題C項：臭氧可納室內標準，但不是該類場所指定自動量測項。",
+      "D": "第74題D項：甲醛通常以定期檢測管理，不是此題自動監測項目。"
+    },
+    "keyPoint": "二氧化碳是公告場所通風與人員密度的自動監測指標。",
+    "examTip": "二氧化碳：一氧化碳雖屬室內污染物，非題述公告自動監測指定答案",
+    "sourceRefs": [
+      {
+        "sourceId": "iaq-automatic-monitoring-rules",
+        "locator": "第2條第2款及第14條第1款：連續監測使用自動監測設施，應量測之室內空氣污染物為二氧化碳"
+      },
+      {
+        "sourceId": "moenv-iaq-carbon-dioxide-indicator",
+        "locator": "改善通風頁第1段：人員聚集場所主要以二氧化碳判斷通風是否適用"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第74題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-6d015bc560",
+    "correctReason": "A16第75題公布答案為C；機車因使用時移動並排放，符合法定移動污染源。核心依據是機車可移動並排放污染物，屬移動污染源。",
+    "optionReasons": {
+      "A": "第75題A項：焚化廠設於固定場所，屬固定污染源。",
+      "B": "第75題B項：石化廠位置固定，排放設備歸固定污染源。",
+      "C": "第75題C項：機車因使用時移動並排放，符合法定移動污染源。",
+      "D": "第75題D項：煉鋼廠同樣是固定場所的工業污染源。"
+    },
+    "keyPoint": "機車可移動並排放污染物，屬移動污染源。",
+    "examTip": "機車因使用時移動並排放，符合法定移動污染源；焚化廠設於固定場所，屬固定污染源",
+    "sourceRefs": [
+      {
+        "sourceId": "air-pollution-control-act",
+        "locator": "第3條第6款、第7款"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第75題（公布答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-998fc2d060",
+    "correctReason": "A16第76題公布答案為C；法律明定依油品種類及銷售數量徵收。核心依據是汽機車空污費隨油品銷售量在燃料端徵收。",
+    "optionReasons": {
+      "A": "第76題A項：牌照不是空氣污染防制費的徵收基礎。",
+      "B": "第76題B項：水費與汽機車燃料使用沒有法定連結。",
+      "C": "第76題C項：法律明定依油品種類及銷售數量徵收。",
+      "D": "第76題D項：購車當下不是此項費用的單次課徵時點。"
+    },
+    "keyPoint": "汽機車空污費隨油品銷售量在燃料端徵收。",
+    "examTip": "隨油品銷售徵收；牌照不是空氣污染防制費的徵收基礎",
+    "sourceRefs": [
+      {
+        "sourceId": "air-pollution-control-act",
+        "locator": "第16條第1項第2款"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第76題（公布答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-8bfe8ba59f",
+    "correctReason": "A16第77題公布答案為D；日照驅動光化學反應可把前驅物轉成衍生性細懸浮微粒。核心依據是氣態前驅物可經大氣光化學反應生成二次PM2.5。",
+    "optionReasons": {
+      "A": "第77題A項：光合作用是生物固定碳過程，不是PM2.5生成反應。",
+      "B": "第77題B項：酸鹼中和可能參與鹽類形成，但題庫所指大氣機制為光化學反應。",
+      "C": "第77題C項：厭氧作用發生於缺氧生物分解，非大氣微粒主要生成。",
+      "D": "第77題D項：日照驅動光化學反應可把前驅物轉成衍生性細懸浮微粒。"
+    },
+    "keyPoint": "氣態前驅物可經大氣光化學反應生成二次PM2.5。",
+    "examTip": "日照驅動光化學反應可把前驅物轉成衍生性細懸浮微粒；光合作用是生物固定碳過程，不是PM2.5生成反應",
+    "sourceRefs": [
+      {
+        "sourceId": "moenv-pm25-photochemical",
+        "locator": "細懸浮微粒來源：原生性及衍生性微粒段落"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第77題（公布答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-0f4d4ea646",
+    "correctReason": "A16第78題公布答案為D；第16條明定依排放污染物種類及數量徵收。核心依據是固定污染源空污費依排放污染物種類及數量徵收。",
+    "optionReasons": {
+      "A": "第78題A項：營業額不是法定固定污染源空污費計算基礎。",
+      "B": "第78題B項：原料使用量可能供估算，但法律基準不是單純隨原料課徵。",
+      "C": "第78題C項：工廠面積不能反映污染物種類與排放數量。",
+      "D": "第78題D項：第16條明定依排放污染物種類及數量徵收。"
+    },
+    "keyPoint": "固定污染源空污費依排放污染物種類及數量徵收。",
+    "examTip": "依排放污染物之種類及數量徵收；營業額不是法定固定污染源空污費計算基礎",
+    "sourceRefs": [
+      {
+        "sourceId": "air-pollution-control-act",
+        "locator": "第16條第1項第1款"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第78題（公布答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-20ffd4b936",
+    "correctReason": "A16第79題公布答案為A；涵容能力是法律對水體可承受污染物量的明確定義。核心依據是不妨害正常用途下水體可容納污染物的量稱涵容能力。",
+    "optionReasons": {
+      "A": "第79題A項：涵容能力是法律對水體可承受污染物量的明確定義。",
+      "B": "第79題B項：放流能力不是水污法第2條的這項定義。",
+      "C": "第79題C項：運轉能力描述設施操作，非水體承載污染的名詞。",
+      "D": "第79題D項：消化能力偏向生物處理概念，與法定用語不同。"
+    },
+    "keyPoint": "不妨害正常用途下水體可容納污染物的量稱涵容能力。",
+    "examTip": "涵容能力是法律對水體可承受污染物量的明確定義；放流能力不是水污法第2條的這項定義",
+    "sourceRefs": [
+      {
+        "sourceId": "water-pollution-control-act",
+        "locator": "第2條第15款"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第79題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-cbd302cd8c",
+    "correctReason": "A16第80題公布答案為D；地下水由第3款另行定義，不包括於地面水體。核心依據是地面水體包含河海與渠道，但地下水另有獨立定義。",
+    "optionReasons": {
+      "A": "第80題A項：河川明列為地面水體。",
+      "B": "第80題B項：海洋也在地面水體列舉範圍。",
+      "C": "第80題C項：灌溉渠道屬地面水體之一。",
+      "D": "第80題D項：地下水由第3款另行定義，不包括於地面水體。"
+    },
+    "keyPoint": "地面水體包含河海與渠道，但地下水另有獨立定義。",
+    "examTip": "地下水：地下水由第3款另行定義，不包括於地面水體；河川明列為地面水體",
+    "sourceRefs": [
+      {
+        "sourceId": "water-pollution-control-act",
+        "locator": "第2條第2款、第3款"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第80題（公布答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-bb2f3ce0f5",
+    "correctReason": "A16第81題公布答案為D；顏色也可能是水質觀察或檢測項目，法條未明定不得採樣。核心依據是法律授權主管機關依水質狀況設站採樣，未排除顏色項目。",
+    "optionReasons": {
+      "A": "第81題A項：水溫是常見水質物理參數，可能納入監測。",
+      "B": "第81題B項：氫離子濃度指數即pH，是常見監測參數。",
+      "C": "第81題C項：溶氧量可反映水體生態及污染狀態。",
+      "D": "第81題D項：顏色也可能是水質觀察或檢測項目，法條未明定不得採樣。"
+    },
+    "keyPoint": "法律授權主管機關依水質狀況設站採樣，未排除顏色項目。",
+    "examTip": "顏色也可能是水質觀察或檢測項目，法條未明定不得採樣；水溫是常見水質物理參數，可能納入監測",
+    "sourceRefs": [
+      {
+        "sourceId": "water-pollution-control-act",
+        "locator": "第10條：主管機關依水體品質狀況設站採樣檢驗，條文未列排除顏色，無法支持唯一D"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第81題（公布答案D）"
+      }
+    ],
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-no-valid-option",
+    "conflictNote": "2026-08-21查核水污染防治法第10條僅授權依水質狀況設站採樣，沒有法定固定清單排除「顏色」，故無法證成D為唯一答案。"
+  },
+  {
+    "questionId": "OFF-90008-be3fbe27d1",
+    "correctReason": "A16第82題公布答案為A；第8條直接要求污泥妥善處理且不得任意棄置。核心依據是廢水處理產生的污泥應妥善處理，不得任意放置或棄置。",
+    "optionReasons": {
+      "A": "第82題A項：第8條直接要求污泥妥善處理且不得任意棄置。",
+      "B": "第82題B項：能否作肥料須另符合再利用及品質規定，不能當然使用。",
+      "C": "第82題C項：能否作土方亦須符合再利用規範，不能直接認定。",
+      "D": "第82題D項：清潔隊處理家戶垃圾，事業污泥不能當然交付。"
+    },
+    "keyPoint": "廢水處理產生的污泥應妥善處理，不得任意放置或棄置。",
+    "examTip": "應妥善處理，不得任意放置或棄置是判斷軸：第8條直接要求污泥妥善處理且不得任意棄置；能否作肥料須另符合再利用及品質規定，不能當然使用",
+    "sourceRefs": [
+      {
+        "sourceId": "water-pollution-control-act",
+        "locator": "第8條"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第82題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-0cd0c4e92b",
+    "correctReason": "A16第83題公布答案為B；第7條明文要求排入地面水體符合放流水標準。核心依據是事業排放廢污水於地面水體須符合放流水標準。",
+    "optionReasons": {
+      "A": "第83題A項：下水水質標準適用排入下水道等不同情境。",
+      "B": "第83題B項：第7條明文要求排入地面水體符合放流水標準。",
+      "C": "第83題C項：水體分類水質標準是受納水體目標，不是排放口標準。",
+      "D": "第83題D項：土壤處理標準不適用直接排放地面水體。"
+    },
+    "keyPoint": "事業排放廢污水於地面水體須符合放流水標準。",
+    "examTip": "第7條明文要求排入地面水體符合放流水標準；下水水質標準適用排入下水道等不同情境",
+    "sourceRefs": [
+      {
+        "sourceId": "water-pollution-control-act",
+        "locator": "第7條第1項"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第83題（公布答案B）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-9002698aaa",
+    "correctReason": "A16第84題公布答案為C；C完整符合中央主管機關會商相關機關的文字。核心依據是放流水標準由中央主管機關會商相關目的事業主管機關定之。",
+    "optionReasons": {
+      "A": "第84題A項：僅寫中央主管機關，漏掉法定會商程序。",
+      "B": "第84題B項：法條用語是會商，不是要求共同發布的會同。",
+      "C": "第84題C項：C完整符合中央主管機關會商相關機關的文字。",
+      "D": "第84題D項：ABC不能全選，A與B均未精確符合條文。"
+    },
+    "keyPoint": "放流水標準由中央主管機關會商相關目的事業主管機關定之。",
+    "examTip": "僅C：C完整符合中央主管機關會商相關機關的文字；僅寫中央主管機關，漏掉法定會商程序",
+    "sourceRefs": [
+      {
+        "sourceId": "water-pollution-control-act",
+        "locator": "第7條第2項"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第84題（公布答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-0507ed0b40",
+    "correctReason": "A16第85題公布答案為A；下雨會干擾量測，規範要求無雨情況，因此此項錯誤。核心依據是噪音測量須避開降雨且符合風速、麥克風高度與低頻室內條件。",
+    "optionReasons": {
+      "A": "第85題A項：下雨會干擾量測，規範要求無雨情況，因此此項錯誤。",
+      "B": "第85題B項：風速超過每秒五公尺會影響量測，不符合測量條件。",
+      "C": "第85題C項：麥克風高度一點二至一點五公尺符合一般測量位置。",
+      "D": "第85題D項：低頻噪音測量地點限於室內，敘述符合規範。"
+    },
+    "keyPoint": "噪音測量須避開降雨且符合風速、麥克風高度與低頻室內條件。",
+    "examTip": "下雨會干擾量測，規範要求無雨情況，因此此項錯誤；風速超過每秒五公尺會影響量測，不符合測量條件",
+    "sourceRefs": [
+      {
+        "sourceId": "noise-control-standards",
+        "locator": "第3條第2款、第6款第3目、第7款（高度、低頻室內地點、無雨及風速條件）"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第85題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-d41ecca4ad",
+    "correctReason": "A16第86題公布答案為D；儀器校正合格仍不等於機構取得第20條法定許可。核心依據是法定噪音檢測須由取得許可的環境檢驗測定機構辦理。",
+    "optionReasons": {
+      "A": "第86題A項：第3條將噪音定義為超過管制標準的聲音。",
+      "B": "第86題B項：地方主管機關可按噪音狀況劃定公告管制區。",
+      "C": "第86題C項：人民可檢舉使用中機動車輛噪音妨害安寧。",
+      "D": "第86題D項：儀器校正合格仍不等於機構取得第20條法定許可。"
+    },
+    "keyPoint": "法定噪音檢測須由取得許可的環境檢驗測定機構辦理。",
+    "examTip": "噪音計校正合格不等於檢測機構已取得第20條許可；D把儀器條件誤當成法定機構資格。",
+    "sourceRefs": [
+      {
+        "sourceId": "noise-control-act",
+        "locator": "第3條、第7條、第13條、第20條"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第86題（公布答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-b3a5447d66",
+    "correctReason": "A16第87題公布答案為A；第6條明定由警察機關依有關法規處理。核心依據是不具持續性或不易量測而妨害安寧的聲音由警察機關處理。",
+    "optionReasons": {
+      "A": "第87題A項：第6條明定由警察機關依有關法規處理。",
+      "B": "第87題B項：環保局主要執行可依標準測量的噪音管制。",
+      "C": "第87題C項：社會局職掌不包括此類妨害安寧聲音取締。",
+      "D": "第87題D項：消防局負責消防救災，也不是第6條處理機關。"
+    },
+    "keyPoint": "不具持續性或不易量測而妨害安寧的聲音由警察機關處理。",
+    "examTip": "第6條明定由警察機關依有關法規處理；環保局主要執行可依標準測量的噪音管制",
+    "sourceRefs": [
+      {
+        "sourceId": "noise-control-act",
+        "locator": "第6條"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第87題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-2d8b6e61ae",
+    "correctReason": "A16第88題公布答案為A；僅AB符合第9條明列的產生源與處理地點。核心依據是隨車證明文件須載明產生源及處理地點。",
+    "optionReasons": {
+      "A": "第88題A項：僅AB符合第9條明列的產生源與處理地點。",
+      "B": "第88題B項：BC加入非該條明列欄位且漏掉產生源。",
+      "C": "第88題C項：AC漏掉法定處理地點，不能成立。",
+      "D": "第88題D項：ABC把清除公司誤當本題兩項必載內容之一。"
+    },
+    "keyPoint": "隨車證明文件須載明產生源及處理地點。",
+    "examTip": "僅AB；BC加入非該條明列欄位且漏掉產生源",
+    "sourceRefs": [
+      {
+        "sourceId": "waste-disposal-act",
+        "locator": "第9條第1項"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第88題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-c5f2e4d0de",
+    "correctReason": "A16第89題公布答案為A；第41條所稱許可文件正是受託營業的法定前提。核心依據是受託清除處理廢棄物前須取得公民營清除處理機構許可文件。",
+    "optionReasons": {
+      "A": "第89題A項：第41條所稱許可文件正是受託營業的法定前提。",
+      "B": "第89題B項：駕駛證明只能證明駕駛資格，不能取代事業許可。",
+      "C": "第89題C項：車輛購買證明不是廢棄物清除處理業許可。",
+      "D": "第89題D項：財務證明可能是申請資料之一，並非准予營業文件。"
+    },
+    "keyPoint": "受託清除處理廢棄物前須取得公民營清除處理機構許可文件。",
+    "examTip": "第41條所稱許可文件正是受託營業的法定前提；駕駛證明只能證明駕駛資格，不能取代事業許可",
+    "sourceRefs": [
+      {
+        "sourceId": "waste-disposal-act",
+        "locator": "第41條第1項"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第89題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-093972e60e",
+    "correctReason": "A16第90題公布答案為D；ABC三種情形均列於第38條禁止輸入範圍。核心依據是妨礙國內處理、僅能固化掩埋焚化海拋或國內無法妥善清理者均禁止輸入。",
+    "optionReasons": {
+      "A": "第90題A項：只選A漏掉另外兩項法定禁止情形。",
+      "B": "第90題B項：只選B也未涵蓋妨礙處理及無法妥善清理。",
+      "C": "第90題C項：只選C同樣不完整。",
+      "D": "第90題D項：ABC三種情形均列於第38條禁止輸入範圍。"
+    },
+    "keyPoint": "妨礙國內處理、僅能固化掩埋焚化海拋或國內無法妥善清理者均禁止輸入。",
+    "examTip": "ABC；只選A漏掉另外兩項法定禁止情形",
+    "sourceRefs": [
+      {
+        "sourceId": "waste-disposal-act",
+        "locator": "第38條第4項第3款至第5款"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第90題（公布答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-ef94ba4316",
+    "correctReason": "A16第91題公布答案為D；第41條明定至遲三十分鐘內報知主管機關。核心依據是毒化物事故污染周界外時最遲三十分鐘內通報地方主管機關。",
+    "optionReasons": {
+      "A": "第91題A項：一小時超過法定最遲三十分鐘期限。",
+      "B": "第91題B項：兩小時更遲於緊急事故通報要求。",
+      "C": "第91題C項：四小時無法滿足即時應變所需期限。",
+      "D": "第91題D項：第41條明定至遲三十分鐘內報知主管機關。"
+    },
+    "keyPoint": "毒化物事故污染周界外時最遲三十分鐘內通報地方主管機關。",
+    "examTip": "第41條明定至遲三十分鐘內報知主管機關；一小時超過法定最遲三十分鐘期限",
+    "sourceRefs": [
+      {
+        "sourceId": "moenv-toxic-incident-reporting",
+        "locator": "公告說明第2段（依管理法第41條，事故應於30分鐘內通報環保及消防機關）"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第91題（公布答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-01f93b8745",
+    "correctReason": "A16第92題公布答案為D；青石綿具有嚴重危害，但題述製品與當年公告適用仍須歷史證據。核心依據是題列物質用途與列管狀態需依公告濃度及運作條件判斷，原題已刪除。",
+    "optionReasons": {
+      "A": "第92題A項：醫藥用途可能有法定排除或另法管理，不能只憑名稱判定。",
+      "B": "第92題B項：農藥有效成分受農藥法及公告條件影響，非名稱即當然列管。",
+      "C": "第92題C項：含汞燈管屬廢棄物及產品管理議題，須看化學物質運作定義。",
+      "D": "第92題D項：青石綿具有嚴重危害，但題述製品與當年公告適用仍須歷史證據。"
+    },
+    "keyPoint": "題列物質用途與列管狀態需依公告濃度及運作條件判斷，原題已刪除。",
+    "examTip": "使用青石綿製造石綿瓦：青石綿具有嚴重危害，但題述製品與當年公告適用仍須歷史證據；醫藥用途可能有法定排除或另法管理，不能只憑名稱判定",
+    "sourceRefs": [
+      {
+        "sourceId": "cha-regulated-toxic-substances-search",
+        "locator": "石綿列管編號003-01；列管物質仍須搭配濃度與運作事項判斷"
+      },
+      {
+        "sourceId": "cha-asbestos-prohibition",
+        "locator": "青石綿與石綿瓦用途禁用之現行說明；原題刪除且當年版本未能唯一重建"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第92題（公布答案D；原卷標示本題刪題）"
+      }
+    ],
+    "conflictAdjudication": "reviewed-conflict",
+    "gradingStatus": "excluded-source-deleted",
+    "conflictNote": "2026-08-21查核現行毒性及關注化學物質管理採公告物質、濃度與運作條件判斷，無法只憑四個品名還原唯一舊答案；且A16明列本題刪題，僅保留歷史題目。"
+  },
+  {
+    "questionId": "OFF-90008-9d8839b1c2",
+    "correctReason": "A16第93題公布答案為D；依法令規定清理污染物是矯正行為，並非違法污染作為。核心依據是依法令清理污染物不是污染行為人的污染作為。",
+    "optionReasons": {
+      "A": "第93題A項：洩漏或棄置污染物明列為污染行為。",
+      "B": "第93題B項：非法排放或灌注明列為污染行為。",
+      "C": "第93題C項：仲介或容許上述污染也明列於定義。",
+      "D": "第93題D項：依法令規定清理污染物是矯正行為，並非違法污染作為。"
+    },
+    "keyPoint": "依法令清理污染物不是污染行為人的污染作為。",
+    "examTip": "依法令規定清理污染物是矯正行為，並非違法污染作為；洩漏或棄置污染物明列為污染行為",
+    "sourceRefs": [
+      {
+        "sourceId": "soil-groundwater-remediation-act",
+        "locator": "第2條第15款"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第93題（公布答案D）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-c007ca1944",
+    "correctReason": "A16第94題公布答案為A；第10條明文指定經中央主管機關許可的檢測機構。核心依據是污染物檢驗測定應委託中央主管機關許可的檢測機構。",
+    "optionReasons": {
+      "A": "第94題A項：第10條明文指定經中央主管機關許可的檢測機構。",
+      "B": "第94題B項：大專院校若未取得許可，不能只憑學校身分辦理法定檢測。",
+      "C": "第94題C項：一般政府機關也非當然是獲許可檢測機構。",
+      "D": "第94題D項：法定資料不得由行為人未具資格自行檢驗取代。"
+    },
+    "keyPoint": "污染物檢驗測定應委託中央主管機關許可的檢測機構。",
+    "examTip": "經中央主管機關許可之檢測機構是判斷軸：第10條明文指定經中央主管機關許可的檢測機構；大專院校若未取得許可，不能只憑學校身分辦理法定檢測",
+    "sourceRefs": [
+      {
+        "sourceId": "soil-groundwater-remediation-act",
+        "locator": "第10條第1項"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第94題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-6f435d0eff",
+    "correctReason": "A16第95題公布答案為C；21世紀議程正是里約地球高峰會通過的行動方案。核心依據是1992年聯合國環境與發展會議通過Agenda 21。",
+    "optionReasons": {
+      "A": "第95題A項：日內瓦公約主要是國際人道法文件，不是UNCED成果。",
+      "B": "第95題B項：蒙特婁議定書處理臭氧層物質且早於1992年會議。",
+      "C": "第95題C項：21世紀議程正是里約地球高峰會通過的行動方案。",
+      "D": "第95題D項：京都議定書在1997年通過，時間與會議均不符。"
+    },
+    "keyPoint": "1992年聯合國環境與發展會議通過Agenda 21。",
+    "examTip": "21世紀議程正是里約地球高峰會通過的行動方案；日內瓦公約主要是國際人道法文件，不是UNCED成果",
+    "sourceRefs": [
+      {
+        "sourceId": "un-agenda-21",
+        "locator": "文件標題、序言及1992 UNCED採納資訊"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第95題（公布答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-e7c998a6a9",
+    "correctReason": "A16第96題公布答案為A；排放額度交易讓減量成本反映於市場，屬經濟誘因。核心依據是可交易排放許可是以價格與市場誘因引導減量。",
+    "optionReasons": {
+      "A": "第96題A項：排放額度交易讓減量成本反映於市場，屬經濟誘因。",
+      "B": "第96題B項：許可證制度是行政准入管制，本身不是價格誘因。",
+      "C": "第96題C項：放流水標準是命令控制型排放限值。",
+      "D": "第96題D項：環境品質標準設定環境目標，也不是交易誘因。"
+    },
+    "keyPoint": "可交易排放許可是以價格與市場誘因引導減量。",
+    "examTip": "可轉換排放許可交易：排放額度交易讓減量成本反映於市場，屬經濟誘因；許可證制度是行政准入管制，本身不是價格誘因",
+    "sourceRefs": [
+      {
+        "sourceId": "climate-change-response-act",
+        "locator": "第33條至第36條（排放額度移轉與交易）"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第96題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-aebc22a27e",
+    "correctReason": "A16第97題公布答案為A；同步減緩溫室效應並獲社會效益符合無悔政策概念。核心依據是無悔措施即使氣候效應不如預期仍可產生其他社會效益。",
+    "optionReasons": {
+      "A": "第97題A項：同步減緩溫室效應並獲社會效益符合無悔政策概念。",
+      "B": "第97題B項：所有國家同時行動是國際協調，不是無悔的定義。",
+      "C": "第97題C項：各氣體邊際成本相同並非無悔政策前提。",
+      "D": "第97題D項：持續研究可降低不確定性，但沒有描述措施的附帶效益。"
+    },
+    "keyPoint": "無悔措施即使氣候效應不如預期仍可產生其他社會效益。",
+    "examTip": "同步減緩溫室效應並獲社會效益符合無悔政策概念；所有國家同時行動是國際協調，不是無悔的定義",
+    "sourceRefs": [
+      {
+        "sourceId": "ipcc-no-regrets-measures",
+        "locator": "Glossary—No regrets policy：不論人為氣候變遷是否發生，仍產生淨社會或經濟效益"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第97題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-ad9d92fc7b",
+    "correctReason": "A16第98題公布答案為C；甲烷是法定溫室氣體，掩埋逸散會加強溫室效應。核心依據是甲烷能吸收紅外線並增強溫室效應。",
+    "optionReasons": {
+      "A": "第98題A項：甲烷不是造成平流層臭氧破壞的主要題述氣體。",
+      "B": "第98題B項：酸雨主要與硫氧化物及氮氧化物反應相關。",
+      "C": "第98題C項：甲烷是法定溫室氣體，掩埋逸散會加強溫室效應。",
+      "D": "第98題D項：光化學煙霧主要由氮氧化物與揮發性有機物形成。"
+    },
+    "keyPoint": "甲烷能吸收紅外線並增強溫室效應。",
+    "examTip": "溫室效應：甲烷不是造成平流層臭氧破壞的主要題述氣體",
+    "sourceRefs": [
+      {
+        "sourceId": "climate-change-response-act",
+        "locator": "第3條第1款（溫室氣體定義及甲烷）"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第98題（公布答案C）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-b63055b07d",
+    "correctReason": "A16第99題公布答案為A；華盛頓公約透過許可與附錄限制瀕危物種國際交易。核心依據是華盛頓公約即CITES，以管制國際野生動植物交易保育物種。",
+    "optionReasons": {
+      "A": "第99題A項：華盛頓公約透過許可與附錄限制瀕危物種國際交易。",
+      "B": "第99題B項：巴塞爾公約管制有害廢棄物跨境運送。",
+      "C": "第99題C項：蒙特婁議定書管制破壞臭氧層物質。",
+      "D": "第99題D項：氣候變化綱要公約處理全球氣候變遷。"
+    },
+    "keyPoint": "華盛頓公約即CITES，以管制國際野生動植物交易保育物種。",
+    "examTip": "華盛頓公約透過許可與附錄限制瀕危物種國際交易；巴塞爾公約管制有害廢棄物跨境運送",
+    "sourceRefs": [
+      {
+        "sourceId": "cites-convention-overview",
+        "locator": "第1至3段（international trade in wild animals and plants）"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第99題（公布答案A）"
+      }
+    ]
+  },
+  {
+    "questionId": "OFF-90008-fa74c339f3",
+    "correctReason": "A16第100題公布答案為B；氮與磷是促進藻類過度生長的兩項關鍵營養物。核心依據是過量氮與磷會促成沿海藻華或赤潮。",
+    "optionReasons": {
+      "A": "第100題A項：碳不是營養鹽污染管理中與磷並列的主要二元素答案。",
+      "B": "第100題B項：氮與磷是促進藻類過度生長的兩項關鍵營養物。",
+      "C": "第100題C項：氯不是造成藻華的主要營養元素，氮氯組合錯誤。",
+      "D": "第100題D項：氯與鎂是海水常見離子，並非題述營養鹽過量組合。"
+    },
+    "keyPoint": "過量氮與磷會促成沿海藻華或赤潮。",
+    "examTip": "氮及磷；碳不是營養鹽污染管理中與磷並列的主要二元素答案",
+    "sourceRefs": [
+      {
+        "sourceId": "us-epa-nutrient-pollution",
+        "locator": "The Problem 及 Effects: Harmful Algal Blooms 兩節"
+      },
+      {
+        "sourceId": "official-bank-90008-A16",
+        "locator": "第100題（公布答案B）"
+      }
+    ]
+  }
+]

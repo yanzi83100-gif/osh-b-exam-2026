@@ -373,7 +373,7 @@ export default function ExamApp() {
     </header>
     <section className="hero">
       <div className="hero-copy"><p className="eyebrow">115年度 · 學科／術科電腦化測驗模擬</p><p className="hero-lead">依技能檢定作答節奏訓練；官方公開題、歷史答案、2026新法與自編預測題分開標示。</p>
-        <div className="hero-actions"><button className="primary large" disabled={isLoading} onClick={() => startExam("beginner", "academic")}>開始新手訓練</button><button className="secondary large" disabled={isLoading} onClick={() => startExam("must-pass", "academic")}>80 題全真模擬</button><a className="secondary large download-link" href="/osh-b-offline.html">手機離線版（Safari 開啟）</a><a className="secondary large download-link" href="/osh-b-offline.html" download>下載單機版 HTML</a></div>
+        <div className="hero-actions"><a className="secondary large download-link" href="/law-updates.html">職安修法內容與日期</a><button className="primary large" disabled={isLoading} onClick={() => startExam("beginner", "academic")}>開始新手訓練</button><button className="secondary large" disabled={isLoading} onClick={() => startExam("must-pass", "academic")}>80 題全真模擬</button><a className="secondary large download-link" href="/osh-b-offline.html">手機離線版（Safari 開啟）</a><a className="secondary large download-link" href="/osh-b-offline.html" download>下載單機版 HTML</a></div>
         <p className="official-note">正式學科規格：單選60題＋複選20題｜100分鐘｜滿分100分｜官方及格 60｜複選全對才給分。</p>
         {loadingLabel ? <p className="official-note" role="status" aria-live="polite">{loadingLabel}</p> : null}
         {loadError ? <p className="official-note" role="alert">{loadError}</p> : null}
